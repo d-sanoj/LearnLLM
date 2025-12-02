@@ -18,3 +18,4 @@ pytest -q
 | # | Lesson | Existed since |
 |---|---|---|
 | 01 | [How this course works](01-course-map/) | Git (2005), Markdown (2004) |
+| 02 | [Python 3.12 + uv environment](02-dev-environment/) | uv first release (Feb 2024), Python 3.12 (Oct 2023) |
