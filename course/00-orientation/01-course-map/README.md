@@ -31,3 +31,19 @@ Every lesson README follows the same template: goal, concept, an enterprise-styl
 
 - Read the module list in `course/README.md` and note which modules you already know.
 - Pick one lesson and find its "existed since" section; check one of the dates yourself.
+
+## Run it
+
+```bash
+cd course/00-orientation
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -r requirements.txt   # once per module
+cd 01-course-map
+pytest -q
+```
+
+## Existed since
+
+Everything used in this lesson was publicly available before the commit date:
+
+- Git (2005), Markdown (2004)

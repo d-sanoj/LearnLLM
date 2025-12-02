@@ -1,0 +1,42 @@
+# Course syllabus and progress
+
+Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
+
+Progress: **1 of 243 lessons**.
+
+## Modules
+
+| Module | Topic | Lessons done |
+|---|---|---|
+| 00 | [Orientation & Dev Environment](00-orientation/) | 1 / 5 |
+| 01 | SDLC & Planning Fundamentals | 0 / 6 |
+| 02 | Python for AI Engineering | 0 / 7 |
+| 03 | Code Quality & Enterprise Project Structure | 0 / 10 |
+| 04 | Layered Architecture & MVC | 0 / 7 |
+| 05 | LLM Fundamentals | 0 / 15 |
+| 06 | Prompt Engineering | 0 / 8 |
+| 07 | Calling LLM APIs | 0 / 9 |
+| 08 | Building APIs with FastAPI | 0 / 12 |
+| 09 | Embeddings & Vector Databases | 0 / 8 |
+| 10 | Retrieval-Augmented Generation | 0 / 17 |
+| 11 | Agents & Tool Calling | 0 / 12 |
+| 12 | Evaluation & Observability | 0 / 8 |
+| 13 | Fine-Tuning | 0 / 10 |
+| 14 | LoRA, QLoRA & PEFT | 0 / 9 |
+| 15 | Image Generation | 0 / 9 |
+| 16 | AuthN/AuthZ: OAuth2, OIDC & JWT | 0 / 10 |
+| 17 | Microservices: Plan, Build, Test, Ship | 0 / 18 |
+| 18 | Architecture Design for an App Service | 0 / 6 |
+| 19 | System Design for AI Services | 0 / 12 |
+| 20 | Delivery & Project Management | 0 / 5 |
+| 21 | Deployment, MLOps & LLMOps | 0 / 10 |
+| 22 | Security & Responsible AI | 0 / 8 |
+| 23 | Capstone: AI Support Platform | 0 / 22 |
+
+## 00 · Orientation & Dev Environment
+
+Set up the course repo, tooling and learning routine.
+
+| # | Lesson | Existed since |
+|---|---|---|
+| 01 | [How this course works](00-orientation/01-course-map/) | Git (2005), Markdown (2004) |
