@@ -1,0 +1,8 @@
+# Keep line endings stable for the course files; binary files are marked explicitly.
+*.py text eol=lf
+*.md text eol=lf
+*.toml text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.png binary
+*.pdf binary
