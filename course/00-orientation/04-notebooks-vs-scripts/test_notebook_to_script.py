@@ -28,3 +28,12 @@ def test_demo_notebook_converts_to_runnable_python():
     ns: dict = {}
     exec(compile(script, "demo", "exec"), ns)
     assert ns["counts"] == {"to": 2, "be": 2, "or": 1, "not": 1}
+
+
+def test_demo_notebook_is_valid_json():
+    assert json.loads((HERE / "demo.ipynb").read_text())["nbformat"] == 4
+
+
+def test_cli_prints_script():
+    out = subprocess.run([sys.executable, str(HERE / "notebook_to_script.py"), str(HERE / "demo.ipynb")], capture_output=True, text=True, check=True)
+    assert "counts" in out.stdout

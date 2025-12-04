@@ -9,4 +9,5 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Lesson | A folder with `README.md`, code and tests that teaches one concept | [00.01](00-orientation/01-course-map/) |
 | Lock file | A fully resolved list of every direct and transitive dependency | [00.02](00-orientation/02-dev-environment/) |
 | Module | A group of lessons that share one pinned `requirements.txt` | [00.01](00-orientation/01-course-map/) |
+| Notebook | A JSON document of code and markdown cells (`.ipynb`) for interactive work | [00.04](00-orientation/04-notebooks-vs-scripts/) |
 | Pin | An exact dependency version (`name==1.2.3`) so results are reproducible | [00.02](00-orientation/02-dev-environment/) |

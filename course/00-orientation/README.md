@@ -20,3 +20,4 @@ pytest -q
 | 01 | [How this course works](01-course-map/) | Git (2005), Markdown (2004) |
 | 02 | [Python 3.12 + uv environment](02-dev-environment/) | uv first release (Feb 2024), Python 3.12 (Oct 2023) |
 | 03 | [Git workflow for a learning repo](03-git-workflow/) | Git (2005), Conventional Commits 1.0 (2019) |
+| 04 | [Notebooks vs scripts vs packages](04-notebooks-vs-scripts/) | Project Jupyter (2014) |
