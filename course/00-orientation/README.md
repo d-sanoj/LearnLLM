@@ -21,3 +21,4 @@ pytest -q
 | 02 | [Python 3.12 + uv environment](02-dev-environment/) | uv first release (Feb 2024), Python 3.12 (Oct 2023) |
 | 03 | [Git workflow for a learning repo](03-git-workflow/) | Git (2005), Conventional Commits 1.0 (2019) |
 | 04 | [Notebooks vs scripts vs packages](04-notebooks-vs-scripts/) | Project Jupyter (2014) |
+| 05 | [Lesson verification harness](05-verify-harness/) | GNU Make (1976), pytest (2010) |

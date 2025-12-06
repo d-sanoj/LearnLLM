@@ -2,13 +2,13 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **4 of 243 lessons**.
+Progress: **5 of 243 lessons**.
 
 ## Modules
 
 | Module | Topic | Lessons done |
 |---|---|---|
-| 00 | [Orientation & Dev Environment](00-orientation/) | 4 / 5 |
+| 00 | [Orientation & Dev Environment](00-orientation/) | 5 / 5 |
 | 01 | SDLC & Planning Fundamentals | 0 / 6 |
 | 02 | Python for AI Engineering | 0 / 7 |
 | 03 | Code Quality & Enterprise Project Structure | 0 / 10 |
@@ -43,3 +43,4 @@ Set up the course repo, tooling and learning routine.
 | 02 | [Python 3.12 + uv environment](00-orientation/02-dev-environment/) | uv first release (Feb 2024), Python 3.12 (Oct 2023) |
 | 03 | [Git workflow for a learning repo](00-orientation/03-git-workflow/) | Git (2005), Conventional Commits 1.0 (2019) |
 | 04 | [Notebooks vs scripts vs packages](00-orientation/04-notebooks-vs-scripts/) | Project Jupyter (2014) |
+| 05 | [Lesson verification harness](00-orientation/05-verify-harness/) | GNU Make (1976), pytest (2010) |

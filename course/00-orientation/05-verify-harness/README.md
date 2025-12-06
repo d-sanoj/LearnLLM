@@ -24,3 +24,24 @@ make verify MODULE=00-orientation
 ## Enterprise habit
 
 This is a tiny version of what CI does: a single entry point (`make verify`) that anyone, or any machine, can run to answer "is the repo healthy?". Keep that entry point boring and fast to explain.
+
+## Exercises
+
+1. Add `--fail-fast` to stop at the first failing lesson.
+2. Make the script print the slowest lesson at the end.
+
+## Run it
+
+```bash
+cd course/00-orientation
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -r requirements.txt   # once per module
+cd 05-verify-harness
+pytest -q
+```
+
+## Existed since
+
+Everything used in this lesson was publicly available before the commit date:
+
+- GNU Make (1976), pytest (2010)
