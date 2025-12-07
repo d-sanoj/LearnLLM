@@ -2,14 +2,14 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **5 of 243 lessons**.
+Progress: **6 of 243 lessons**.
 
 ## Modules
 
 | Module | Topic | Lessons done |
 |---|---|---|
 | 00 | [Orientation & Dev Environment](00-orientation/) | 5 / 5 |
-| 01 | SDLC & Planning Fundamentals | 0 / 6 |
+| 01 | [SDLC & Planning Fundamentals](01-sdlc-planning/) | 1 / 6 |
 | 02 | Python for AI Engineering | 0 / 7 |
 | 03 | Code Quality & Enterprise Project Structure | 0 / 10 |
 | 04 | Layered Architecture & MVC | 0 / 7 |
@@ -44,3 +44,11 @@ Set up the course repo, tooling and learning routine.
 | 03 | [Git workflow for a learning repo](00-orientation/03-git-workflow/) | Git (2005), Conventional Commits 1.0 (2019) |
 | 04 | [Notebooks vs scripts vs packages](00-orientation/04-notebooks-vs-scripts/) | Project Jupyter (2014) |
 | 05 | [Lesson verification harness](00-orientation/05-verify-harness/) | GNU Make (1976), pytest (2010) |
+
+## 01 · SDLC & Planning Fundamentals
+
+Software lifecycle, requirements, design docs and estimation before any code.
+
+| # | Lesson | Existed since |
+|---|---|---|
+| 01 | [What is the SDLC?](01-sdlc-planning/01-what-is-sdlc/) | Waterfall paper (1970), Agile Manifesto (Feb 2001), DevOps (2009) |
