@@ -18,3 +18,4 @@ pytest -q
 | # | Lesson | Existed since |
 |---|---|---|
 | 01 | [What is the SDLC?](01-what-is-sdlc/) | Waterfall paper (1970), Agile Manifesto (Feb 2001), DevOps (2009) |
+| 02 | [Requirements and user stories](02-requirements-user-stories/) | User stories (XP, 1999), INVEST (2003), Gherkin/Cucumber (2008) |
