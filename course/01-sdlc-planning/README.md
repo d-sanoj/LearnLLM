@@ -21,3 +21,4 @@ pytest -q
 | 02 | [Requirements and user stories](02-requirements-user-stories/) | User stories (XP, 1999), INVEST (2003), Gherkin/Cucumber (2008) |
 | 03 | [Non-functional requirements and SLOs](03-nfr-slos/) | Google SRE book (2016) |
 | 04 | [Design docs and ADRs](04-design-docs-adrs/) | ADRs (Nygard, Nov 2011) |
+| 05 | [Estimation and forecasting](05-estimation/) | Planning poker (2002), Monte Carlo method (1940s) |
