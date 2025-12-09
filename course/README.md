@@ -2,14 +2,14 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **7 of 243 lessons**.
+Progress: **8 of 243 lessons**.
 
 ## Modules
 
 | Module | Topic | Lessons done |
 |---|---|---|
 | 00 | [Orientation & Dev Environment](00-orientation/) | 5 / 5 |
-| 01 | [SDLC & Planning Fundamentals](01-sdlc-planning/) | 2 / 6 |
+| 01 | [SDLC & Planning Fundamentals](01-sdlc-planning/) | 3 / 6 |
 | 02 | Python for AI Engineering | 0 / 7 |
 | 03 | Code Quality & Enterprise Project Structure | 0 / 10 |
 | 04 | Layered Architecture & MVC | 0 / 7 |
@@ -53,3 +53,4 @@ Software lifecycle, requirements, design docs and estimation before any code.
 |---|---|---|
 | 01 | [What is the SDLC?](01-sdlc-planning/01-what-is-sdlc/) | Waterfall paper (1970), Agile Manifesto (Feb 2001), DevOps (2009) |
 | 02 | [Requirements and user stories](01-sdlc-planning/02-requirements-user-stories/) | User stories (XP, 1999), INVEST (2003), Gherkin/Cucumber (2008) |
+| 03 | [Non-functional requirements and SLOs](01-sdlc-planning/03-nfr-slos/) | Google SRE book (2016) |
