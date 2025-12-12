@@ -19,3 +19,10 @@ A platform that labels tickets, answers questions from the company's own documen
 
 ## Top risks
 Provider outage or price change, poor retrieval quality, personal data in tickets, scope creep.
+
+## Milestones
+1. Triage service with tests.
+2. Ingestion and retrieval over a sample policy set.
+3. Cited answers with an evaluation gate.
+4. Authentication and rate limits.
+5. Containers, CI and runbook.
