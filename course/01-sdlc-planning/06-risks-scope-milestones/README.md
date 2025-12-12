@@ -1,0 +1,19 @@
+# Risks, scope and milestones
+
+Module 01 · SDLC & Planning Fundamentals · lesson 6 of 6
+
+**Goal.** MoSCoW scoping, risk register scoring, and the draft charter for the capstone project.
+
+## Three tools for keeping a project honest
+
+### Scope with MoSCoW
+
+MoSCoW prioritisation (Dai Clegg, 1994) labels each requirement **Must**, **Should**, **Could** or **Won't (this time)**. The rule that makes it work: Musts must fit in about 60% of the available time, so there is slack for the unknown. If everything is a Must, nothing is.
+
+### Risks with a register
+
+A **risk register** lists things that might go wrong, each scored by **likelihood × impact** (1 to 5 each), with an owner and a mitigation. Review it regularly and retire risks that are gone. Typical AI risks: provider outage, cost overrun, poor answer quality, data leakage, model deprecation.
+
+### Milestones
+
+A milestone is an observable outcome ("search returns cited answers for the policy corpus"), not an activity ("work on search").
