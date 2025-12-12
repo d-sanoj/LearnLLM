@@ -16,3 +16,6 @@ A platform that labels tickets, answers questions from the company's own documen
 - 85% of answers judged grounded on the evaluation set.
 - p95 response time under 3 seconds with the local fake models used in tests.
 - Every Must requirement covered by a milestone and a test.
+
+## Top risks
+Provider outage or price change, poor retrieval quality, personal data in tickets, scope creep.
