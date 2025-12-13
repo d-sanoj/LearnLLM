@@ -21,3 +21,8 @@ A milestone is an observable outcome ("search returns cited answers for the poli
 ## Code
 
 `risk_register.py` scores and sorts risks, filters the ones above a threshold, and checks that every Must requirement is covered by at least one milestone. `load_risks()` reads a register from YAML (PyYAML's `safe_load`), so risks can live in a reviewable text file. `capstone_charter.md` is the first draft of the charter for the course's capstone product, written using these tools.
+
+## Exercises
+
+1. Add a risk for "model provider changes pricing" and see where it ranks.
+2. Add a check that no more than 60% of effort is Must.
