@@ -26,3 +26,14 @@ A milestone is an observable outcome ("search returns cited answers for the poli
 
 1. Add a risk for "model provider changes pricing" and see where it ranks.
 2. Add a check that no more than 60% of effort is Must.
+
+## Run it
+
+```bash
+cd course/01-sdlc-planning
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -r requirements.txt   # once per module
+cd 06-risks-scope-milestones
+python risk_register.py
+pytest -q
+```
