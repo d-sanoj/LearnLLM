@@ -2,14 +2,14 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **10 of 243 lessons**.
+Progress: **11 of 243 lessons**.
 
 ## Modules
 
 | Module | Topic | Lessons done |
 |---|---|---|
 | 00 | [Orientation & Dev Environment](00-orientation/) | 5 / 5 |
-| 01 | [SDLC & Planning Fundamentals](01-sdlc-planning/) | 5 / 6 |
+| 01 | [SDLC & Planning Fundamentals](01-sdlc-planning/) | 6 / 6 |
 | 02 | Python for AI Engineering | 0 / 7 |
 | 03 | Code Quality & Enterprise Project Structure | 0 / 10 |
 | 04 | Layered Architecture & MVC | 0 / 7 |
@@ -56,3 +56,4 @@ Software lifecycle, requirements, design docs and estimation before any code.
 | 03 | [Non-functional requirements and SLOs](01-sdlc-planning/03-nfr-slos/) | Google SRE book (2016) |
 | 04 | [Design docs and ADRs](01-sdlc-planning/04-design-docs-adrs/) | ADRs (Nygard, Nov 2011) |
 | 05 | [Estimation and forecasting](01-sdlc-planning/05-estimation/) | Planning poker (2002), Monte Carlo method (1940s) |
+| 06 | [Risks, scope and milestones](01-sdlc-planning/06-risks-scope-milestones/) | MoSCoW (1994) |
