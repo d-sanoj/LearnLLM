@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **11 of 243 lessons**.
+Progress: **13 of 243 lessons**.
 
 ## Modules
 
@@ -10,7 +10,7 @@ Progress: **11 of 243 lessons**.
 |---|---|---|
 | 00 | [Orientation & Dev Environment](00-orientation/) | 5 / 5 |
 | 01 | [SDLC & Planning Fundamentals](01-sdlc-planning/) | 6 / 6 |
-| 02 | Python for AI Engineering | 0 / 7 |
+| 02 | [Python for AI Engineering](02-python-for-ai/) | 2 / 7 |
 | 03 | Code Quality & Enterprise Project Structure | 0 / 10 |
 | 04 | Layered Architecture & MVC | 0 / 7 |
 | 05 | LLM Fundamentals | 0 / 15 |
@@ -57,3 +57,12 @@ Software lifecycle, requirements, design docs and estimation before any code.
 | 04 | [Design docs and ADRs](01-sdlc-planning/04-design-docs-adrs/) | ADRs (Nygard, Nov 2011) |
 | 05 | [Estimation and forecasting](01-sdlc-planning/05-estimation/) | Planning poker (2002), Monte Carlo method (1940s) |
 | 06 | [Risks, scope and milestones](01-sdlc-planning/06-risks-scope-milestones/) | MoSCoW (1994) |
+
+## 02 · Python for AI Engineering
+
+Modern Python used throughout AI services.
+
+| # | Lesson | Existed since |
+|---|---|---|
+| 01 | [Modern Python features](02-python-for-ai/01-modern-python/) | Type hints (3.5, Sep 2015), dataclasses (3.7, 2018), match (3.10, 2021) |
+| 02 | [Typing, Protocols and generics](02-python-for-ai/02-typing-protocols/) | Protocol (PEP 544, Python 3.8, Oct 2019) |
