@@ -19,3 +19,5 @@ pytest -q
 |---|---|---|
 | 01 | [Modern Python features](01-modern-python/) | Type hints (3.5, Sep 2015), dataclasses (3.7, 2018), match (3.10, 2021) |
 | 02 | [Typing, Protocols and generics](02-typing-protocols/) | Protocol (PEP 544, Python 3.8, Oct 2019) |
+| 03 | [Data validation with Pydantic v2](03-pydantic-validation/) | Pydantic v2.0 (Jun 30 2023) |
+| 04 | [Async Python for I/O-bound work](04-asyncio-basics/) | asyncio (2014), async/await (2015), TaskGroup (3.11, Oct 2022) |
