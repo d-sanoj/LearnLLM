@@ -38,3 +38,10 @@ def test_top_k_orders_and_clamps():
     assert top_k(scores, 10) == [1, 3, 2, 0]
     with pytest.raises(ValueError):
         top_k(scores, 0)
+
+
+def test_search_returns_index_and_score():
+    m = np.array([[1.0, 0.0], [0.0, 1.0], [1.0, 1.0]])
+    hits = search(np.array([1.0, 0.1]), m, k=2)
+    assert [i for i, _ in hits] == [0, 2]
+    assert hits[0][1] > hits[1][1]
