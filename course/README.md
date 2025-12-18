@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **15 of 243 lessons**.
+Progress: **16 of 243 lessons**.
 
 ## Modules
 
@@ -10,7 +10,7 @@ Progress: **15 of 243 lessons**.
 |---|---|---|
 | 00 | [Orientation & Dev Environment](00-orientation/) | 5 / 5 |
 | 01 | [SDLC & Planning Fundamentals](01-sdlc-planning/) | 6 / 6 |
-| 02 | [Python for AI Engineering](02-python-for-ai/) | 4 / 7 |
+| 02 | [Python for AI Engineering](02-python-for-ai/) | 5 / 7 |
 | 03 | Code Quality & Enterprise Project Structure | 0 / 10 |
 | 04 | Layered Architecture & MVC | 0 / 7 |
 | 05 | LLM Fundamentals | 0 / 15 |
@@ -68,3 +68,4 @@ Modern Python used throughout AI services.
 | 02 | [Typing, Protocols and generics](02-python-for-ai/02-typing-protocols/) | Protocol (PEP 544, Python 3.8, Oct 2019) |
 | 03 | [Data validation with Pydantic v2](02-python-for-ai/03-pydantic-validation/) | Pydantic v2.0 (Jun 30 2023) |
 | 04 | [Async Python for I/O-bound work](02-python-for-ai/04-asyncio-basics/) | asyncio (2014), async/await (2015), TaskGroup (3.11, Oct 2022) |
+| 05 | [NumPy vectors for ML](02-python-for-ai/05-numpy-vectors/) | NumPy (2006) |

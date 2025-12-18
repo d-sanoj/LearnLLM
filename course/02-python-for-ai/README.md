@@ -21,3 +21,4 @@ pytest -q
 | 02 | [Typing, Protocols and generics](02-typing-protocols/) | Protocol (PEP 544, Python 3.8, Oct 2019) |
 | 03 | [Data validation with Pydantic v2](03-pydantic-validation/) | Pydantic v2.0 (Jun 30 2023) |
 | 04 | [Async Python for I/O-bound work](04-asyncio-basics/) | asyncio (2014), async/await (2015), TaskGroup (3.11, Oct 2022) |
+| 05 | [NumPy vectors for ML](05-numpy-vectors/) | NumPy (2006) |

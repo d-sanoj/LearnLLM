@@ -8,8 +8,10 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | ADR | Architecture Decision Record: a short document capturing one decision and its context | [01.04](01-sdlc-planning/04-design-docs-adrs/) |
 | Artifact | A concrete output of a phase (document, test report, runbook) | [01.01](01-sdlc-planning/01-what-is-sdlc/) |
 | Atomic commit | A commit containing one logical change | [00.03](00-orientation/03-git-workflow/) |
+| Broadcasting | NumPy's rule for combining arrays of different shapes | [02.05](02-python-for-ai/05-numpy-vectors/) |
 | Conventional Commits | A message convention: `type(scope): summary` | [00.03](00-orientation/03-git-workflow/) |
 | Coroutine | A function defined with `async def` that can pause at `await` | [02.04](02-python-for-ai/04-asyncio-basics/) |
+| Cosine similarity | The cosine of the angle between two vectors; 1 means the same direction | [02.05](02-python-for-ai/05-numpy-vectors/) |
 | Dataclass | A class whose boilerplate methods are generated from annotated fields | [02.01](02-python-for-ai/01-modern-python/) |
 | Error budget | The amount of unreliability an SLO allows | [01.03](01-sdlc-planning/03-nfr-slos/) |
 | Harness | A script that runs checks the same way every time | [00.05](00-orientation/05-verify-harness/) |
