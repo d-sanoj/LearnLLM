@@ -1,0 +1,20 @@
+# Files, JSON and streaming data
+
+Module 02 · Python for AI Engineering · lesson 6 of 7
+
+**Goal.** Generators and JSONL for large corpora; memory-safe batching.
+
+## Process data that does not fit in memory
+
+Corpora can be gigabytes. A **generator** (`yield`, Python 2.2, 2001) produces items one at a time, so memory stays flat no matter how large the input. **Pipelines** chain generators: read lines, parse, filter, batch.
+
+Tools:
+
+- `for line in file` already streams.
+- **JSON Lines** (one JSON object per line) is the standard format for large datasets and training data because you can append and stream it.
+- `itertools.batched` (Python 3.12, October 2023) groups an iterable into tuples of size n; older code used `islice` loops.
+- `itertools.islice`, `chain` and `tee` compose streams.
+
+## Code
+
+`streaming.py` reads a JSONL file lazily (skipping blank lines and reporting the line number of bad JSON), filters records, batches them, and writes JSONL back. Tests prove laziness by consuming only the first record of a generator and checking that later lines were never parsed.
