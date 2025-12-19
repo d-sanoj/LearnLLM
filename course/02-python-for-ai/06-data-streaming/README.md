@@ -18,3 +18,5 @@ Tools:
 ## Code
 
 `streaming.py` reads a JSONL file lazily (skipping blank lines and reporting the line number of bad JSON), filters records, batches them, and writes JSONL back. Tests prove laziness by consuming only the first record of a generator and checking that later lines were never parsed.
+
+This shape reappears in the RAG ingestion pipeline: load → clean → chunk → embed in batches → store.
