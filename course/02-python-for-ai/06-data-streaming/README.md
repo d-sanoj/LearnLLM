@@ -35,3 +35,7 @@ uv pip install -r requirements.txt   # once per module
 cd 06-data-streaming
 pytest -q
 ```
+
+## Existed since
+
+Everything used in this lesson was publicly available before the commit date:
