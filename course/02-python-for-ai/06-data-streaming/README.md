@@ -25,3 +25,13 @@ This shape reappears in the RAG ingestion pipeline: load → clean → chunk →
 
 1. Add a `count_by(key)` reducer that never holds all records.
 2. Write a generator that yields overlapping windows of size n.
+
+## Run it
+
+```bash
+cd course/02-python-for-ai
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -r requirements.txt   # once per module
+cd 06-data-streaming
+pytest -q
+```
