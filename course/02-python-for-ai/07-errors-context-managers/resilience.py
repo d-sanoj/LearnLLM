@@ -23,3 +23,13 @@ class PermanentError(AppError):
 
 class Elapsed:
     seconds: float = 0.0
+
+
+@contextmanager
+def timer() -> Iterator[Elapsed]:
+    elapsed = Elapsed()
+    start = time.perf_counter()
+    try:
+        yield elapsed
+    finally:
+        elapsed.seconds = time.perf_counter() - start
