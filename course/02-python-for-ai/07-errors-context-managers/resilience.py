@@ -1,0 +1,13 @@
+"""Exception hierarchy, a timer context manager and a retry decorator."""
+
+from __future__ import annotations
+
+import functools
+import time
+from collections.abc import Callable, Iterator
+from contextlib import contextmanager
+from typing import Any
+
+
+class AppError(Exception):
+    """Base class for errors raised by this application."""
