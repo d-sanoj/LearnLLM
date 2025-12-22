@@ -22,3 +22,4 @@ pytest -q
 | 03 | [Data validation with Pydantic v2](03-pydantic-validation/) | Pydantic v2.0 (Jun 30 2023) |
 | 04 | [Async Python for I/O-bound work](04-asyncio-basics/) | asyncio (2014), async/await (2015), TaskGroup (3.11, Oct 2022) |
 | 05 | [NumPy vectors for ML](05-numpy-vectors/) | NumPy (2006) |
+| 06 | [Files, JSON and streaming data](06-data-streaming/) | Generators (PEP 255, 2001), JSON Lines (2013) |
