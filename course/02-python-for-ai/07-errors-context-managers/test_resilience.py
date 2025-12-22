@@ -14,3 +14,18 @@ def test_timer_records_even_on_error():
         raise RuntimeError("x")
     assert t.seconds >= 0.0
     assert isinstance(t.seconds, float)
+
+
+def test_retry_succeeds_after_transient_failures_with_backoff():
+    calls, sleeps = [], []
+
+    @retry(attempts=4, base_delay=1.0, sleep=sleeps.append)
+    def flaky():
+        calls.append(1)
+        if len(calls) < 3:
+            raise TransientError("rate limited")
+        return "ok"
+
+    assert flaky() == "ok"
+    assert len(calls) == 3
+    assert sleeps == [1.0, 2.0]
