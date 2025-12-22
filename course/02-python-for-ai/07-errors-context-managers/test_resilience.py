@@ -29,3 +29,13 @@ def test_retry_succeeds_after_transient_failures_with_backoff():
     assert flaky() == "ok"
     assert len(calls) == 3
     assert sleeps == [1.0, 2.0]
+
+
+def test_retry_gives_up_and_adds_note():
+    @retry(attempts=2, sleep=lambda s: None)
+    def always():
+        raise TransientError("down")
+
+    with pytest.raises(TransientError) as info:
+        always()
+    assert "gave up after 2 attempts" in info.value.__notes__
