@@ -19,3 +19,7 @@ class TransientError(AppError):
 
 class PermanentError(AppError):
     """Will not succeed on retry (bad input, auth failure)."""
+
+
+class Elapsed:
+    seconds: float = 0.0
