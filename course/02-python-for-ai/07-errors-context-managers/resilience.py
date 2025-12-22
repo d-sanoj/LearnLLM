@@ -15,3 +15,7 @@ class AppError(Exception):
 
 class TransientError(AppError):
     """May succeed if tried again (timeout, rate limit)."""
+
+
+class PermanentError(AppError):
+    """Will not succeed on retry (bad input, auth failure)."""
