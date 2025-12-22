@@ -11,3 +11,7 @@ from typing import Any
 
 class AppError(Exception):
     """Base class for errors raised by this application."""
+
+
+class TransientError(AppError):
+    """May succeed if tried again (timeout, rate limit)."""
