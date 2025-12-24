@@ -7,3 +7,10 @@ Module 02 · Python for AI Engineering · lesson 7 of 7
 ## Fail clearly, clean up reliably
 
 Production AI systems fail in many ways: timeouts, rate limits, malformed output. Good error handling makes failures **specific**, **recoverable where sensible** and **visible**.
+
+- **Custom exceptions** form a small hierarchy rooted in one base class, so callers can catch "anything from this library" or one precise case.
+- **Exception chaining** (`raise X from error`, Python 3, 2008) keeps the original cause.
+- **Context managers** (`with`, Python 2.5, 2006; `contextlib.contextmanager`) guarantee cleanup: close files, release locks, stop timers.
+- **Retry with backoff** handles transient errors. Retry only errors that can succeed later, never validation errors.
+- Never write a bare `except:`; catch what you can handle.
+- Python 3.11 (October 2022) added `ExceptionGroup` and `add_note()`.
