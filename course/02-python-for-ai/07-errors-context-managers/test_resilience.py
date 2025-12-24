@@ -39,3 +39,16 @@ def test_retry_gives_up_and_adds_note():
     with pytest.raises(TransientError) as info:
         always()
     assert "gave up after 2 attempts" in info.value.__notes__
+
+
+def test_permanent_errors_are_not_retried():
+    calls = []
+
+    @retry(attempts=5, sleep=lambda s: None)
+    def bad():
+        calls.append(1)
+        raise PermanentError("invalid key")
+
+    with pytest.raises(PermanentError):
+        bad()
+    assert len(calls) == 1
