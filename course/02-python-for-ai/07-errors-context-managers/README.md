@@ -14,3 +14,7 @@ Production AI systems fail in many ways: timeouts, rate limits, malformed output
 - **Retry with backoff** handles transient errors. Retry only errors that can succeed later, never validation errors.
 - Never write a bare `except:`; catch what you can handle.
 - Python 3.11 (October 2022) added `ExceptionGroup` and `add_note()`.
+
+## Code
+
+`resilience.py` has an exception hierarchy (`AppError`, `TransientError`, `PermanentError`), a `timer` context manager that records elapsed time even when the body raises, and a `retry` decorator that retries `TransientError` with exponential backoff and an injectable sleep function, so tests run instantly.
