@@ -20,3 +20,8 @@ Production AI systems fail in many ways: timeouts, rate limits, malformed output
 `resilience.py` has an exception hierarchy (`AppError`, `TransientError`, `PermanentError`), a `timer` context manager that records elapsed time even when the body raises, and a `retry` decorator that retries `TransientError` with exponential backoff and an injectable sleep function, so tests run instantly.
 
 Later lessons use the `tenacity` library for the same job; understanding this version first makes its options obvious.
+
+## Exercises
+
+1. Add jitter to the backoff and test it with a fixed seed.
+2. Make `retry` accept a tuple of retryable exception types.
