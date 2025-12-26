@@ -25,3 +25,13 @@ Later lessons use the `tenacity` library for the same job; understanding this ve
 
 1. Add jitter to the backoff and test it with a fixed seed.
 2. Make `retry` accept a tuple of retryable exception types.
+
+## Run it
+
+```bash
+cd course/02-python-for-ai
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -r requirements.txt   # once per module
+cd 07-errors-context-managers
+pytest -q
+```
