@@ -39,3 +39,5 @@ pytest -q
 ## Existed since
 
 Everything used in this lesson was publicly available before the commit date:
+
+- with statement (PEP 343, 2006), ExceptionGroup (3.11, Oct 2022)
