@@ -1,0 +1,17 @@
+from typed_service import USERS, find_user, total_length
+
+
+def wrong_arg() -> int:
+    return total_length("not a list")
+
+
+def wrong_return() -> str:
+    return 42
+
+
+def maybe_none() -> str:
+    return find_user(1).name
+
+
+def missing_attr() -> int:
+    return USERS[1].nickname

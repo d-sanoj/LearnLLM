@@ -1,0 +1,23 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "aiservice"
+version = "0.1.0"
+description = "A tiny installable package used to teach src layout."
+requires-python = ">=3.12"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+aiservice-hello = "aiservice:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/aiservice"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

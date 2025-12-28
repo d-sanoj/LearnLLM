@@ -1,0 +1,24 @@
+# 03 · Code Quality & Enterprise Project Structure
+
+The standard enterprise Python project: layout, quality gates, config and logging.
+
+## Environment
+
+`requirements.in` lists what the lessons import directly; `requirements.txt` is the full lock with `uv pip compile --exclude-newer 2025-12-26T20:52:02Z`, so every version is one that was published before the module's first lesson.
+
+```bash
+cd course/03-code-quality
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -r requirements.txt
+pytest -q
+```
+
+## Lessons
+
+| # | Lesson | Existed since |
+|---|---|---|
+| 01 | [src layout and pyproject.toml](01-src-layout-packaging/) | PEP 517/518 (2015-16), PEP 621 (2021) |
+| 02 | [Enterprise folder structure](02-enterprise-folder-structure/) | Twelve-Factor App (2011) |
+| 03 | [Linting and formatting with Ruff](03-linting-formatting-ruff/) | Ruff first release (Aug 2022) |
+| 04 | [Static typing with mypy](04-static-typing-mypy/) | PEP 484 (2015), mypy 1.x (2023) |
+| 05 | [Testing with pytest](05-pytest-fundamentals/) | pytest (2010) |

@@ -1,0 +1,9 @@
+hypothesis
+mypy
+pre-commit
+pydantic-settings
+pytest
+pytest-cov
+pyyaml
+ruff
+structlog
