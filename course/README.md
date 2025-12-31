@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **23 of 243 lessons**.
+Progress: **24 of 243 lessons**.
 
 ## Modules
 
@@ -11,7 +11,7 @@ Progress: **23 of 243 lessons**.
 | 00 | [Orientation & Dev Environment](00-orientation/) | 5 / 5 |
 | 01 | [SDLC & Planning Fundamentals](01-sdlc-planning/) | 6 / 6 |
 | 02 | [Python for AI Engineering](02-python-for-ai/) | 7 / 7 |
-| 03 | [Code Quality & Enterprise Project Structure](03-code-quality/) | 5 / 10 |
+| 03 | [Code Quality & Enterprise Project Structure](03-code-quality/) | 6 / 10 |
 | 04 | Layered Architecture & MVC | 0 / 7 |
 | 05 | LLM Fundamentals | 0 / 15 |
 | 06 | Prompt Engineering | 0 / 8 |
@@ -83,3 +83,4 @@ The standard enterprise Python project: layout, quality gates, config and loggin
 | 03 | [Linting and formatting with Ruff](03-code-quality/03-linting-formatting-ruff/) | Ruff first release (Aug 2022) |
 | 04 | [Static typing with mypy](03-code-quality/04-static-typing-mypy/) | PEP 484 (2015), mypy 1.x (2023) |
 | 05 | [Testing with pytest](03-code-quality/05-pytest-fundamentals/) | pytest (2010) |
+| 06 | [Test design, fakes and coverage](03-code-quality/06-test-design-coverage/) | Test pyramid (Cohn, 2009) |

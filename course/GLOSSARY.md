@@ -8,6 +8,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | ADR | Architecture Decision Record: a short document capturing one decision and its context | [01.04](01-sdlc-planning/04-design-docs-adrs/) |
 | Artifact | A concrete output of a phase (document, test report, runbook) | [01.01](01-sdlc-planning/01-what-is-sdlc/) |
 | Atomic commit | A commit containing one logical change | [00.03](00-orientation/03-git-workflow/) |
+| Branch coverage | Measuring which decision outcomes (if/else paths) tests exercised | [03.06](03-code-quality/06-test-design-coverage/) |
 | Broadcasting | NumPy's rule for combining arrays of different shapes | [02.05](02-python-for-ai/05-numpy-vectors/) |
 | Context manager | An object used with `with` that guarantees setup and cleanup | [02.07](02-python-for-ai/07-errors-context-managers/) |
 | Conventional Commits | A message convention: `type(scope): summary` | [00.03](00-orientation/03-git-workflow/) |
@@ -40,6 +41,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | SLO | A target for a service level indicator over a time window | [01.03](01-sdlc-planning/03-nfr-slos/) |
 | src layout | Keeping the package under `src/` so tests must import the installed copy | [03.01](03-code-quality/01-src-layout-packaging/) |
 | Story point | A relative unit of size for a story, not an hour count | [01.05](01-sdlc-planning/05-estimation/) |
+| Test double | A stand-in for a real dependency in a test (stub, spy, mock, fake) | [03.06](03-code-quality/06-test-design-coverage/) |
 | Twelve-Factor App | A 2011 methodology for building portable, deployable services | [03.02](03-code-quality/02-enterprise-folder-structure/) |
 | Type hint | An annotation describing the expected type of a value | [03.04](03-code-quality/04-static-typing-mypy/) |
 | User story | A one-sentence statement of who wants what and why | [01.02](01-sdlc-planning/02-requirements-user-stories/) |

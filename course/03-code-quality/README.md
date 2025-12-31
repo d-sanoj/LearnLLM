@@ -22,3 +22,4 @@ pytest -q
 | 03 | [Linting and formatting with Ruff](03-linting-formatting-ruff/) | Ruff first release (Aug 2022) |
 | 04 | [Static typing with mypy](04-static-typing-mypy/) | PEP 484 (2015), mypy 1.x (2023) |
 | 05 | [Testing with pytest](05-pytest-fundamentals/) | pytest (2010) |
+| 06 | [Test design, fakes and coverage](06-test-design-coverage/) | Test pyramid (Cohn, 2009) |
