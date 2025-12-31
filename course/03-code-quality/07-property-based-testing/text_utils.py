@@ -24,3 +24,7 @@ def chunk_text(text: str, size: int, overlap: int = 0) -> list[str]:
         if start + size >= len(text):
             break
     return chunks
+
+
+def slugify(text: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
