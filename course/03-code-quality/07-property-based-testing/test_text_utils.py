@@ -25,3 +25,12 @@ def test_overlap_chunks_reconstruct_text(text, size, data):
     rebuilt = chunks[0] + "".join(c[overlap:] for c in chunks[1:])
     assert rebuilt == text
     assert all(len(c) <= size for c in chunks)
+
+
+@given(st.text())
+@example("  Hello,   World!  ")
+def test_slugify_idempotent_and_clean(text):
+    slug = slugify(text)
+    assert slugify(slug) == slug
+    assert all(c.isascii() and (c.isalnum() or c == "-") for c in slug)
+    assert not slug.startswith("-") and not slug.endswith("-")
