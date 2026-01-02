@@ -16,3 +16,12 @@ def test_chunks_respect_size_and_cover_text(text, size):
     chunks = chunk_text(text, size)
     assert all(0 < len(c) <= size for c in chunks)
     assert "".join(chunks) == text
+
+
+@given(st.text(min_size=1), st.integers(min_value=2, max_value=30), st.data())
+def test_overlap_chunks_reconstruct_text(text, size, data):
+    overlap = data.draw(st.integers(min_value=0, max_value=size - 1))
+    chunks = chunk_text(text, size, overlap)
+    rebuilt = chunks[0] + "".join(c[overlap:] for c in chunks[1:])
+    assert rebuilt == text
+    assert all(len(c) <= size for c in chunks)
