@@ -34,3 +34,9 @@ def test_slugify_idempotent_and_clean(text):
     assert slugify(slug) == slug
     assert all(c.isascii() and (c.isalnum() or c == "-") for c in slug)
     assert not slug.startswith("-") and not slug.endswith("-")
+
+
+def test_chunk_examples():
+    assert chunk_text("abcdefg", 3) == ["abc", "def", "g"]
+    assert chunk_text("abcdefg", 3, 1) == ["abc", "cde", "efg"]
+    assert chunk_text("", 3) == []
