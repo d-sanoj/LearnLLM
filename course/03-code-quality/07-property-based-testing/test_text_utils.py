@@ -40,3 +40,10 @@ def test_chunk_examples():
     assert chunk_text("abcdefg", 3) == ["abc", "def", "g"]
     assert chunk_text("abcdefg", 3, 1) == ["abc", "cde", "efg"]
     assert chunk_text("", 3) == []
+
+
+def test_chunk_validation():
+    with pytest.raises(ValueError):
+        chunk_text("abc", 0)
+    with pytest.raises(ValueError):
+        chunk_text("abc", 3, 3)
