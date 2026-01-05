@@ -15,3 +15,7 @@ Example-based tests check the inputs you thought of. **Property-based testing** 
 - **Idempotence**: `normalize(normalize(x)) == normalize(x)`.
 - **Oracle**: compare a fast implementation to a slow, obviously correct one.
 - **Bounds**: no chunk longer than the limit.
+
+## Code
+
+`text_utils.py` has `normalize_whitespace`, `chunk_text` (fixed-size chunks with overlap) and a `slugify`. `test_text_utils.py` states properties with `@given` and strategies such as `st.text()` and `st.integers(min_value=...)`, plus two ordinary example tests so the properties have concrete anchors.
