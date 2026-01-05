@@ -19,3 +19,7 @@ Example-based tests check the inputs you thought of. **Property-based testing** 
 ## Code
 
 `text_utils.py` has `normalize_whitespace`, `chunk_text` (fixed-size chunks with overlap) and a `slugify`. `test_text_utils.py` states properties with `@given` and strategies such as `st.text()` and `st.integers(min_value=...)`, plus two ordinary example tests so the properties have concrete anchors.
+
+## Using it in practice
+
+Hypothesis stores failing examples in a local `.hypothesis/` database, which is git-ignored here. Use `@settings(max_examples=...)` to tune cost, and `@example(...)` to pin a past bug as a permanent regression test.
