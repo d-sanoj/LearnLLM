@@ -25,3 +25,8 @@ Example-based tests check the inputs you thought of. **Property-based testing** 
 Hypothesis stores failing examples in a local `.hypothesis/` database, which is git-ignored here. Use `@settings(max_examples=...)` to tune cost, and `@example(...)` to pin a past bug as a permanent regression test.
 
 Property tests are especially good for **text processing**, the heart of RAG ingestion later in the course.
+
+## Exercises
+
+1. Break `chunk_text` on purpose (drop the last chunk) and read the shrunk counterexample.
+2. Add a property for `slugify` idempotence.
