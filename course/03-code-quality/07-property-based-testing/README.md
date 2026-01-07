@@ -30,3 +30,13 @@ Property tests are especially good for **text processing**, the heart of RAG ing
 
 1. Break `chunk_text` on purpose (drop the last chunk) and read the shrunk counterexample.
 2. Add a property for `slugify` idempotence.
+
+## Run it
+
+```bash
+cd course/03-code-quality
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -r requirements.txt   # once per module
+cd 07-property-based-testing
+pytest -q
+```
