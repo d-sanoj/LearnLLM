@@ -44,3 +44,5 @@ pytest -q
 ## Existed since
 
 Everything used in this lesson was publicly available before the commit date:
+
+- QuickCheck (1999), Hypothesis (2013)
