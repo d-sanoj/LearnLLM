@@ -26,3 +26,8 @@ class Settings(BaseSettings):
             if not self.api_key.get_secret_value():
                 raise ValueError("api_key is required in production")
         return self
+
+
+@lru_cache
+def get_settings() -> Settings:
+    return Settings()
