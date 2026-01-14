@@ -26,3 +26,9 @@ def test_env_file_is_read_but_environment_wins(tmp_path, monkeypatch):
     assert Settings(_env_file=env_file).request_timeout == 7.0
     monkeypatch.setenv("APP_REQUEST_TIMEOUT", "3")
     assert Settings(_env_file=env_file).request_timeout == 3.0
+
+
+def test_secret_is_hidden_in_repr():
+    s = make(api_key="super-secret")
+    assert "super-secret" not in repr(s) and "super-secret" not in str(s)
+    assert s.api_key.get_secret_value() == "super-secret"
