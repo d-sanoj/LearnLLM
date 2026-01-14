@@ -18,3 +18,11 @@ def test_environment_variables_override_defaults(monkeypatch):
     monkeypatch.setenv("APP_DEBUG", "true")
     s = make()
     assert s.request_timeout == 5.0 and s.debug is True
+
+
+def test_env_file_is_read_but_environment_wins(tmp_path, monkeypatch):
+    env_file = tmp_path / ".env"
+    env_file.write_text("APP_REQUEST_TIMEOUT=7\nAPP_ENVIRONMENT=test\n")
+    assert Settings(_env_file=env_file).request_timeout == 7.0
+    monkeypatch.setenv("APP_REQUEST_TIMEOUT", "3")
+    assert Settings(_env_file=env_file).request_timeout == 3.0
