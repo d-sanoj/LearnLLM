@@ -32,3 +32,11 @@ def test_secret_is_hidden_in_repr():
     s = make(api_key="super-secret")
     assert "super-secret" not in repr(s) and "super-secret" not in str(s)
     assert s.api_key.get_secret_value() == "super-secret"
+
+
+def test_production_rules():
+    with pytest.raises(ValidationError, match="api_key is required"):
+        make(environment="production")
+    with pytest.raises(ValidationError, match="debug must be off"):
+        make(environment="production", api_key="k", debug=True)
+    assert make(environment="production", api_key="k").environment == "production"
