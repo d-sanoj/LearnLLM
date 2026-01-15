@@ -40,3 +40,8 @@ def test_production_rules():
     with pytest.raises(ValidationError, match="debug must be off"):
         make(environment="production", api_key="k", debug=True)
     assert make(environment="production", api_key="k").environment == "production"
+
+
+def test_invalid_values_fail_fast():
+    with pytest.raises(ValidationError):
+        make(request_timeout=0)
