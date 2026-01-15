@@ -45,3 +45,10 @@ def test_production_rules():
 def test_invalid_values_fail_fast():
     with pytest.raises(ValidationError):
         make(request_timeout=0)
+
+
+def test_get_settings_is_cached(monkeypatch):
+    get_settings.cache_clear()
+    monkeypatch.setenv("APP_ENVIRONMENT", "test")
+    assert get_settings() is get_settings()
+    get_settings.cache_clear()
