@@ -7,3 +7,7 @@ Module 03 · Code Quality & Enterprise Project Structure · lesson 8 of 10
 ## Configuration is not code
 
 The third factor of the **Twelve-Factor App** (2011) says: store config in the environment. Database URLs, API keys and feature flags differ per deployment (laptop, test, production) and must change without a code change. Secrets must never be committed to Git.
+
+## pydantic-settings
+
+`pydantic-settings` (split out of Pydantic when version 2 shipped in June 2023) loads a typed `Settings` class from environment variables and optional `.env` files. You get validation (a bad port fails at startup, not at request time), defaults and documentation in one place.
