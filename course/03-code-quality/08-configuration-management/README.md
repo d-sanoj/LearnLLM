@@ -22,3 +22,7 @@ Key features used here:
 ## Code
 
 `settings.py` defines `Settings` (environment name, debug flag, database URL, API key, request timeout) with validators (production forbids `debug=True`), and `get_settings()` cached with `lru_cache` so the app reads configuration once. Tests use `monkeypatch.setenv` and pass `_env_file=` explicitly so they never read a developer's real `.env`.
+
+## Habits
+
+Fail fast on startup, never log secrets, and keep one `Settings` object created at the composition root and passed down, not imported everywhere.
