@@ -18,3 +18,7 @@ Key features used here:
 - `SecretStr` hides a value in `repr` and logs; call `.get_secret_value()` only where needed.
 - **Precedence**: explicit arguments, then environment variables, then `.env`, then defaults.
 - `.env.example` documents the variables with fake values; the real `.env` is git-ignored.
+
+## Code
+
+`settings.py` defines `Settings` (environment name, debug flag, database URL, API key, request timeout) with validators (production forbids `debug=True`), and `get_settings()` cached with `lru_cache` so the app reads configuration once. Tests use `monkeypatch.setenv` and pass `_env_file=` explicitly so they never read a developer's real `.env`.
