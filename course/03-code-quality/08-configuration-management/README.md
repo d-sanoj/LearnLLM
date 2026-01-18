@@ -11,3 +11,10 @@ The third factor of the **Twelve-Factor App** (2011) says: store config in the e
 ## pydantic-settings
 
 `pydantic-settings` (split out of Pydantic when version 2 shipped in June 2023) loads a typed `Settings` class from environment variables and optional `.env` files. You get validation (a bad port fails at startup, not at request time), defaults and documentation in one place.
+
+Key features used here:
+
+- `env_prefix="APP_"` namespaces variables.
+- `SecretStr` hides a value in `repr` and logs; call `.get_secret_value()` only where needed.
+- **Precedence**: explicit arguments, then environment variables, then `.env`, then defaults.
+- `.env.example` documents the variables with fake values; the real `.env` is git-ignored.
