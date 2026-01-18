@@ -26,3 +26,8 @@ Key features used here:
 ## Habits
 
 Fail fast on startup, never log secrets, and keep one `Settings` object created at the composition root and passed down, not imported everywhere.
+
+## Exercises
+
+1. Add `APP_ALLOWED_ORIGINS` as a comma-separated list.
+2. Add a `staging` environment with its own default timeout.
