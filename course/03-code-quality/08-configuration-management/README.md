@@ -31,3 +31,13 @@ Fail fast on startup, never log secrets, and keep one `Settings` object created 
 
 1. Add `APP_ALLOWED_ORIGINS` as a comma-separated list.
 2. Add a `staging` environment with its own default timeout.
+
+## Run it
+
+```bash
+cd course/03-code-quality
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -r requirements.txt   # once per module
+cd 08-configuration-management
+pytest -q
+```
