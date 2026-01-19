@@ -39,11 +39,13 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | pyproject.toml | The standard file for project metadata and tool configuration | [03.01](03-code-quality/01-src-layout-packaging/) |
 | Risk register | A scored list of what might go wrong with owners and mitigations | [01.06](01-sdlc-planning/06-risks-scope-milestones/) |
 | SDLC | The stages software passes through from idea to retirement | [01.01](01-sdlc-planning/01-what-is-sdlc/) |
+| SecretStr | A Pydantic type that hides its value in repr and logs | [03.08](03-code-quality/08-configuration-management/) |
 | Shrinking | Reducing a failing generated input to the smallest example | [03.07](03-code-quality/07-property-based-testing/) |
 | SLO | A target for a service level indicator over a time window | [01.03](01-sdlc-planning/03-nfr-slos/) |
 | src layout | Keeping the package under `src/` so tests must import the installed copy | [03.01](03-code-quality/01-src-layout-packaging/) |
 | Story point | A relative unit of size for a story, not an hour count | [01.05](01-sdlc-planning/05-estimation/) |
 | Test double | A stand-in for a real dependency in a test (stub, spy, mock, fake) | [03.06](03-code-quality/06-test-design-coverage/) |
 | Twelve-Factor App | A 2011 methodology for building portable, deployable services | [03.02](03-code-quality/02-enterprise-folder-structure/) |
+| Twelve-Factor config | Keeping per-deployment settings in environment variables | [03.08](03-code-quality/08-configuration-management/) |
 | Type hint | An annotation describing the expected type of a value | [03.04](03-code-quality/04-static-typing-mypy/) |
 | User story | A one-sentence statement of who wants what and why | [01.02](01-sdlc-planning/02-requirements-user-stories/) |

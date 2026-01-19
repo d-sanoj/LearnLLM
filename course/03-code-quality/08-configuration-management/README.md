@@ -45,3 +45,5 @@ pytest -q
 ## Existed since
 
 Everything used in this lesson was publicly available before the commit date:
+
+- Twelve-Factor config (2011), pydantic-settings 2.x (Jun 2023)
