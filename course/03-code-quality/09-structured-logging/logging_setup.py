@@ -40,3 +40,7 @@ def bind_request(request_id: str | None = None) -> str:
     structlog.contextvars.clear_contextvars()
     structlog.contextvars.bind_contextvars(request_id=request_id)
     return request_id
+
+
+def get_logger(name: str = "app") -> Any:
+    return structlog.get_logger(name)
