@@ -35,3 +35,13 @@ def test_new_request_gets_new_id():
     assert first != second
     get_logger().info("x")
     assert lines(stream)[0]["request_id"] == second
+
+
+def test_sensitive_keys_are_redacted():
+    stream = io.StringIO()
+    configure(stream)
+    get_logger().info("login", user="ada", password="hunter2", Authorization="Bearer abc")
+    (event,) = lines(stream)
+    assert event["user"] == "ada"
+    assert event["password"] == "***" and event["Authorization"] == "***"
+    assert "hunter2" not in stream.getvalue() and "abc" not in stream.getvalue()
