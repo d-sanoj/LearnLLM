@@ -26,3 +26,12 @@ def test_correlation_id_is_on_every_line():
     log.warning("slow", latency_ms=900)
     assert rid == "req-123"
     assert [e["request_id"] for e in lines(stream)] == ["req-123", "req-123"]
+
+
+def test_new_request_gets_new_id():
+    stream = io.StringIO()
+    configure(stream)
+    first, second = bind_request(), bind_request()
+    assert first != second
+    get_logger().info("x")
+    assert lines(stream)[0]["request_id"] == second
