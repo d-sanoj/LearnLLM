@@ -15,3 +15,14 @@ def test_events_are_json_with_level_and_timestamp():
     (event,) = lines(stream)
     assert event["event"] == "ticket_created" and event["ticket_id"] == 7
     assert event["level"] == "info" and event["timestamp"].endswith("Z")
+
+
+def test_correlation_id_is_on_every_line():
+    stream = io.StringIO()
+    configure(stream)
+    rid = bind_request("req-123")
+    log = get_logger()
+    log.info("start")
+    log.warning("slow", latency_ms=900)
+    assert rid == "req-123"
+    assert [e["request_id"] for e in lines(stream)] == ["req-123", "req-123"]
