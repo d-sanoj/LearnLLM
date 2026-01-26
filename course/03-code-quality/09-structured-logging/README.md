@@ -21,3 +21,7 @@ Plain-text log lines are easy to write and hard to search. **Structured logging*
 2. Include a correlation ID on every line of a request.
 3. Never log secrets or personal data; redact by key name.
 4. Log decisions and outcomes, not every variable.
+
+## Code
+
+`logging_setup.py` configures structlog to write JSON with timestamp, level, bound context (via `structlog.contextvars`) and a processor that redacts keys such as `password`, `api_key` and `authorization`. `configure(stream)` accepts a stream so tests can capture and parse the output.
