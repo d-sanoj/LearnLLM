@@ -25,3 +25,8 @@ Plain-text log lines are easy to write and hard to search. **Structured logging*
 ## Code
 
 `logging_setup.py` configures structlog to write JSON with timestamp, level, bound context (via `structlog.contextvars`) and a processor that redacts keys such as `password`, `api_key` and `authorization`. `configure(stream)` accepts a stream so tests can capture and parse the output.
+
+## Exercises
+
+1. Add a `service` field to every event.
+2. Redact email addresses found inside message strings.
