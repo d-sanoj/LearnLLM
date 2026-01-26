@@ -14,3 +14,10 @@ Plain-text log lines are easy to write and hard to search. **Structured logging*
 - **structlog** (Hynek Schlawack, 2013) builds structured events on top, with a processor pipeline: add timestamp, add level, redact, render JSON.
 - **Context variables** (`contextvars`, Python 3.7, 2018) carry a **correlation ID** through async code, so every line of one request shares an ID.
 - **Levels**: DEBUG for developers, INFO for business events, WARNING for recoverable oddities, ERROR for failures needing attention.
+
+## Rules for production logs
+
+1. One event per line, machine-parseable.
+2. Include a correlation ID on every line of a request.
+3. Never log secrets or personal data; redact by key name.
+4. Log decisions and outcomes, not every variable.
