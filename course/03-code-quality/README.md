@@ -25,3 +25,4 @@ pytest -q
 | 06 | [Test design, fakes and coverage](06-test-design-coverage/) | Test pyramid (Cohn, 2009) |
 | 07 | [Property-based testing](07-property-based-testing/) | QuickCheck (1999), Hypothesis (2013) |
 | 08 | [Configuration and secrets](08-configuration-management/) | Twelve-Factor config (2011), pydantic-settings 2.x (Jun 2023) |
+| 09 | [Logging and structured logs](09-structured-logging/) | logging module (Python 2.3, 2003), structlog (2013) |

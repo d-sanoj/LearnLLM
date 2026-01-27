@@ -44,3 +44,5 @@ pytest -q
 ## Existed since
 
 Everything used in this lesson was publicly available before the commit date:
+
+- logging module (Python 2.3, 2003), structlog (2013)
