@@ -30,3 +30,13 @@ Plain-text log lines are easy to write and hard to search. **Structured logging*
 
 1. Add a `service` field to every event.
 2. Redact email addresses found inside message strings.
+
+## Run it
+
+```bash
+cd course/03-code-quality
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -r requirements.txt   # once per module
+cd 09-structured-logging
+pytest -q
+```
