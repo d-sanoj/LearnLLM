@@ -22,3 +22,7 @@ STEPS: tuple[Step, ...] = (
     Step("types", (sys.executable, "-m", "mypy", ".")),
     Step("tests", (sys.executable, "-m", "pytest", "-q")),
 )
+
+
+def subprocess_runner(command: Sequence[str]) -> int:
+    return subprocess.run(command).returncode
