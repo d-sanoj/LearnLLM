@@ -26,3 +26,22 @@ STEPS: tuple[Step, ...] = (
 
 def subprocess_runner(command: Sequence[str]) -> int:
     return subprocess.run(command).returncode
+
+
+def run_gate(
+    steps: Sequence[Step] = STEPS, runner: Runner = subprocess_runner
+) -> tuple[bool, list[str]]:
+    """Return (passed, report lines). Stops at the first failing step."""
+    report: list[str] = []
+    for step in steps:
+        code = runner(step.command)
+        report.append(f"{'PASS' if code == 0 else 'FAIL'} {step.name}")
+        if code != 0:
+            return False, report
+    return True, report
+
+
+if __name__ == "__main__":
+    ok, lines = run_gate()
+    print("\n".join(lines))
+    raise SystemExit(0 if ok else 1)
