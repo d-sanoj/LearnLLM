@@ -26,3 +26,11 @@ def test_stops_at_first_failure():
     ok, report = run_gate(steps, runner)
     assert not ok and ran == ["a", "b"]
     assert report == ["PASS a", "FAIL b"]
+
+
+def test_precommit_config_pins_every_repo():
+    config = yaml.safe_load((ROOT / ".pre-commit-config.yaml").read_text())
+    assert config["repos"]
+    for repo in config["repos"]:
+        assert re.fullmatch(r"v\d+\.\d+\.\d+", repo["rev"]), repo["repo"]
+        assert repo["hooks"]
