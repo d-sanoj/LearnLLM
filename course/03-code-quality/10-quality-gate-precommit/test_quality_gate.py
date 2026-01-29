@@ -13,3 +13,16 @@ def test_all_steps_pass_in_order():
     ok, report = run_gate(STEPS, lambda cmd: seen.append(cmd[2] if len(cmd) > 2 else cmd[-1]) or 0)
     assert ok and len(report) == len(STEPS)
     assert report[0].startswith("PASS lint")
+
+
+def test_stops_at_first_failure():
+    steps = (Step("a", ("a",)), Step("b", ("b",)), Step("c", ("c",)))
+    ran = []
+
+    def runner(cmd):
+        ran.append(cmd[0])
+        return 1 if cmd[0] == "b" else 0
+
+    ok, report = run_gate(steps, runner)
+    assert not ok and ran == ["a", "b"]
+    assert report == ["PASS a", "FAIL b"]
