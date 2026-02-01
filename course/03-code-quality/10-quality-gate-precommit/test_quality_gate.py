@@ -34,3 +34,9 @@ def test_precommit_config_pins_every_repo():
     for repo in config["repos"]:
         assert re.fullmatch(r"v\d+\.\d+\.\d+", repo["rev"]), repo["repo"]
         assert repo["hooks"]
+
+
+def test_precommit_includes_ruff_and_mypy():
+    config = yaml.safe_load((ROOT / ".pre-commit-config.yaml").read_text())
+    ids = {hook["id"] for repo in config["repos"] for hook in repo["hooks"]}
+    assert {"ruff-check", "ruff-format", "mypy"} <= ids
