@@ -39,3 +39,7 @@ cd 10-quality-gate-precommit
 python quality_gate.py
 pytest -q
 ```
+
+## Existed since
+
+Everything used in this lesson was publicly available before the commit date:
