@@ -28,3 +28,14 @@ Heavy checks, such as the full test suite, belong in the quality gate and in CI 
 
 1. Add a `--fast` flag that skips pytest.
 2. Add a hook that rejects commits with a `TODO` without a ticket number.
+
+## Run it
+
+```bash
+cd course/03-code-quality
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -r requirements.txt   # once per module
+cd 10-quality-gate-precommit
+python quality_gate.py
+pytest -q
+```
