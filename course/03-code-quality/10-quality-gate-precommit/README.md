@@ -23,3 +23,8 @@ Heavy checks, such as the full test suite, belong in the quality gate and in CI 
 ## Code
 
 `quality_gate.py` defines the ordered steps (`ruff check`, `ruff format --check`, `mypy`, `pytest`), runs them through an injectable runner, stops at the first failure and prints a summary. The tests use a fake runner, then parse the real `.pre-commit-config.yaml` to assert that every hook has a pinned `rev`. The repository `Makefile` gains `lint` and `check` targets in this commit.
+
+## Exercises
+
+1. Add a `--fast` flag that skips pytest.
+2. Add a hook that rejects commits with a `TODO` without a ticket number.
