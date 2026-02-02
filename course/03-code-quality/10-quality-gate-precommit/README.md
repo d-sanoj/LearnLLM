@@ -7,3 +7,7 @@ Module 03 · Code Quality & Enterprise Project Structure · lesson 10 of 10
 ## One command, every time
 
 Quality checks only help if they always run. The **quality gate** is a single command that runs formatting checks, lint, type checks and tests in order, failing on the first problem. Developers run it locally; CI runs the same command, so "works on my machine" and "passes in CI" mean the same thing.
+
+## pre-commit
+
+**pre-commit** (Anthony Sottile, 2014) runs hooks from a `.pre-commit-config.yaml` on the files you are about to commit. Install once with `pre-commit install`; Git then runs the hooks automatically. Hooks pin a specific `rev`, so the whole team uses identical tool versions.
