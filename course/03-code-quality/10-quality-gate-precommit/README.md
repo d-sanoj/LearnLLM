@@ -17,3 +17,5 @@ This repository's root `.pre-commit-config.yaml` (added in this lesson) runs:
 - basic hygiene hooks (trailing whitespace, end-of-file newline, large files, merge-conflict markers);
 - Ruff lint and format;
 - mypy on the Python sources.
+
+Heavy checks, such as the full test suite, belong in the quality gate and in CI rather than in every commit.
