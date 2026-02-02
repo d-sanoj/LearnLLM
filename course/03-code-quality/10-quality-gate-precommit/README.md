@@ -11,3 +11,9 @@ Quality checks only help if they always run. The **quality gate** is a single co
 ## pre-commit
 
 **pre-commit** (Anthony Sottile, 2014) runs hooks from a `.pre-commit-config.yaml` on the files you are about to commit. Install once with `pre-commit install`; Git then runs the hooks automatically. Hooks pin a specific `rev`, so the whole team uses identical tool versions.
+
+This repository's root `.pre-commit-config.yaml` (added in this lesson) runs:
+
+- basic hygiene hooks (trailing whitespace, end-of-file newline, large files, merge-conflict markers);
+- Ruff lint and format;
+- mypy on the Python sources.
