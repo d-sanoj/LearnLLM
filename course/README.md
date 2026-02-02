@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **27 of 243 lessons**.
+Progress: **28 of 243 lessons**.
 
 ## Modules
 
@@ -11,7 +11,7 @@ Progress: **27 of 243 lessons**.
 | 00 | [Orientation & Dev Environment](00-orientation/) | 5 / 5 |
 | 01 | [SDLC & Planning Fundamentals](01-sdlc-planning/) | 6 / 6 |
 | 02 | [Python for AI Engineering](02-python-for-ai/) | 7 / 7 |
-| 03 | [Code Quality & Enterprise Project Structure](03-code-quality/) | 9 / 10 |
+| 03 | [Code Quality & Enterprise Project Structure](03-code-quality/) | 10 / 10 |
 | 04 | Layered Architecture & MVC | 0 / 7 |
 | 05 | LLM Fundamentals | 0 / 15 |
 | 06 | Prompt Engineering | 0 / 8 |
@@ -87,3 +87,4 @@ The standard enterprise Python project: layout, quality gates, config and loggin
 | 07 | [Property-based testing](03-code-quality/07-property-based-testing/) | QuickCheck (1999), Hypothesis (2013) |
 | 08 | [Configuration and secrets](03-code-quality/08-configuration-management/) | Twelve-Factor config (2011), pydantic-settings 2.x (Jun 2023) |
 | 09 | [Logging and structured logs](03-code-quality/09-structured-logging/) | logging module (Python 2.3, 2003), structlog (2013) |
+| 10 | [Pre-commit hooks and the quality gate](03-code-quality/10-quality-gate-precommit/) | pre-commit (2014) |
