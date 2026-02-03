@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **29 of 243 lessons**.
+Progress: **33 of 243 lessons**.
 
 ## Modules
 
@@ -12,7 +12,7 @@ Progress: **29 of 243 lessons**.
 | 01 | [SDLC & Planning Fundamentals](01-sdlc-planning/) | 6 / 6 |
 | 02 | [Python for AI Engineering](02-python-for-ai/) | 7 / 7 |
 | 03 | [Code Quality & Enterprise Project Structure](03-code-quality/) | 10 / 10 |
-| 04 | [Layered Architecture & MVC](04-architecture-mvc/) | 1 / 7 |
+| 04 | [Layered Architecture & MVC](04-architecture-mvc/) | 5 / 7 |
 | 05 | LLM Fundamentals | 0 / 15 |
 | 06 | Prompt Engineering | 0 / 8 |
 | 07 | Calling LLM APIs | 0 / 9 |
@@ -96,3 +96,7 @@ MVC and layered design on a small Ticket Triage service.
 | # | Lesson | Existed since |
 |---|---|---|
 | 01 | [MVC explained](04-architecture-mvc/01-mvc-explained/) | MVC (Reenskaug, 1979) |
+| 02 | [MVC in web frameworks](04-architecture-mvc/02-mvc-web-frameworks/) | Rails (2004), Django (2005) |
+| 03 | [Layered architecture](04-architecture-mvc/03-layered-architecture/) | Layered patterns (POSA, 1996) |
+| 04 | [Repository and Unit of Work](04-architecture-mvc/04-repository-unit-of-work/) | PoEAA (Fowler, 2002) |
+| 05 | [Dependency injection](04-architecture-mvc/05-dependency-injection/) | Inversion of Control article (Fowler, 2004) |

@@ -18,3 +18,7 @@ pytest -q
 | # | Lesson | Existed since |
 |---|---|---|
 | 01 | [MVC explained](01-mvc-explained/) | MVC (Reenskaug, 1979) |
+| 02 | [MVC in web frameworks](02-mvc-web-frameworks/) | Rails (2004), Django (2005) |
+| 03 | [Layered architecture](03-layered-architecture/) | Layered patterns (POSA, 1996) |
+| 04 | [Repository and Unit of Work](04-repository-unit-of-work/) | PoEAA (Fowler, 2002) |
+| 05 | [Dependency injection](05-dependency-injection/) | Inversion of Control article (Fowler, 2004) |
