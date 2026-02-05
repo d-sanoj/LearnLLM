@@ -22,3 +22,4 @@ pytest -q
 | 03 | [Layered architecture](03-layered-architecture/) | Layered patterns (POSA, 1996) |
 | 04 | [Repository and Unit of Work](04-repository-unit-of-work/) | PoEAA (Fowler, 2002) |
 | 05 | [Dependency injection](05-dependency-injection/) | Inversion of Control article (Fowler, 2004) |
+| 06 | [Ports and adapters / Clean Architecture](06-ports-adapters-clean/) | Hexagonal architecture (Cockburn, 2005), Clean Architecture (2012) |

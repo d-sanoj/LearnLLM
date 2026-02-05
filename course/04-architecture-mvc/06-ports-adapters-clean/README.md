@@ -40,3 +40,5 @@ pytest -q
 ## Existed since
 
 Everything used in this lesson was publicly available before the commit date:
+
+- Hexagonal architecture (Cockburn, 2005), Clean Architecture (2012)

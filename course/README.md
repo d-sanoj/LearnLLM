@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **33 of 243 lessons**.
+Progress: **34 of 243 lessons**.
 
 ## Modules
 
@@ -12,7 +12,7 @@ Progress: **33 of 243 lessons**.
 | 01 | [SDLC & Planning Fundamentals](01-sdlc-planning/) | 6 / 6 |
 | 02 | [Python for AI Engineering](02-python-for-ai/) | 7 / 7 |
 | 03 | [Code Quality & Enterprise Project Structure](03-code-quality/) | 10 / 10 |
-| 04 | [Layered Architecture & MVC](04-architecture-mvc/) | 5 / 7 |
+| 04 | [Layered Architecture & MVC](04-architecture-mvc/) | 6 / 7 |
 | 05 | LLM Fundamentals | 0 / 15 |
 | 06 | Prompt Engineering | 0 / 8 |
 | 07 | Calling LLM APIs | 0 / 9 |
@@ -100,3 +100,4 @@ MVC and layered design on a small Ticket Triage service.
 | 03 | [Layered architecture](04-architecture-mvc/03-layered-architecture/) | Layered patterns (POSA, 1996) |
 | 04 | [Repository and Unit of Work](04-architecture-mvc/04-repository-unit-of-work/) | PoEAA (Fowler, 2002) |
 | 05 | [Dependency injection](04-architecture-mvc/05-dependency-injection/) | Inversion of Control article (Fowler, 2004) |
+| 06 | [Ports and adapters / Clean Architecture](04-architecture-mvc/06-ports-adapters-clean/) | Hexagonal architecture (Cockburn, 2005), Clean Architecture (2012) |
