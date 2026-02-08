@@ -26,3 +26,9 @@ class Status(Enum):
     OPEN = "open"
     ESCALATED = "escalated"
     CLOSED = "closed"
+
+
+@dataclass
+class Comment:
+    author: str
+    text: str
