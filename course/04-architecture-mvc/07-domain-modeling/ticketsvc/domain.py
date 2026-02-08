@@ -20,3 +20,9 @@ class Priority(Enum):
     LOW = 1
     NORMAL = 2
     HIGH = 3
+
+
+class Status(Enum):
+    OPEN = "open"
+    ESCALATED = "escalated"
+    CLOSED = "closed"
