@@ -32,3 +32,30 @@ class Status(Enum):
 class Comment:
     author: str
     text: str
+
+
+@dataclass
+class Ticket:
+    id: int
+    requester: Email
+    text: str
+    category: str = "unclassified"
+    priority: Priority = Priority.NORMAL
+    status: Status = Status.OPEN
+    comments: list[Comment] = field(default_factory=list)
+
+    def add_comment(self, author: str, text: str) -> None:
+        if self.status is Status.CLOSED:
+            raise ValueError("cannot comment on a closed ticket")
+        self.comments.append(Comment(author, text))
+
+    def escalate(self) -> None:
+        if self.status is not Status.OPEN:
+            raise ValueError("only open tickets can be escalated")
+        self.status = Status.ESCALATED
+        self.priority = Priority.HIGH
+
+    def close(self) -> None:
+        if self.status is Status.CLOSED:
+            raise ValueError("ticket already closed")
+        self.status = Status.CLOSED
