@@ -16,3 +16,7 @@ class Classification:
 
 class Classifier(Protocol):
     def classify(self, text: str) -> Classification: ...
+
+
+class TicketStore(Protocol):
+    def add(self, ticket: Ticket) -> None: ...
