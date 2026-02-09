@@ -12,3 +12,7 @@ URGENT_WORDS = ("outage", "down", "urgent", "security")
 class Classification:
     category: str
     confidence: float
+
+
+class Classifier(Protocol):
+    def classify(self, text: str) -> Classification: ...
