@@ -10,3 +10,11 @@ class FakeClassifier:
 
     def classify(self, text: str) -> Classification:
         return self.result
+
+
+class MemoryStore:
+    def __init__(self) -> None:
+        self.tickets: list[Ticket] = []
+
+    def add(self, ticket: Ticket) -> None:
+        self.tickets.append(ticket)
