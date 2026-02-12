@@ -37,3 +37,15 @@ def test_aggregate_protects_invariants():
         ticket.add_comment("agent", "late")
     with pytest.raises(ValueError):
         ticket.escalate()
+
+
+def test_confident_classification_sets_category():
+    store = MemoryStore()
+    service = TriageService(FakeClassifier("billing", 0.9), store)
+    ticket = service.submit("ada@example.com", "Question about my invoice")
+    assert (ticket.category, ticket.status, ticket.priority) == (
+        "billing",
+        Status.OPEN,
+        Priority.NORMAL,
+    )
+    assert store.tickets == [ticket]
