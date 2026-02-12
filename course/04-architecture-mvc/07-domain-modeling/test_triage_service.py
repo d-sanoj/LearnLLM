@@ -26,3 +26,14 @@ def test_value_object_validates_and_is_immutable():
         Email("not-an-email")
     with pytest.raises(AttributeError):
         Email("a@b.co").value = "x@y.zz"  # type: ignore[misc]
+
+
+def test_aggregate_protects_invariants():
+    ticket = Ticket(1, Email("a@b.co"), "help")
+    ticket.add_comment("agent", "looking")
+    ticket.close()
+    assert ticket.comments == [Comment("agent", "looking")]
+    with pytest.raises(ValueError, match="closed"):
+        ticket.add_comment("agent", "late")
+    with pytest.raises(ValueError):
+        ticket.escalate()
