@@ -18,3 +18,11 @@ class MemoryStore:
 
     def add(self, ticket: Ticket) -> None:
         self.tickets.append(ticket)
+
+
+def test_value_object_validates_and_is_immutable():
+    assert Email("ada@example.com") == Email("ada@example.com")
+    with pytest.raises(ValueError):
+        Email("not-an-email")
+    with pytest.raises(AttributeError):
+        Email("a@b.co").value = "x@y.zz"  # type: ignore[misc]
