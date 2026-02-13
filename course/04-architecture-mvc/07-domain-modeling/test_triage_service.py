@@ -64,3 +64,11 @@ def test_urgent_words_raise_priority_and_ids_increment():
     b = service.submit("bob@example.com", "reset my password")
     assert a.priority is Priority.HIGH and b.priority is Priority.NORMAL
     assert (a.id, b.id) == (1, 2)
+
+
+def test_validation_errors():
+    service = TriageService(FakeClassifier("x", 1.0), MemoryStore())
+    with pytest.raises(ValueError, match="empty"):
+        service.submit("ada@example.com", "   ")
+    with pytest.raises(ValueError, match="invalid email"):
+        service.submit("nope", "text")
