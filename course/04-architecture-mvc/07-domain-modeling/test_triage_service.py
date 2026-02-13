@@ -56,3 +56,11 @@ def test_low_confidence_escalates_to_human():
     ticket = service.submit("ada@example.com", "weird noise")
     assert ticket.status is Status.ESCALATED and ticket.category == "unclassified"
     assert "human" in ticket.comments[0].text
+
+
+def test_urgent_words_raise_priority_and_ids_increment():
+    service = TriageService(FakeClassifier("access", 0.95), MemoryStore())
+    a = service.submit("ada@example.com", "Urgent: VPN is down")
+    b = service.submit("bob@example.com", "reset my password")
+    assert a.priority is Priority.HIGH and b.priority is Priority.NORMAL
+    assert (a.id, b.id) == (1, 2)
