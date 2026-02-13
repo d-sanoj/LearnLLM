@@ -49,3 +49,10 @@ def test_confident_classification_sets_category():
         Priority.NORMAL,
     )
     assert store.tickets == [ticket]
+
+
+def test_low_confidence_escalates_to_human():
+    service = TriageService(FakeClassifier("general", 0.2), MemoryStore())
+    ticket = service.submit("ada@example.com", "weird noise")
+    assert ticket.status is Status.ESCALATED and ticket.category == "unclassified"
+    assert "human" in ticket.comments[0].text
