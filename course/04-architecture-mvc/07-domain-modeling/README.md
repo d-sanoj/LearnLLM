@@ -13,3 +13,7 @@ Module 04 · Layered Architecture & MVC · lesson 7 of 7
 - **Aggregate**: a cluster of objects changed through one root that protects the invariants (a `Ticket` with its `Comment`s; you add comments through the ticket).
 
 Rules such as "a closed ticket cannot receive comments" live in the entity, so no caller can forget them. This is the opposite of an **anemic domain model**, where objects are bags of fields and rules are scattered in services.
+
+## Module project: Ticket Triage service
+
+`ticketsvc/domain.py` holds `Email`, `Priority`, `Status` and the `Ticket` aggregate with explicit state transitions. `ticketsvc/triage.py` is the application service: it takes a `Classifier` port and a repository, creates a ticket, classifies it, assigns priority and escalates low-confidence cases. `test_triage_service.py` exercises the whole flow end to end with fakes. This service is the seed of the capstone's triage component.
