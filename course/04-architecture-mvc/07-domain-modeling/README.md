@@ -11,3 +11,5 @@ Module 04 · Layered Architecture & MVC · lesson 7 of 7
 - **Entity**: has an identity that persists as its data changes (a `Ticket`).
 - **Value object**: defined by its values, immutable and validated on creation (`Email`, `Priority`).
 - **Aggregate**: a cluster of objects changed through one root that protects the invariants (a `Ticket` with its `Comment`s; you add comments through the ticket).
+
+Rules such as "a closed ticket cannot receive comments" live in the entity, so no caller can forget them. This is the opposite of an **anemic domain model**, where objects are bags of fields and rules are scattered in services.
