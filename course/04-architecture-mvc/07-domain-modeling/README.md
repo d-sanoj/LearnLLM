@@ -17,3 +17,7 @@ Rules such as "a closed ticket cannot receive comments" live in the entity, so n
 ## Module project: Ticket Triage service
 
 `ticketsvc/domain.py` holds `Email`, `Priority`, `Status` and the `Ticket` aggregate with explicit state transitions. `ticketsvc/triage.py` is the application service: it takes a `Classifier` port and a repository, creates a ticket, classifies it, assigns priority and escalates low-confidence cases. `test_triage_service.py` exercises the whole flow end to end with fakes. This service is the seed of the capstone's triage component.
+
+## Ubiquitous language
+
+Use the same words in code, tests and conversations. If support staff say "escalate", the method is `escalate()`.
