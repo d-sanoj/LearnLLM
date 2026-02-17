@@ -26,3 +26,13 @@ Use the same words in code, tests and conversations. If support staff say "escal
 
 1. Add a `reassign(agent)` transition with its own rule.
 2. Add an `is_overdue(now)` query to the aggregate.
+
+## Run it
+
+```bash
+cd course/04-architecture-mvc
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -r requirements.txt   # once per module
+cd 07-domain-modeling
+pytest -q
+```
