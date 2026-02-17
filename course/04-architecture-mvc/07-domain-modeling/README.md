@@ -21,3 +21,8 @@ Rules such as "a closed ticket cannot receive comments" live in the entity, so n
 ## Ubiquitous language
 
 Use the same words in code, tests and conversations. If support staff say "escalate", the method is `escalate()`.
+
+## Exercises
+
+1. Add a `reassign(agent)` transition with its own rule.
+2. Add an `is_overdue(now)` query to the aggregate.
