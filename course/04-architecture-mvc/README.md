@@ -23,3 +23,4 @@ pytest -q
 | 04 | [Repository and Unit of Work](04-repository-unit-of-work/) | PoEAA (Fowler, 2002) |
 | 05 | [Dependency injection](05-dependency-injection/) | Inversion of Control article (Fowler, 2004) |
 | 06 | [Ports and adapters / Clean Architecture](06-ports-adapters-clean/) | Hexagonal architecture (Cockburn, 2005), Clean Architecture (2012) |
+| 07 | [Domain modelling (DDD-lite)](07-domain-modeling/) | Domain-Driven Design (Evans, 2003) |

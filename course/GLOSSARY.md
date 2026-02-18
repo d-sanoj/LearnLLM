@@ -7,6 +7,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Acceptance criteria | Conditions a story must satisfy, ideally as Given/When/Then scenarios | [01.02](01-sdlc-planning/02-requirements-user-stories/) |
 | Adapter | An implementation of a port for a specific technology | [04.06](04-architecture-mvc/06-ports-adapters-clean/) |
 | ADR | Architecture Decision Record: a short document capturing one decision and its context | [01.04](01-sdlc-planning/04-design-docs-adrs/) |
+| Aggregate | A cluster of objects changed only through one root | [04.07](04-architecture-mvc/07-domain-modeling/) |
 | Artifact | A concrete output of a phase (document, test report, runbook) | [01.01](01-sdlc-planning/01-what-is-sdlc/) |
 | Atomic commit | A commit containing one logical change | [00.03](00-orientation/03-git-workflow/) |
 | Branch coverage | Measuring which decision outcomes (if/else paths) tests exercised | [03.06](03-code-quality/06-test-design-coverage/) |
@@ -20,6 +21,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Dataclass | A class whose boilerplate methods are generated from annotated fields | [02.01](02-python-for-ai/01-modern-python/) |
 | Dependency injection | Giving a class its collaborators instead of letting it create them | [04.05](04-architecture-mvc/05-dependency-injection/) |
 | Dependency rule | Source-code imports must point only in one direction, toward the core | [04.03](04-architecture-mvc/03-layered-architecture/) |
+| Entity | A domain object with a persistent identity | [04.07](04-architecture-mvc/07-domain-modeling/) |
 | Error budget | The amount of unreliability an SLO allows | [01.03](01-sdlc-planning/03-nfr-slos/) |
 | Exponential backoff | Waiting longer after each failed attempt, e.g. 1 s, 2 s, 4 s | [02.07](02-python-for-ai/07-errors-context-managers/) |
 | Fixture | A function that provides setup (and teardown) to tests by name | [03.05](03-code-quality/05-pytest-fundamentals/) |
@@ -63,3 +65,4 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Type hint | An annotation describing the expected type of a value | [03.04](03-code-quality/04-static-typing-mypy/) |
 | Unit of Work | A pattern that groups changes into one all-or-nothing transaction | [04.04](04-architecture-mvc/04-repository-unit-of-work/) |
 | User story | A one-sentence statement of who wants what and why | [01.02](01-sdlc-planning/02-requirements-user-stories/) |
+| Value object | An immutable domain object defined by its values | [04.07](04-architecture-mvc/07-domain-modeling/) |

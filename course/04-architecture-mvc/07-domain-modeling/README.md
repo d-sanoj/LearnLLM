@@ -40,3 +40,5 @@ pytest -q
 ## Existed since
 
 Everything used in this lesson was publicly available before the commit date:
+
+- Domain-Driven Design (Evans, 2003)
