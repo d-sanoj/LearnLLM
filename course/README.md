@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **41 of 243 lessons**.
+Progress: **48 of 243 lessons**.
 
 ## Modules
 
@@ -13,7 +13,7 @@ Progress: **41 of 243 lessons**.
 | 02 | [Python for AI Engineering](02-python-for-ai/) | 7 / 7 |
 | 03 | [Code Quality & Enterprise Project Structure](03-code-quality/) | 10 / 10 |
 | 04 | [Layered Architecture & MVC](04-architecture-mvc/) | 7 / 7 |
-| 05 | [LLM Fundamentals](05-llm-fundamentals/) | 6 / 15 |
+| 05 | [LLM Fundamentals](05-llm-fundamentals/) | 13 / 15 |
 | 06 | Prompt Engineering | 0 / 8 |
 | 07 | Calling LLM APIs | 0 / 9 |
 | 08 | Building APIs with FastAPI | 0 / 12 |
@@ -115,3 +115,10 @@ How language models work, from n-grams to a tiny GPT trained on CPU.
 | 04 | [A neural network in NumPy](05-llm-fundamentals/04-neural-net-numpy/) | Backpropagation (1986) |
 | 05 | [Softmax, cross-entropy and perplexity](05-llm-fundamentals/05-softmax-crossentropy/) | Information theory (1948) |
 | 06 | [PyTorch essentials](05-llm-fundamentals/06-pytorch-essentials/) | PyTorch public release (Jan 2017), 1.0 (Dec 2018) |
+| 07 | [Attention from scratch](05-llm-fundamentals/07-attention-from-scratch/) | Bahdanau attention (2014), Attention Is All You Need (Jun 2017) |
+| 08 | [Multi-head attention, masks and positions](05-llm-fundamentals/08-multihead-masking-positions/) | Sinusoidal positions (2017), RoPE (Apr 2021) |
+| 09 | [The transformer block](05-llm-fundamentals/09-transformer-block/) | LayerNorm (2016), GPT-1 (2018), GPT-2 (Feb 2019) |
+| 10 | [Train a tiny GPT on CPU](05-llm-fundamentals/10-tiny-gpt-training/) | Decoder-only transformer LM (GPT-2, 2019) |
+| 11 | [Sampling and decoding](05-llm-fundamentals/11-sampling-decoding/) | Top-k (Fan et al., 2018), nucleus sampling (Apr 2019) |
+| 12 | [KV cache and the context window](05-llm-fundamentals/12-kv-cache-context/) | Fast Transformer Decoding / MQA (Nov 2019) |
+| 13 | [Pretrained models with Hugging Face](05-llm-fundamentals/13-hf-transformers-intro/) | transformers library (2018-19), SmolLM2 (Nov 2024) |

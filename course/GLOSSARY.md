@@ -10,13 +10,18 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Aggregate | A cluster of objects changed only through one root | [04.07](04-architecture-mvc/07-domain-modeling/) |
 | Artifact | A concrete output of a phase (document, test report, runbook) | [01.01](01-sdlc-planning/01-what-is-sdlc/) |
 | Atomic commit | A commit containing one logical change | [00.03](00-orientation/03-git-workflow/) |
+| Attention | Weighting values by how well queries match keys | [05.07](05-llm-fundamentals/07-attention-from-scratch/) |
 | Autograd | Automatic computation of gradients by recording operations | [05.06](05-llm-fundamentals/06-pytorch-essentials/) |
 | Backpropagation | Computing gradients layer by layer from the output back with the chain rule | [05.04](05-llm-fundamentals/04-neural-net-numpy/) |
+| Base model | A model trained only to continue text, before instruction tuning | [05.13](05-llm-fundamentals/13-hf-transformers-intro/) |
 | BPE | Byte Pair Encoding: building a vocabulary by merging frequent adjacent pairs | [05.02](05-llm-fundamentals/02-tokenization-bpe/) |
 | Branch coverage | Measuring which decision outcomes (if/else paths) tests exercised | [03.06](03-code-quality/06-test-design-coverage/) |
 | Broadcasting | NumPy's rule for combining arrays of different shapes | [02.05](02-python-for-ai/05-numpy-vectors/) |
+| Causal mask | A mask preventing each position from attending to later positions | [05.08](05-llm-fundamentals/08-multihead-masking-positions/) |
+| Checkpoint | Saved model weights plus the config needed to reload them | [05.10](05-llm-fundamentals/10-tiny-gpt-training/) |
 | Composition root | The single place where the object graph is assembled | [04.05](04-architecture-mvc/05-dependency-injection/) |
 | Context manager | An object used with `with` that guarantees setup and cleanup | [02.07](02-python-for-ai/07-errors-context-managers/) |
+| Context window | The maximum number of tokens a model can attend over | [05.12](05-llm-fundamentals/12-kv-cache-context/) |
 | Conventional Commits | A message convention: `type(scope): summary` | [00.03](00-orientation/03-git-workflow/) |
 | Coroutine | A function defined with `async def` that can pause at `await` | [02.04](02-python-for-ai/04-asyncio-basics/) |
 | Correlation ID | An identifier shared by all log lines of one request | [03.09](03-code-quality/09-structured-logging/) |
@@ -34,10 +39,13 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Generator | A function that yields values lazily, one at a time | [02.06](02-python-for-ai/06-data-streaming/) |
 | Gradient descent | Updating parameters a small step against the gradient of the loss | [05.04](05-llm-fundamentals/04-neural-net-numpy/) |
 | Harness | A script that runs checks the same way every time | [00.05](00-orientation/05-verify-harness/) |
+| Hugging Face Hub | A public registry of models, datasets and demos | [05.13](05-llm-fundamentals/13-hf-transformers-intro/) |
 | JSON Lines | A text format with one JSON value per line | [02.06](02-python-for-ai/06-data-streaming/) |
 | JSON Schema | A standard format describing the shape of JSON data | [02.03](02-python-for-ai/03-pydantic-validation/) |
+| KV cache | Stored keys and values of past tokens, reused at each generation step | [05.12](05-llm-fundamentals/12-kv-cache-context/) |
 | Language model | A model that assigns probabilities to sequences of tokens | [05.01](05-llm-fundamentals/01-language-models-ngram/) |
 | Layered architecture | Organising code in layers that only depend on lower layers | [04.03](04-architecture-mvc/03-layered-architecture/) |
+| LayerNorm | Normalising each token's features to zero mean and unit variance, then scaling | [05.09](05-llm-fundamentals/09-transformer-block/) |
 | Lesson | A folder with `README.md`, code and tests that teaches one concept | [00.01](00-orientation/01-course-map/) |
 | Linter | A tool that finds likely bugs and style problems without running the code | [03.03](03-code-quality/03-linting-formatting-ruff/) |
 | Lock file | A fully resolved list of every direct and transitive dependency | [00.02](00-orientation/02-dev-environment/) |
@@ -48,6 +56,8 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | MVC | Model-View-Controller: separating data and rules, presentation and input handling | [04.01](04-architecture-mvc/01-mvc-explained/) |
 | mypy | A static type checker for Python | [03.04](03-code-quality/04-static-typing-mypy/) |
 | Notebook | A JSON document of code and markdown cells (`.ipynb`) for interactive work | [00.04](00-orientation/04-notebooks-vs-scripts/) |
+| Nucleus (top-p) sampling | Sampling from the smallest set of tokens whose probabilities reach p | [05.11](05-llm-fundamentals/11-sampling-decoding/) |
+| Overfitting | Fitting training data so closely that performance on new data gets worse | [05.10](05-llm-fundamentals/10-tiny-gpt-training/) |
 | Parametrize | Running one test function over several sets of inputs | [03.05](03-code-quality/05-pytest-fundamentals/) |
 | Pattern matching | The `match` statement, selecting code by the shape of a value | [02.01](02-python-for-ai/01-modern-python/) |
 | Perplexity | exp(average negative log-likelihood per token); lower is better | [05.01](05-llm-fundamentals/01-language-models-ngram/) |
@@ -59,8 +69,11 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Pydantic | A library that validates data using Python type hints | [02.03](02-python-for-ai/03-pydantic-validation/) |
 | pyproject.toml | The standard file for project metadata and tool configuration | [03.01](03-code-quality/01-src-layout-packaging/) |
 | Quality gate | One command that runs all checks and must pass before merging | [03.10](03-code-quality/10-quality-gate-precommit/) |
+| Query, key, value | The three projections each token makes for attention | [05.07](05-llm-fundamentals/07-attention-from-scratch/) |
 | Repository | An interface that makes persistence look like a collection of domain objects | [04.04](04-architecture-mvc/04-repository-unit-of-work/) |
+| Residual connection | Adding a layer's input to its output so the layer learns a correction | [05.09](05-llm-fundamentals/09-transformer-block/) |
 | Risk register | A scored list of what might go wrong with owners and mitigations | [01.06](01-sdlc-planning/06-risks-scope-milestones/) |
+| RoPE | Rotary Position Embedding: encoding position by rotating query and key vectors | [05.08](05-llm-fundamentals/08-multihead-masking-positions/) |
 | Routing | Choosing which handler serves a given method and path | [04.02](04-architecture-mvc/02-mvc-web-frameworks/) |
 | SDLC | The stages software passes through from idea to retirement | [01.01](01-sdlc-planning/01-what-is-sdlc/) |
 | SecretStr | A Pydantic type that hides its value in repr and logs | [03.08](03-code-quality/08-configuration-management/) |
@@ -69,6 +82,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | src layout | Keeping the package under `src/` so tests must import the installed copy | [03.01](03-code-quality/01-src-layout-packaging/) |
 | Story point | A relative unit of size for a story, not an hour count | [01.05](01-sdlc-planning/05-estimation/) |
 | Structured log | A log event recorded as key/value data, usually JSON | [03.09](03-code-quality/09-structured-logging/) |
+| Temperature | A divisor applied to logits that controls randomness when sampling | [05.11](05-llm-fundamentals/11-sampling-decoding/) |
 | Tensor | An n-dimensional array, the core data type of PyTorch | [05.06](05-llm-fundamentals/06-pytorch-essentials/) |
 | Test double | A stand-in for a real dependency in a test (stub, spy, mock, fake) | [03.06](03-code-quality/06-test-design-coverage/) |
 | Token | The unit a model reads: usually a word piece, mapped to an integer | [05.02](05-llm-fundamentals/02-tokenization-bpe/) |

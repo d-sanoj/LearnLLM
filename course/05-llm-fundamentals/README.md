@@ -23,3 +23,10 @@ pytest -q
 | 04 | [A neural network in NumPy](04-neural-net-numpy/) | Backpropagation (1986) |
 | 05 | [Softmax, cross-entropy and perplexity](05-softmax-crossentropy/) | Information theory (1948) |
 | 06 | [PyTorch essentials](06-pytorch-essentials/) | PyTorch public release (Jan 2017), 1.0 (Dec 2018) |
+| 07 | [Attention from scratch](07-attention-from-scratch/) | Bahdanau attention (2014), Attention Is All You Need (Jun 2017) |
+| 08 | [Multi-head attention, masks and positions](08-multihead-masking-positions/) | Sinusoidal positions (2017), RoPE (Apr 2021) |
+| 09 | [The transformer block](09-transformer-block/) | LayerNorm (2016), GPT-1 (2018), GPT-2 (Feb 2019) |
+| 10 | [Train a tiny GPT on CPU](10-tiny-gpt-training/) | Decoder-only transformer LM (GPT-2, 2019) |
+| 11 | [Sampling and decoding](11-sampling-decoding/) | Top-k (Fan et al., 2018), nucleus sampling (Apr 2019) |
+| 12 | [KV cache and the context window](12-kv-cache-context/) | Fast Transformer Decoding / MQA (Nov 2019) |
+| 13 | [Pretrained models with Hugging Face](13-hf-transformers-intro/) | transformers library (2018-19), SmolLM2 (Nov 2024) |
