@@ -10,6 +10,9 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Aggregate | A cluster of objects changed only through one root | [04.07](04-architecture-mvc/07-domain-modeling/) |
 | Artifact | A concrete output of a phase (document, test report, runbook) | [01.01](01-sdlc-planning/01-what-is-sdlc/) |
 | Atomic commit | A commit containing one logical change | [00.03](00-orientation/03-git-workflow/) |
+| Autograd | Automatic computation of gradients by recording operations | [05.06](05-llm-fundamentals/06-pytorch-essentials/) |
+| Backpropagation | Computing gradients layer by layer from the output back with the chain rule | [05.04](05-llm-fundamentals/04-neural-net-numpy/) |
+| BPE | Byte Pair Encoding: building a vocabulary by merging frequent adjacent pairs | [05.02](05-llm-fundamentals/02-tokenization-bpe/) |
 | Branch coverage | Measuring which decision outcomes (if/else paths) tests exercised | [03.06](03-code-quality/06-test-design-coverage/) |
 | Broadcasting | NumPy's rule for combining arrays of different shapes | [02.05](02-python-for-ai/05-numpy-vectors/) |
 | Composition root | The single place where the object graph is assembled | [04.05](04-architecture-mvc/05-dependency-injection/) |
@@ -18,21 +21,27 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Coroutine | A function defined with `async def` that can pause at `await` | [02.04](02-python-for-ai/04-asyncio-basics/) |
 | Correlation ID | An identifier shared by all log lines of one request | [03.09](03-code-quality/09-structured-logging/) |
 | Cosine similarity | The cosine of the angle between two vectors; 1 means the same direction | [02.05](02-python-for-ai/05-numpy-vectors/) |
+| Cross-entropy | The negative log-probability assigned to the correct answer, averaged | [05.05](05-llm-fundamentals/05-softmax-crossentropy/) |
 | Dataclass | A class whose boilerplate methods are generated from annotated fields | [02.01](02-python-for-ai/01-modern-python/) |
 | Dependency injection | Giving a class its collaborators instead of letting it create them | [04.05](04-architecture-mvc/05-dependency-injection/) |
 | Dependency rule | Source-code imports must point only in one direction, toward the core | [04.03](04-architecture-mvc/03-layered-architecture/) |
+| Distributional hypothesis | Words in similar contexts tend to have similar meanings | [05.03](05-llm-fundamentals/03-embeddings-intro/) |
+| Embedding | A dense vector representing a token, sentence or item so that similar things are close | [05.03](05-llm-fundamentals/03-embeddings-intro/) |
 | Entity | A domain object with a persistent identity | [04.07](04-architecture-mvc/07-domain-modeling/) |
 | Error budget | The amount of unreliability an SLO allows | [01.03](01-sdlc-planning/03-nfr-slos/) |
 | Exponential backoff | Waiting longer after each failed attempt, e.g. 1 s, 2 s, 4 s | [02.07](02-python-for-ai/07-errors-context-managers/) |
 | Fixture | A function that provides setup (and teardown) to tests by name | [03.05](03-code-quality/05-pytest-fundamentals/) |
 | Generator | A function that yields values lazily, one at a time | [02.06](02-python-for-ai/06-data-streaming/) |
+| Gradient descent | Updating parameters a small step against the gradient of the loss | [05.04](05-llm-fundamentals/04-neural-net-numpy/) |
 | Harness | A script that runs checks the same way every time | [00.05](00-orientation/05-verify-harness/) |
 | JSON Lines | A text format with one JSON value per line | [02.06](02-python-for-ai/06-data-streaming/) |
 | JSON Schema | A standard format describing the shape of JSON data | [02.03](02-python-for-ai/03-pydantic-validation/) |
+| Language model | A model that assigns probabilities to sequences of tokens | [05.01](05-llm-fundamentals/01-language-models-ngram/) |
 | Layered architecture | Organising code in layers that only depend on lower layers | [04.03](04-architecture-mvc/03-layered-architecture/) |
 | Lesson | A folder with `README.md`, code and tests that teaches one concept | [00.01](00-orientation/01-course-map/) |
 | Linter | A tool that finds likely bugs and style problems without running the code | [03.03](03-code-quality/03-linting-formatting-ruff/) |
 | Lock file | A fully resolved list of every direct and transitive dependency | [00.02](00-orientation/02-dev-environment/) |
+| Logit | A raw, unnormalised score output by a model before softmax | [05.05](05-llm-fundamentals/05-softmax-crossentropy/) |
 | Module | A group of lessons that share one pinned `requirements.txt` | [00.01](00-orientation/01-course-map/) |
 | Monte Carlo | Estimating outcomes by random sampling many simulated runs | [01.05](01-sdlc-planning/05-estimation/) |
 | MoSCoW | Prioritisation into Must, Should, Could and Won't | [01.06](01-sdlc-planning/06-risks-scope-milestones/) |
@@ -41,6 +50,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Notebook | A JSON document of code and markdown cells (`.ipynb`) for interactive work | [00.04](00-orientation/04-notebooks-vs-scripts/) |
 | Parametrize | Running one test function over several sets of inputs | [03.05](03-code-quality/05-pytest-fundamentals/) |
 | Pattern matching | The `match` statement, selecting code by the shape of a value | [02.01](02-python-for-ai/01-modern-python/) |
+| Perplexity | exp(average negative log-likelihood per token); lower is better | [05.01](05-llm-fundamentals/01-language-models-ngram/) |
 | Pin | An exact dependency version (`name==1.2.3`) so results are reproducible | [00.02](00-orientation/02-dev-environment/) |
 | Port | An interface the application core defines for something it needs | [04.06](04-architecture-mvc/06-ports-adapters-clean/) |
 | pre-commit | A framework that runs checks on staged files before each Git commit | [03.10](03-code-quality/10-quality-gate-precommit/) |
@@ -59,7 +69,9 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | src layout | Keeping the package under `src/` so tests must import the installed copy | [03.01](03-code-quality/01-src-layout-packaging/) |
 | Story point | A relative unit of size for a story, not an hour count | [01.05](01-sdlc-planning/05-estimation/) |
 | Structured log | A log event recorded as key/value data, usually JSON | [03.09](03-code-quality/09-structured-logging/) |
+| Tensor | An n-dimensional array, the core data type of PyTorch | [05.06](05-llm-fundamentals/06-pytorch-essentials/) |
 | Test double | A stand-in for a real dependency in a test (stub, spy, mock, fake) | [03.06](03-code-quality/06-test-design-coverage/) |
+| Token | The unit a model reads: usually a word piece, mapped to an integer | [05.02](05-llm-fundamentals/02-tokenization-bpe/) |
 | Twelve-Factor App | A 2011 methodology for building portable, deployable services | [03.02](03-code-quality/02-enterprise-folder-structure/) |
 | Twelve-Factor config | Keeping per-deployment settings in environment variables | [03.08](03-code-quality/08-configuration-management/) |
 | Type hint | An annotation describing the expected type of a value | [03.04](03-code-quality/04-static-typing-mypy/) |
