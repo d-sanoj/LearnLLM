@@ -7,3 +7,10 @@ Module 05 · LLM Fundamentals · lesson 14 of 15
 ## How big, how much data, how much memory?
 
 Two questions come up in every AI project: *will this model fit on our hardware?* and *how much would training cost?* Back-of-the-envelope arithmetic answers both before anyone rents a GPU.
+
+## Parameters and memory
+
+- A GPT-style block has about **12d²** parameters (attention 4d², MLP 8d²), plus embeddings V×d.
+- **Inference weights**: parameters × bytes per parameter (fp32 4, bf16/fp16 2, int8 1, 4-bit 0.5). A 7B model needs about 14 GB in bf16, 3.5 GB in 4-bit.
+- **Training with Adam in mixed precision** needs about **16 bytes per parameter** (fp16 weights and gradients, fp32 master weights and two Adam moments), before activations. That is the accounting in the ZeRO paper (Rajbhandari et al., October 2019) and why fine-tuning full models is expensive; LoRA (module 14) avoids most of it.
+- **KV cache**: 2 × layers × KV heads × head dimension × tokens × batch × bytes.
