@@ -20,3 +20,7 @@ Two questions come up in every AI project: *will this model fit on our hardware?
 - **Kaplan et al.** (OpenAI, January 2020) found that loss falls as a smooth power law in model size, data and compute.
 - **Chinchilla** (Hoffmann et al., DeepMind, March 2022) showed that many models were under-trained: compute-optimal training uses roughly **20 tokens per parameter**. Training compute is about **6 × N × D** FLOPs (N parameters, D tokens).
 - Since then, small models are often trained far beyond 20 tokens per parameter (SmolLM2-135M saw trillions of tokens), trading training cost for cheaper inference.
+
+## Code
+
+`model_memory.py` implements these formulas. The tests reproduce GPT-2 small's 124,439,808 parameters exactly, the 16-bytes-per-parameter rule, a 7B model's KV cache size, and a Chinchilla-style budget.
