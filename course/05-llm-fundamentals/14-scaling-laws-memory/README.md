@@ -40,3 +40,7 @@ cd 14-scaling-laws-memory
 python model_memory.py
 pytest -q
 ```
+
+## Existed since
+
+Everything used in this lesson was publicly available before the commit date:
