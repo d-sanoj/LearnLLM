@@ -29,3 +29,14 @@ Two questions come up in every AI project: *will this model fit on our hardware?
 
 1. How many A100-80GB GPUs would full fine-tuning of a 13B model need for the optimiser state alone?
 2. Estimate the training FLOPs for a 1B model on 20B tokens.
+
+## Run it
+
+```bash
+cd course/05-llm-fundamentals
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -r requirements.txt   # once per module
+cd 14-scaling-laws-memory
+python model_memory.py
+pytest -q
+```
