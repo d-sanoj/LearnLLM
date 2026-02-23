@@ -14,3 +14,9 @@ Two questions come up in every AI project: *will this model fit on our hardware?
 - **Inference weights**: parameters × bytes per parameter (fp32 4, bf16/fp16 2, int8 1, 4-bit 0.5). A 7B model needs about 14 GB in bf16, 3.5 GB in 4-bit.
 - **Training with Adam in mixed precision** needs about **16 bytes per parameter** (fp16 weights and gradients, fp32 master weights and two Adam moments), before activations. That is the accounting in the ZeRO paper (Rajbhandari et al., October 2019) and why fine-tuning full models is expensive; LoRA (module 14) avoids most of it.
 - **KV cache**: 2 × layers × KV heads × head dimension × tokens × batch × bytes.
+
+## Scaling laws
+
+- **Kaplan et al.** (OpenAI, January 2020) found that loss falls as a smooth power law in model size, data and compute.
+- **Chinchilla** (Hoffmann et al., DeepMind, March 2022) showed that many models were under-trained: compute-optimal training uses roughly **20 tokens per parameter**. Training compute is about **6 × N × D** FLOPs (N parameters, D tokens).
+- Since then, small models are often trained far beyond 20 tokens per parameter (SmolLM2-135M saw trillions of tokens), trading training cost for cheaper inference.
