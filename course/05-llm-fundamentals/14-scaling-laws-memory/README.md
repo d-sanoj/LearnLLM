@@ -24,3 +24,8 @@ Two questions come up in every AI project: *will this model fit on our hardware?
 ## Code
 
 `model_memory.py` implements these formulas. The tests reproduce GPT-2 small's 124,439,808 parameters exactly, the 16-bytes-per-parameter rule, a 7B model's KV cache size, and a Chinchilla-style budget.
+
+## Exercises
+
+1. How many A100-80GB GPUs would full fine-tuning of a 13B model need for the optimiser state alone?
+2. Estimate the training FLOPs for a 1B model on 20B tokens.
