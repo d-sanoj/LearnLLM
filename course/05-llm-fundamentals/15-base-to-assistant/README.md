@@ -7,3 +7,9 @@ Module 05 · LLM Fundamentals · lesson 15 of 15
 ## From text predictor to helpful assistant
 
 A pretrained **base model** only continues text. Ask it a question and it may write three more questions. Chat assistants are made in stages:
+
+1. **Pretraining** on trillions of tokens of text: learns language and facts.
+2. **Supervised fine-tuning (SFT)** on example conversations: learns the *format* of being an assistant.
+3. **Preference tuning**: learns which answers people prefer.
+   - **RLHF**: train a reward model on human comparisons, then optimise the model with reinforcement learning (PPO). *InstructGPT* (Ouyang et al., March 2022) made this famous; ChatGPT (November 2022) used the same recipe.
+   - **DPO** (Rafailov et al., May 2023) optimises directly on preference pairs without a separate reward model or RL loop, and is now the common default for open models.
