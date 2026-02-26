@@ -15,3 +15,11 @@ def test_chatml_matches_smollm2_instruct_template():
     tok = AutoTokenizer.from_pretrained("HuggingFaceTB/SmolLM2-135M-Instruct")
     official = tok.apply_chat_template(CONVO, tokenize=False, add_generation_prompt=True)
     assert render_chatml(CONVO, add_generation_prompt=True) == official
+
+
+def test_llama2_folds_system_into_first_turn():
+    text = render_llama2(CONVO)
+    assert text.startswith(
+        "<s>[INST] <<SYS>>\nYou are a concise IT support assistant.\n<</SYS>>\n\nMy VPN"
+    )
+    assert text.count("[INST]") == 2 and text.endswith("At home. [/INST]")
