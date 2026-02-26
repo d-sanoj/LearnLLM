@@ -13,3 +13,5 @@ A pretrained **base model** only continues text. Ask it a question and it may wr
 3. **Preference tuning**: learns which answers people prefer.
    - **RLHF**: train a reward model on human comparisons, then optimise the model with reinforcement learning (PPO). *InstructGPT* (Ouyang et al., March 2022) made this famous; ChatGPT (November 2022) used the same recipe.
    - **DPO** (Rafailov et al., May 2023) optimises directly on preference pairs without a separate reward model or RL loop, and is now the common default for open models.
+
+You will run small versions of SFT and DPO in module 13.
