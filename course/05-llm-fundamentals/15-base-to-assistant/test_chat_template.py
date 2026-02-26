@@ -28,3 +28,10 @@ def test_llama2_folds_system_into_first_turn():
 def test_zephyr_format():
     text = render_zephyr(CONVO[1:2], add_generation_prompt=True)
     assert text == "<|user|>\nMy VPN will not connect.</s>\n<|assistant|>\n"
+
+
+def test_validation():
+    with pytest.raises(ValueError):
+        render_chatml([])
+    with pytest.raises(ValueError):
+        render_chatml([{"role": "robot", "content": "x"}])
