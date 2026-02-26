@@ -39,3 +39,9 @@ def render_llama2(messages: list[Message]) -> str:
         else:
             out += f" {m['content'].strip()} </s>"
     return out
+
+
+def render_zephyr(messages: list[Message], add_generation_prompt: bool = False) -> str:
+    _check(messages)
+    text = "".join(f"<|{m['role']}|>\n{m['content']}</s>\n" for m in messages)
+    return text + ("<|assistant|>\n" if add_generation_prompt else "")
