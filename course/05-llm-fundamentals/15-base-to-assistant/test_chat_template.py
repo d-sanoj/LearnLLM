@@ -23,3 +23,8 @@ def test_llama2_folds_system_into_first_turn():
         "<s>[INST] <<SYS>>\nYou are a concise IT support assistant.\n<</SYS>>\n\nMy VPN"
     )
     assert text.count("[INST]") == 2 and text.endswith("At home. [/INST]")
+
+
+def test_zephyr_format():
+    text = render_zephyr(CONVO[1:2], add_generation_prompt=True)
+    assert text == "<|user|>\nMy VPN will not connect.</s>\n<|assistant|>\n"
