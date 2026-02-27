@@ -19,3 +19,7 @@ You will run small versions of SFT and DPO in module 13.
 ## Chat templates
 
 Conversations are flattened into a single token sequence using a **chat template** with special tokens marking roles. Each model family has its own; using the wrong one silently degrades quality. Common formats:
+
+- **ChatML** (introduced by OpenAI in March 2023 and adopted by many open models, including SmolLM2-Instruct): `<|im_start|>user\n...<|im_end|>`.
+- **Llama 2** (July 2023): `[INST] ... [/INST]` with an optional `<<SYS>>` block.
+- **Zephyr** (October 2023): `<|user|>\n...</s>`.
