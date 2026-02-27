@@ -15,3 +15,7 @@ A pretrained **base model** only continues text. Ask it a question and it may wr
    - **DPO** (Rafailov et al., May 2023) optimises directly on preference pairs without a separate reward model or RL loop, and is now the common default for open models.
 
 You will run small versions of SFT and DPO in module 13.
+
+## Chat templates
+
+Conversations are flattened into a single token sequence using a **chat template** with special tokens marking roles. Each model family has its own; using the wrong one silently degrades quality. Common formats:
