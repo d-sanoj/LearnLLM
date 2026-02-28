@@ -23,3 +23,5 @@ Conversations are flattened into a single token sequence using a **chat template
 - **ChatML** (introduced by OpenAI in March 2023 and adopted by many open models, including SmolLM2-Instruct): `<|im_start|>user\n...<|im_end|>`.
 - **Llama 2** (July 2023): `[INST] ... [/INST]` with an optional `<<SYS>>` block.
 - **Zephyr** (October 2023): `<|user|>\n...</s>`.
+
+Tokenizers ship the template as Jinja, and `tokenizer.apply_chat_template()` renders it. `add_generation_prompt=True` appends the opening of the assistant turn so the model writes the reply.
