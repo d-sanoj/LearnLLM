@@ -25,3 +25,7 @@ Conversations are flattened into a single token sequence using a **chat template
 - **Zephyr** (October 2023): `<|user|>\n...</s>`.
 
 Tokenizers ship the template as Jinja, and `tokenizer.apply_chat_template()` renders it. `add_generation_prompt=True` appends the opening of the assistant turn so the model writes the reply.
+
+## Code
+
+`chat_template.py` renders all three formats by hand from a list of messages. The test compares the hand-written ChatML rendering with the official template of `HuggingFaceTB/SmolLM2-135M-Instruct` (downloads only tokenizer files), so you can see that "chat" is just text with markers.
