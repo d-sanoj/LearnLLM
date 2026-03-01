@@ -29,3 +29,8 @@ Tokenizers ship the template as Jinja, and `tokenizer.apply_chat_template()` ren
 ## Code
 
 `chat_template.py` renders all three formats by hand from a list of messages. The test compares the hand-written ChatML rendering with the official template of `HuggingFaceTB/SmolLM2-135M-Instruct` (downloads only tokenizer files), so you can see that "chat" is just text with markers.
+
+## Exercises
+
+1. Render a conversation without a system message using SmolLM2's template and find the default system prompt it inserts.
+2. Add a renderer for one more model family from its tokenizer's template.
