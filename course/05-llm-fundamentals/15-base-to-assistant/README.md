@@ -34,3 +34,13 @@ Tokenizers ship the template as Jinja, and `tokenizer.apply_chat_template()` ren
 
 1. Render a conversation without a system message using SmolLM2's template and find the default system prompt it inserts.
 2. Add a renderer for one more model family from its tokenizer's template.
+
+## Run it
+
+```bash
+cd course/05-llm-fundamentals
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -r requirements.txt   # once per module
+cd 15-base-to-assistant
+pytest -q
+```
