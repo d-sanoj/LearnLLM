@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **49 of 243 lessons**.
+Progress: **50 of 243 lessons**.
 
 ## Modules
 
@@ -13,7 +13,7 @@ Progress: **49 of 243 lessons**.
 | 02 | [Python for AI Engineering](02-python-for-ai/) | 7 / 7 |
 | 03 | [Code Quality & Enterprise Project Structure](03-code-quality/) | 10 / 10 |
 | 04 | [Layered Architecture & MVC](04-architecture-mvc/) | 7 / 7 |
-| 05 | [LLM Fundamentals](05-llm-fundamentals/) | 14 / 15 |
+| 05 | [LLM Fundamentals](05-llm-fundamentals/) | 15 / 15 |
 | 06 | Prompt Engineering | 0 / 8 |
 | 07 | Calling LLM APIs | 0 / 9 |
 | 08 | Building APIs with FastAPI | 0 / 12 |
@@ -123,3 +123,4 @@ How language models work, from n-grams to a tiny GPT trained on CPU.
 | 12 | [KV cache and the context window](05-llm-fundamentals/12-kv-cache-context/) | Fast Transformer Decoding / MQA (Nov 2019) |
 | 13 | [Pretrained models with Hugging Face](05-llm-fundamentals/13-hf-transformers-intro/) | transformers library (2018-19), SmolLM2 (Nov 2024) |
 | 14 | [Scaling laws and memory math](05-llm-fundamentals/14-scaling-laws-memory/) | Scaling laws (Jan 2020), Chinchilla (Mar 2022) |
+| 15 | [From base model to assistant](05-llm-fundamentals/15-base-to-assistant/) | InstructGPT (Mar 2022), DPO (May 2023), ChatML-style templates |

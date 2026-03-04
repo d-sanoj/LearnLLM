@@ -18,6 +18,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Branch coverage | Measuring which decision outcomes (if/else paths) tests exercised | [03.06](03-code-quality/06-test-design-coverage/) |
 | Broadcasting | NumPy's rule for combining arrays of different shapes | [02.05](02-python-for-ai/05-numpy-vectors/) |
 | Causal mask | A mask preventing each position from attending to later positions | [05.08](05-llm-fundamentals/08-multihead-masking-positions/) |
+| Chat template | The rule for flattening role-tagged messages into one token sequence | [05.15](05-llm-fundamentals/15-base-to-assistant/) |
 | Checkpoint | Saved model weights plus the config needed to reload them | [05.10](05-llm-fundamentals/10-tiny-gpt-training/) |
 | Chinchilla rule | Compute-optimal training uses about 20 tokens per parameter | [05.14](05-llm-fundamentals/14-scaling-laws-memory/) |
 | Composition root | The single place where the object graph is assembled | [04.05](04-architecture-mvc/05-dependency-injection/) |
@@ -32,6 +33,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Dependency injection | Giving a class its collaborators instead of letting it create them | [04.05](04-architecture-mvc/05-dependency-injection/) |
 | Dependency rule | Source-code imports must point only in one direction, toward the core | [04.03](04-architecture-mvc/03-layered-architecture/) |
 | Distributional hypothesis | Words in similar contexts tend to have similar meanings | [05.03](05-llm-fundamentals/03-embeddings-intro/) |
+| DPO | Direct Preference Optimization: tuning on preference pairs without RL | [05.15](05-llm-fundamentals/15-base-to-assistant/) |
 | Embedding | A dense vector representing a token, sentence or item so that similar things are close | [05.03](05-llm-fundamentals/03-embeddings-intro/) |
 | Entity | A domain object with a persistent identity | [04.07](04-architecture-mvc/07-domain-modeling/) |
 | Error budget | The amount of unreliability an SLO allows | [01.03](01-sdlc-planning/03-nfr-slos/) |
@@ -74,11 +76,13 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Repository | An interface that makes persistence look like a collection of domain objects | [04.04](04-architecture-mvc/04-repository-unit-of-work/) |
 | Residual connection | Adding a layer's input to its output so the layer learns a correction | [05.09](05-llm-fundamentals/09-transformer-block/) |
 | Risk register | A scored list of what might go wrong with owners and mitigations | [01.06](01-sdlc-planning/06-risks-scope-milestones/) |
+| RLHF | Reinforcement learning from human feedback | [05.15](05-llm-fundamentals/15-base-to-assistant/) |
 | RoPE | Rotary Position Embedding: encoding position by rotating query and key vectors | [05.08](05-llm-fundamentals/08-multihead-masking-positions/) |
 | Routing | Choosing which handler serves a given method and path | [04.02](04-architecture-mvc/02-mvc-web-frameworks/) |
 | Scaling law | An empirical power-law relation between model size, data, compute and loss | [05.14](05-llm-fundamentals/14-scaling-laws-memory/) |
 | SDLC | The stages software passes through from idea to retirement | [01.01](01-sdlc-planning/01-what-is-sdlc/) |
 | SecretStr | A Pydantic type that hides its value in repr and logs | [03.08](03-code-quality/08-configuration-management/) |
+| SFT | Supervised fine-tuning on example input/output pairs | [05.15](05-llm-fundamentals/15-base-to-assistant/) |
 | Shrinking | Reducing a failing generated input to the smallest example | [03.07](03-code-quality/07-property-based-testing/) |
 | SLO | A target for a service level indicator over a time window | [01.03](01-sdlc-planning/03-nfr-slos/) |
 | src layout | Keeping the package under `src/` so tests must import the installed copy | [03.01](03-code-quality/01-src-layout-packaging/) |

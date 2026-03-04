@@ -31,3 +31,4 @@ pytest -q
 | 12 | [KV cache and the context window](12-kv-cache-context/) | Fast Transformer Decoding / MQA (Nov 2019) |
 | 13 | [Pretrained models with Hugging Face](13-hf-transformers-intro/) | transformers library (2018-19), SmolLM2 (Nov 2024) |
 | 14 | [Scaling laws and memory math](14-scaling-laws-memory/) | Scaling laws (Jan 2020), Chinchilla (Mar 2022) |
+| 15 | [From base model to assistant](15-base-to-assistant/) | InstructGPT (Mar 2022), DPO (May 2023), ChatML-style templates |

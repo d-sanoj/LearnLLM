@@ -48,3 +48,5 @@ pytest -q
 ## Existed since
 
 Everything used in this lesson was publicly available before the commit date:
+
+- InstructGPT (Mar 2022), DPO (May 2023), ChatML-style templates
