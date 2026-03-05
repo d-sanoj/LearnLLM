@@ -48,6 +48,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Harness | A script that runs checks the same way every time | [00.05](00-orientation/05-verify-harness/) |
 | Hugging Face Hub | A public registry of models, datasets and demos | [05.13](05-llm-fundamentals/13-hf-transformers-intro/) |
 | In-context learning | A model performing a task from instructions and examples in its prompt | [06.02](06-prompt-engineering/02-few-shot-instructions/) |
+| Indirect prompt injection | Injected instructions arriving in fetched or retrieved content | [06.07](06-prompt-engineering/07-prompt-injection/) |
 | Jinja2 | A Python template engine with variables, loops and conditionals | [06.05](06-prompt-engineering/05-prompt-templates/) |
 | JSON Lines | A text format with one JSON value per line | [02.06](02-python-for-ai/06-data-streaming/) |
 | JSON Schema | A standard format describing the shape of JSON data | [02.03](02-python-for-ai/03-pydantic-validation/) |
@@ -73,6 +74,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Pin | An exact dependency version (`name==1.2.3`) so results are reproducible | [00.02](00-orientation/02-dev-environment/) |
 | Port | An interface the application core defines for something it needs | [04.06](04-architecture-mvc/06-ports-adapters-clean/) |
 | pre-commit | A framework that runs checks on staged files before each Git commit | [03.10](03-code-quality/10-quality-gate-precommit/) |
+| Prompt injection | Input text that tries to override a model's instructions | [06.07](06-prompt-engineering/07-prompt-injection/) |
 | Prompt registry | A store that loads prompts by name and version | [06.05](06-prompt-engineering/05-prompt-templates/) |
 | Property-based test | A test asserting a rule over many generated inputs | [03.07](03-code-quality/07-property-based-testing/) |
 | Protocol | A structural interface: any class with matching methods satisfies it | [02.02](02-python-for-ai/02-typing-protocols/) |

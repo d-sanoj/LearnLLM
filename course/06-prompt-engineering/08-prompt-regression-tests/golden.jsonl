@@ -1,0 +1,10 @@
+{"id": "t1", "text": "I forgot my password", "label": "access", "must_pass": true}
+{"id": "t2", "text": "Printer on floor 2 jams every morning", "label": "hardware", "must_pass": false}
+{"id": "t3", "text": "Charged twice for the March invoice", "label": "billing", "must_pass": true}
+{"id": "t4", "text": "Excel crashes when I open large files", "label": "software", "must_pass": false}
+{"id": "t5", "text": "Can I get a second monitor?", "label": "hardware", "must_pass": false}
+{"id": "t6", "text": "My account is locked after the update", "label": "access", "must_pass": false}
+{"id": "t7", "text": "The coffee machine is broken", "label": "other", "must_pass": false}
+{"id": "t8", "text": "Refund request for a cancelled licence", "label": "billing", "must_pass": false}
+{"id": "t9", "text": "Teams keeps logging me out", "label": "access", "must_pass": false}
+{"id": "t10", "text": "Outlook will not sync my calendar", "label": "software", "must_pass": false}

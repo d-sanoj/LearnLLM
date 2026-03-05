@@ -23,3 +23,4 @@ pytest -q
 | 04 | [Structured output prompts](04-structured-prompting/) | JSON mode (Nov 2023), Structured Outputs (Aug 6 2024) |
 | 05 | [Prompt templates and versioning](05-prompt-templates/) | Jinja2 (2008) |
 | 06 | [Prompts for enterprise tasks](06-enterprise-task-prompts/) | Instruction-tuned LLM APIs (2022-23) |
+| 07 | [Prompt injection and defences](07-prompt-injection/) | Term coined Sep 2022, indirect injection (Feb 2023) |

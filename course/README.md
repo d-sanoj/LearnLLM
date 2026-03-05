@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **56 of 243 lessons**.
+Progress: **57 of 243 lessons**.
 
 ## Modules
 
@@ -14,7 +14,7 @@ Progress: **56 of 243 lessons**.
 | 03 | [Code Quality & Enterprise Project Structure](03-code-quality/) | 10 / 10 |
 | 04 | [Layered Architecture & MVC](04-architecture-mvc/) | 7 / 7 |
 | 05 | [LLM Fundamentals](05-llm-fundamentals/) | 15 / 15 |
-| 06 | [Prompt Engineering](06-prompt-engineering/) | 6 / 8 |
+| 06 | [Prompt Engineering](06-prompt-engineering/) | 7 / 8 |
 | 07 | Calling LLM APIs | 0 / 9 |
 | 08 | Building APIs with FastAPI | 0 / 12 |
 | 09 | Embeddings & Vector Databases | 0 / 8 |
@@ -137,3 +137,4 @@ Prompting as engineering: templates, structure, testing and safety. All lessons 
 | 04 | [Structured output prompts](06-prompt-engineering/04-structured-prompting/) | JSON mode (Nov 2023), Structured Outputs (Aug 6 2024) |
 | 05 | [Prompt templates and versioning](06-prompt-engineering/05-prompt-templates/) | Jinja2 (2008) |
 | 06 | [Prompts for enterprise tasks](06-prompt-engineering/06-enterprise-task-prompts/) | Instruction-tuned LLM APIs (2022-23) |
+| 07 | [Prompt injection and defences](06-prompt-engineering/07-prompt-injection/) | Term coined Sep 2022, indirect injection (Feb 2023) |
