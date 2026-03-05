@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **50 of 243 lessons**.
+Progress: **56 of 243 lessons**.
 
 ## Modules
 
@@ -14,7 +14,7 @@ Progress: **50 of 243 lessons**.
 | 03 | [Code Quality & Enterprise Project Structure](03-code-quality/) | 10 / 10 |
 | 04 | [Layered Architecture & MVC](04-architecture-mvc/) | 7 / 7 |
 | 05 | [LLM Fundamentals](05-llm-fundamentals/) | 15 / 15 |
-| 06 | Prompt Engineering | 0 / 8 |
+| 06 | [Prompt Engineering](06-prompt-engineering/) | 6 / 8 |
 | 07 | Calling LLM APIs | 0 / 9 |
 | 08 | Building APIs with FastAPI | 0 / 12 |
 | 09 | Embeddings & Vector Databases | 0 / 8 |
@@ -124,3 +124,16 @@ How language models work, from n-grams to a tiny GPT trained on CPU.
 | 13 | [Pretrained models with Hugging Face](05-llm-fundamentals/13-hf-transformers-intro/) | transformers library (2018-19), SmolLM2 (Nov 2024) |
 | 14 | [Scaling laws and memory math](05-llm-fundamentals/14-scaling-laws-memory/) | Scaling laws (Jan 2020), Chinchilla (Mar 2022) |
 | 15 | [From base model to assistant](05-llm-fundamentals/15-base-to-assistant/) | InstructGPT (Mar 2022), DPO (May 2023), ChatML-style templates |
+
+## 06 · Prompt Engineering
+
+Prompting as engineering: templates, structure, testing and safety. All lessons run offline with fake or recorded LLM responses.
+
+| # | Lesson | Existed since |
+|---|---|---|
+| 01 | [Anatomy of a prompt](06-prompt-engineering/01-prompt-anatomy/) | Chat Completions API (Mar 1 2023) |
+| 02 | [Instructions and few-shot examples](06-prompt-engineering/02-few-shot-instructions/) | GPT-3 few-shot learning (May 2020) |
+| 03 | [Reasoning prompts](06-prompt-engineering/03-reasoning-prompts/) | Chain-of-thought (Jan 2022), self-consistency (Mar 2022) |
+| 04 | [Structured output prompts](06-prompt-engineering/04-structured-prompting/) | JSON mode (Nov 2023), Structured Outputs (Aug 6 2024) |
+| 05 | [Prompt templates and versioning](06-prompt-engineering/05-prompt-templates/) | Jinja2 (2008) |
+| 06 | [Prompts for enterprise tasks](06-prompt-engineering/06-enterprise-task-prompts/) | Instruction-tuned LLM APIs (2022-23) |
