@@ -7,3 +7,10 @@ Module 06 · Prompt Engineering · lesson 8 of 8
 ## Making prompt changes safe
 
 A prompt edit that fixes one case often breaks three others. Without measurement, nobody notices until users complain. The fix is the same as for code: **regression tests**.
+
+## Golden sets and recordings
+
+- A **golden set** is a list of inputs with expected outputs (or checks), kept in version control. Start with 20 to 50 real, anonymised cases, including the tricky ones that caused bugs.
+- **Recorded responses** store what the model returned for each input and prompt version. Tests replay recordings, so they are fast, free and deterministic; a separate, scheduled job refreshes recordings against the live model.
+- **Scorers** turn outputs into numbers: exact match for labels, field-level checks for extraction, rubric or LLM-as-judge for free text (module 12).
+- A **gate** fails the build if the new prompt scores worse than the current one by more than a tolerance, or if any "must pass" case fails.
