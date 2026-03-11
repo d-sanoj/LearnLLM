@@ -16,3 +16,7 @@ A prompt edit that fixes one case often breaks three others. Without measurement
 - A **gate** fails the build if the new prompt scores worse than the current one by more than a tolerance, or if any "must pass" case fails.
 
 OpenAI open-sourced its **Evals** framework in March 2023, with GPT-4, and made this practice mainstream; the idea is ordinary software testing applied to prompts.
+
+## Code
+
+`golden.jsonl` holds ten labelled tickets, two marked `must_pass`. `recordings/triage_1.0.0.jsonl` and `recordings/triage_1.1.0.jsonl` hold recorded outputs for two prompt versions (the versions from the prompt-templates lesson). `prompt_eval.py` loads them, normalises outputs, scores accuracy per version, lists failures and applies a regression gate. The tests confirm that version 1.1.0 improves accuracy and passes the gate, and that a version that breaks a must-pass case is rejected even if its accuracy is higher.
