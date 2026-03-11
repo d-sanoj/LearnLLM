@@ -20,3 +20,8 @@ OpenAI open-sourced its **Evals** framework in March 2023, with GPT-4, and made 
 ## Code
 
 `golden.jsonl` holds ten labelled tickets, two marked `must_pass`. `recordings/triage_1.0.0.jsonl` and `recordings/triage_1.1.0.jsonl` hold recorded outputs for two prompt versions (the versions from the prompt-templates lesson). `prompt_eval.py` loads them, normalises outputs, scores accuracy per version, lists failures and applies a regression gate. The tests confirm that version 1.1.0 improves accuracy and passes the gate, and that a version that breaks a must-pass case is rejected even if its accuracy is higher.
+
+## Exercises
+
+1. Add a per-label accuracy breakdown to the report.
+2. Record a hypothetical 1.2.0 that improves overall accuracy but breaks one must-pass case, and check the gate rejects it.
