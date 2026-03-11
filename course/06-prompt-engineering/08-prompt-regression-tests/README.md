@@ -14,3 +14,5 @@ A prompt edit that fixes one case often breaks three others. Without measurement
 - **Recorded responses** store what the model returned for each input and prompt version. Tests replay recordings, so they are fast, free and deterministic; a separate, scheduled job refreshes recordings against the live model.
 - **Scorers** turn outputs into numbers: exact match for labels, field-level checks for extraction, rubric or LLM-as-judge for free text (module 12).
 - A **gate** fails the build if the new prompt scores worse than the current one by more than a tolerance, or if any "must pass" case fails.
+
+OpenAI open-sourced its **Evals** framework in March 2023, with GPT-4, and made this practice mainstream; the idea is ordinary software testing applied to prompts.
