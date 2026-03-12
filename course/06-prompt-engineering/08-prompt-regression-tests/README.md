@@ -25,3 +25,14 @@ OpenAI open-sourced its **Evals** framework in March 2023, with GPT-4, and made 
 
 1. Add a per-label accuracy breakdown to the report.
 2. Record a hypothetical 1.2.0 that improves overall accuracy but breaks one must-pass case, and check the gate rejects it.
+
+## Run it
+
+```bash
+cd course/06-prompt-engineering
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -r requirements.txt   # once per module
+cd 08-prompt-regression-tests
+python prompt_eval.py
+pytest -q
+```
