@@ -40,3 +40,5 @@ pytest -q
 ## Existed since
 
 Everything used in this lesson was publicly available before the commit date:
+
+- Evals practice (OpenAI Evals, Mar 2023)

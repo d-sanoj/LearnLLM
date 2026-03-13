@@ -43,6 +43,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Few-shot prompting | Including solved examples in the prompt to show the task | [06.02](06-prompt-engineering/02-few-shot-instructions/) |
 | Fixture | A function that provides setup (and teardown) to tests by name | [03.05](03-code-quality/05-pytest-fundamentals/) |
 | Generator | A function that yields values lazily, one at a time | [02.06](02-python-for-ai/06-data-streaming/) |
+| Golden set | A curated list of inputs with expected outputs used for evaluation | [06.08](06-prompt-engineering/08-prompt-regression-tests/) |
 | Gradient descent | Updating parameters a small step against the gradient of the loss | [05.04](05-llm-fundamentals/04-neural-net-numpy/) |
 | Guardrail check | A deterministic validation applied to model output before use | [06.06](06-prompt-engineering/06-enterprise-task-prompts/) |
 | Harness | A script that runs checks the same way every time | [00.05](00-orientation/05-verify-harness/) |
@@ -82,6 +83,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | pyproject.toml | The standard file for project metadata and tool configuration | [03.01](03-code-quality/01-src-layout-packaging/) |
 | Quality gate | One command that runs all checks and must pass before merging | [03.10](03-code-quality/10-quality-gate-precommit/) |
 | Query, key, value | The three projections each token makes for attention | [05.07](05-llm-fundamentals/07-attention-from-scratch/) |
+| Regression gate | A check that blocks a change if quality gets worse | [06.08](06-prompt-engineering/08-prompt-regression-tests/) |
 | Repair loop | Sending validation errors back to the model to fix its output | [06.04](06-prompt-engineering/04-structured-prompting/) |
 | Repository | An interface that makes persistence look like a collection of domain objects | [04.04](04-architecture-mvc/04-repository-unit-of-work/) |
 | Residual connection | Adding a layer's input to its output so the layer learns a correction | [05.09](05-llm-fundamentals/09-transformer-block/) |

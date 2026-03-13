@@ -24,3 +24,4 @@ pytest -q
 | 05 | [Prompt templates and versioning](05-prompt-templates/) | Jinja2 (2008) |
 | 06 | [Prompts for enterprise tasks](06-enterprise-task-prompts/) | Instruction-tuned LLM APIs (2022-23) |
 | 07 | [Prompt injection and defences](07-prompt-injection/) | Term coined Sep 2022, indirect injection (Feb 2023) |
+| 08 | [Prompt testing and regression](08-prompt-regression-tests/) | Evals practice (OpenAI Evals, Mar 2023) |
