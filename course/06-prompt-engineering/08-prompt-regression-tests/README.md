@@ -36,3 +36,7 @@ cd 08-prompt-regression-tests
 python prompt_eval.py
 pytest -q
 ```
+
+## Existed since
+
+Everything used in this lesson was publicly available before the commit date:
