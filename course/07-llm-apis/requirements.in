@@ -1,0 +1,8 @@
+httpx
+openai
+pydantic
+pytest
+pytest-asyncio
+respx
+tenacity
+tiktoken

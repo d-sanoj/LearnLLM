@@ -1,0 +1,8 @@
+{
+  "currency": "USD",
+  "unit_tokens": 1000000,
+  "models": {
+    "example-small": {"input": "0.20", "output": "0.80"},
+    "example-large": {"input": "3.00", "output": "12.00"}
+  }
+}

@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **58 of 243 lessons**.
+Progress: **64 of 243 lessons**.
 
 ## Modules
 
@@ -15,7 +15,7 @@ Progress: **58 of 243 lessons**.
 | 04 | [Layered Architecture & MVC](04-architecture-mvc/) | 7 / 7 |
 | 05 | [LLM Fundamentals](05-llm-fundamentals/) | 15 / 15 |
 | 06 | [Prompt Engineering](06-prompt-engineering/) | 8 / 8 |
-| 07 | Calling LLM APIs | 0 / 9 |
+| 07 | [Calling LLM APIs](07-llm-apis/) | 6 / 9 |
 | 08 | Building APIs with FastAPI | 0 / 12 |
 | 09 | Embeddings & Vector Databases | 0 / 8 |
 | 10 | Retrieval-Augmented Generation | 0 / 17 |
@@ -139,3 +139,16 @@ Prompting as engineering: templates, structure, testing and safety. All lessons 
 | 06 | [Prompts for enterprise tasks](06-prompt-engineering/06-enterprise-task-prompts/) | Instruction-tuned LLM APIs (2022-23) |
 | 07 | [Prompt injection and defences](06-prompt-engineering/07-prompt-injection/) | Term coined Sep 2022, indirect injection (Feb 2023) |
 | 08 | [Prompt testing and regression](06-prompt-engineering/08-prompt-regression-tests/) | Evals practice (OpenAI Evals, Mar 2023) |
+
+## 07 · Calling LLM APIs
+
+Production-grade LLM API clients with retries, streaming and provider abstraction. Real keys are optional; tests use fake servers.
+
+| # | Lesson | Existed since |
+|---|---|---|
+| 01 | [Anatomy of an LLM API call](07-llm-apis/01-api-anatomy/) | Chat Completions API (Mar 2023) |
+| 02 | [The OpenAI Python SDK](07-llm-apis/02-openai-sdk/) | openai-python 1.0 (Nov 6 2023) |
+| 03 | [Streaming responses](07-llm-apis/03-streaming-sse/) | SSE in HTML5 (W3C, 2015) |
+| 04 | [Tool and function calling](07-llm-apis/04-tool-calling-api/) | Function calling (Jun 13 2023) |
+| 05 | [Structured outputs with Pydantic](07-llm-apis/05-structured-outputs-api/) | Structured Outputs (Aug 6 2024) |
+| 06 | [Retries, timeouts and backoff](07-llm-apis/06-retries-timeouts/) | AWS backoff and jitter (Mar 2015), tenacity (2016) |
