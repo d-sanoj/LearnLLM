@@ -1,0 +1,17 @@
+# Python environment (Created by uv)
+.venv/
+
+# Environment secrets (The cause of your previous error!)
+.env
+.env.*
+!.env.example
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / Build
+dist/
+build/
+*.egg-info/
