@@ -1,7 +1,7 @@
 # Python environment (Created by uv)
 .venv/
 
-# Environment secrets (The cause of your previous error!)
+# Environment secrets
 .env
 .env.*
 !.env.example
@@ -15,3 +15,5 @@ __pycache__/
 dist/
 build/
 *.egg-info/
+*.pem
+.gradio/
