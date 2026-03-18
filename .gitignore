@@ -16,4 +16,5 @@ dist/
 build/
 *.egg-info/
 *.pem
-.gradio/
+Notebooks/.gradio
+Notebooks/.gradio/certificate.pem
