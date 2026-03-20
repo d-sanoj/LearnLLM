@@ -23,3 +23,4 @@ pytest -q
 | 04 | [Tool and function calling](04-tool-calling-api/) | Function calling (Jun 13 2023) |
 | 05 | [Structured outputs with Pydantic](05-structured-outputs-api/) | Structured Outputs (Aug 6 2024) |
 | 06 | [Retries, timeouts and backoff](06-retries-timeouts/) | AWS backoff and jitter (Mar 2015), tenacity (2016) |
+| 07 | [Token and cost accounting](07-token-cost-accounting/) | tiktoken (Dec 2022) |

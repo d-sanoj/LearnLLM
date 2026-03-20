@@ -17,6 +17,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | BPE | Byte Pair Encoding: building a vocabulary by merging frequent adjacent pairs | [05.02](05-llm-fundamentals/02-tokenization-bpe/) |
 | Branch coverage | Measuring which decision outcomes (if/else paths) tests exercised | [03.06](03-code-quality/06-test-design-coverage/) |
 | Broadcasting | NumPy's rule for combining arrays of different shapes | [02.05](02-python-for-ai/05-numpy-vectors/) |
+| Budget guard | A check that blocks calls once a spending limit would be exceeded | [07.07](07-llm-apis/07-token-cost-accounting/) |
 | Causal mask | A mask preventing each position from attending to later positions | [05.08](05-llm-fundamentals/08-multihead-masking-positions/) |
 | Chain-of-thought | Prompting a model to write intermediate reasoning before its answer | [06.03](06-prompt-engineering/03-reasoning-prompts/) |
 | Chat Completions API | The HTTP API shape of role-tagged messages in, one assistant message out | [07.01](07-llm-apis/01-api-anatomy/) |
@@ -115,6 +116,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Tensor | An n-dimensional array, the core data type of PyTorch | [05.06](05-llm-fundamentals/06-pytorch-essentials/) |
 | Test double | A stand-in for a real dependency in a test (stub, spy, mock, fake) | [03.06](03-code-quality/06-test-design-coverage/) |
 | Token | The unit a model reads: usually a word piece, mapped to an integer | [05.02](05-llm-fundamentals/02-tokenization-bpe/) |
+| Token usage | Counts of input and output tokens reported for a model call | [07.07](07-llm-apis/07-token-cost-accounting/) |
 | Tool calling | A model requesting that application code run a described function | [07.04](07-llm-apis/04-tool-calling-api/) |
 | TTFT | Time to first token: delay before the first piece of a streamed answer | [07.03](07-llm-apis/03-streaming-sse/) |
 | Twelve-Factor App | A 2011 methodology for building portable, deployable services | [03.02](03-code-quality/02-enterprise-folder-structure/) |

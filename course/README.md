@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **64 of 243 lessons**.
+Progress: **65 of 243 lessons**.
 
 ## Modules
 
@@ -15,7 +15,7 @@ Progress: **64 of 243 lessons**.
 | 04 | [Layered Architecture & MVC](04-architecture-mvc/) | 7 / 7 |
 | 05 | [LLM Fundamentals](05-llm-fundamentals/) | 15 / 15 |
 | 06 | [Prompt Engineering](06-prompt-engineering/) | 8 / 8 |
-| 07 | [Calling LLM APIs](07-llm-apis/) | 6 / 9 |
+| 07 | [Calling LLM APIs](07-llm-apis/) | 7 / 9 |
 | 08 | Building APIs with FastAPI | 0 / 12 |
 | 09 | Embeddings & Vector Databases | 0 / 8 |
 | 10 | Retrieval-Augmented Generation | 0 / 17 |
@@ -152,3 +152,4 @@ Production-grade LLM API clients with retries, streaming and provider abstractio
 | 04 | [Tool and function calling](07-llm-apis/04-tool-calling-api/) | Function calling (Jun 13 2023) |
 | 05 | [Structured outputs with Pydantic](07-llm-apis/05-structured-outputs-api/) | Structured Outputs (Aug 6 2024) |
 | 06 | [Retries, timeouts and backoff](07-llm-apis/06-retries-timeouts/) | AWS backoff and jitter (Mar 2015), tenacity (2016) |
+| 07 | [Token and cost accounting](07-llm-apis/07-token-cost-accounting/) | tiktoken (Dec 2022) |

@@ -38,3 +38,5 @@ pytest -q
 ## Existed since
 
 Everything used in this lesson was publicly available before the commit date:
+
+- tiktoken (Dec 2022)
