@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **75 of 243 lessons**.
+Progress: **78 of 243 lessons**.
 
 ## Modules
 
@@ -16,7 +16,7 @@ Progress: **75 of 243 lessons**.
 | 05 | [LLM Fundamentals](05-llm-fundamentals/) | 15 / 15 |
 | 06 | [Prompt Engineering](06-prompt-engineering/) | 8 / 8 |
 | 07 | [Calling LLM APIs](07-llm-apis/) | 9 / 9 |
-| 08 | [Building APIs with FastAPI](08-fastapi/) | 8 / 12 |
+| 08 | [Building APIs with FastAPI](08-fastapi/) | 11 / 12 |
 | 09 | Embeddings & Vector Databases | 0 / 8 |
 | 10 | Retrieval-Augmented Generation | 0 / 17 |
 | 11 | Agents & Tool Calling | 0 / 12 |
@@ -170,3 +170,6 @@ REST services around models: validation, DI, streaming, persistence, testing and
 | 06 | [Streaming endpoints](08-fastapi/06-streaming-endpoints/) | SSE (2015) |
 | 07 | [Lifespan, background tasks, concurrency](08-fastapi/07-lifespan-background/) | FastAPI lifespan (0.93, Mar 2023) |
 | 08 | [Persistence with SQLAlchemy 2.0](08-fastapi/08-sqlalchemy-persistence/) | SQLAlchemy 2.0 (Jan 26 2023) |
+| 09 | [Database migrations with Alembic](08-fastapi/09-alembic-migrations/) | Alembic (2011) |
+| 10 | [Errors, middleware and request IDs](08-fastapi/10-errors-middleware/) | RFC 9457 Problem Details (Jul 2023) |
+| 11 | [Testing APIs](08-fastapi/11-api-testing/) | httpx (2019), Starlette TestClient (2018) |

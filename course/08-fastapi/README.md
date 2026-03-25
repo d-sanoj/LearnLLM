@@ -25,3 +25,6 @@ pytest -q
 | 06 | [Streaming endpoints](06-streaming-endpoints/) | SSE (2015) |
 | 07 | [Lifespan, background tasks, concurrency](07-lifespan-background/) | FastAPI lifespan (0.93, Mar 2023) |
 | 08 | [Persistence with SQLAlchemy 2.0](08-sqlalchemy-persistence/) | SQLAlchemy 2.0 (Jan 26 2023) |
+| 09 | [Database migrations with Alembic](09-alembic-migrations/) | Alembic (2011) |
+| 10 | [Errors, middleware and request IDs](10-errors-middleware/) | RFC 9457 Problem Details (Jul 2023) |
+| 11 | [Testing APIs](11-api-testing/) | httpx (2019), Starlette TestClient (2018) |
