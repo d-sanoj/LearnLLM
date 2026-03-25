@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **65 of 243 lessons**.
+Progress: **68 of 243 lessons**.
 
 ## Modules
 
@@ -15,8 +15,8 @@ Progress: **65 of 243 lessons**.
 | 04 | [Layered Architecture & MVC](04-architecture-mvc/) | 7 / 7 |
 | 05 | [LLM Fundamentals](05-llm-fundamentals/) | 15 / 15 |
 | 06 | [Prompt Engineering](06-prompt-engineering/) | 8 / 8 |
-| 07 | [Calling LLM APIs](07-llm-apis/) | 7 / 9 |
-| 08 | Building APIs with FastAPI | 0 / 12 |
+| 07 | [Calling LLM APIs](07-llm-apis/) | 9 / 9 |
+| 08 | [Building APIs with FastAPI](08-fastapi/) | 1 / 12 |
 | 09 | Embeddings & Vector Databases | 0 / 8 |
 | 10 | Retrieval-Augmented Generation | 0 / 17 |
 | 11 | Agents & Tool Calling | 0 / 12 |
@@ -153,3 +153,13 @@ Production-grade LLM API clients with retries, streaming and provider abstractio
 | 05 | [Structured outputs with Pydantic](07-llm-apis/05-structured-outputs-api/) | Structured Outputs (Aug 6 2024) |
 | 06 | [Retries, timeouts and backoff](07-llm-apis/06-retries-timeouts/) | AWS backoff and jitter (Mar 2015), tenacity (2016) |
 | 07 | [Token and cost accounting](07-llm-apis/07-token-cost-accounting/) | tiktoken (Dec 2022) |
+| 08 | [Provider abstraction](07-llm-apis/08-provider-abstraction/) | Anthropic Messages API (2024), Ollama (2023) |
+| 09 | [Caching LLM calls](07-llm-apis/09-llm-caching/) | Prompt caching in the OpenAI API (Oct 1 2024) |
+
+## 08 · Building APIs with FastAPI
+
+REST services around models: validation, DI, streaming, persistence, testing and API standards.
+
+| # | Lesson | Existed since |
+|---|---|---|
+| 01 | [REST and HTTP semantics](08-fastapi/01-rest-http-basics/) | REST (Fielding, 2000), RFC 9110 (Jun 2022) |

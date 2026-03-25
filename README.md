@@ -9,6 +9,7 @@ One concept at a time. Every lesson is a small folder with a written lesson, run
 - [`course/README.md`](course/README.md) is the syllabus and progress index.
 - [`course/GLOSSARY.md`](course/GLOSSARY.md) defines the terms as they appear.
 - Each lesson lives in `course/<module>/<NN>-<slug>/` and contains `README.md`, code and tests.
+- [`Notebooks/`](Notebooks/) holds the exploratory Jupyter notebooks (Day 1 to Day 5, March 2026): API basics, tokenizing, other clients, prompt caching, Gradio and a simple chatbot.
 
 ## How to run a lesson
 
@@ -22,6 +23,6 @@ pytest -q
 
 Lessons run offline. Anything that would need a paid API or a GPU uses a fake, a recording or a tiny model.
 
-## Environment
+## Notebooks environment
 
-The course modules each have their own pinned `requirements.txt`.
+The notebooks use the root `pyproject.toml` / `uv.lock` environment (Python 3.12). The course modules each have their own pinned `requirements.txt`.

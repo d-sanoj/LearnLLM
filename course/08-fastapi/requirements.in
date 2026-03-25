@@ -1,0 +1,9 @@
+alembic
+fastapi
+httpx
+pydantic
+pytest
+python-multipart
+sqlalchemy
+sse-starlette
+uvicorn

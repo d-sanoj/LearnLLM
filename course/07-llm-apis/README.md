@@ -24,3 +24,5 @@ pytest -q
 | 05 | [Structured outputs with Pydantic](05-structured-outputs-api/) | Structured Outputs (Aug 6 2024) |
 | 06 | [Retries, timeouts and backoff](06-retries-timeouts/) | AWS backoff and jitter (Mar 2015), tenacity (2016) |
 | 07 | [Token and cost accounting](07-token-cost-accounting/) | tiktoken (Dec 2022) |
+| 08 | [Provider abstraction](08-provider-abstraction/) | Anthropic Messages API (2024), Ollama (2023) |
+| 09 | [Caching LLM calls](09-llm-caching/) | Prompt caching in the OpenAI API (Oct 1 2024) |
