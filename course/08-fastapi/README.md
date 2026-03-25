@@ -18,3 +18,10 @@ pytest -q
 | # | Lesson | Existed since |
 |---|---|---|
 | 01 | [REST and HTTP semantics](01-rest-http-basics/) | REST (Fielding, 2000), RFC 9110 (Jun 2022) |
+| 02 | [First FastAPI service](02-fastapi-hello/) | FastAPI (Dec 2018), OpenAPI 3.0 (Jul 2017) |
+| 03 | [Request and response models](03-request-response-models/) | Pydantic v2 (Jun 2023) |
+| 04 | [Dependency injection in FastAPI](04-fastapi-dependencies/) | FastAPI Annotated dependencies (0.95, Mar 2023) |
+| 05 | [An LLM-backed endpoint](05-llm-endpoint/) | LLM client port (this course) |
+| 06 | [Streaming endpoints](06-streaming-endpoints/) | SSE (2015) |
+| 07 | [Lifespan, background tasks, concurrency](07-lifespan-background/) | FastAPI lifespan (0.93, Mar 2023) |
+| 08 | [Persistence with SQLAlchemy 2.0](08-sqlalchemy-persistence/) | SQLAlchemy 2.0 (Jan 26 2023) |

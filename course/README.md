@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **68 of 243 lessons**.
+Progress: **75 of 243 lessons**.
 
 ## Modules
 
@@ -16,7 +16,7 @@ Progress: **68 of 243 lessons**.
 | 05 | [LLM Fundamentals](05-llm-fundamentals/) | 15 / 15 |
 | 06 | [Prompt Engineering](06-prompt-engineering/) | 8 / 8 |
 | 07 | [Calling LLM APIs](07-llm-apis/) | 9 / 9 |
-| 08 | [Building APIs with FastAPI](08-fastapi/) | 1 / 12 |
+| 08 | [Building APIs with FastAPI](08-fastapi/) | 8 / 12 |
 | 09 | Embeddings & Vector Databases | 0 / 8 |
 | 10 | Retrieval-Augmented Generation | 0 / 17 |
 | 11 | Agents & Tool Calling | 0 / 12 |
@@ -163,3 +163,10 @@ REST services around models: validation, DI, streaming, persistence, testing and
 | # | Lesson | Existed since |
 |---|---|---|
 | 01 | [REST and HTTP semantics](08-fastapi/01-rest-http-basics/) | REST (Fielding, 2000), RFC 9110 (Jun 2022) |
+| 02 | [First FastAPI service](08-fastapi/02-fastapi-hello/) | FastAPI (Dec 2018), OpenAPI 3.0 (Jul 2017) |
+| 03 | [Request and response models](08-fastapi/03-request-response-models/) | Pydantic v2 (Jun 2023) |
+| 04 | [Dependency injection in FastAPI](08-fastapi/04-fastapi-dependencies/) | FastAPI Annotated dependencies (0.95, Mar 2023) |
+| 05 | [An LLM-backed endpoint](08-fastapi/05-llm-endpoint/) | LLM client port (this course) |
+| 06 | [Streaming endpoints](08-fastapi/06-streaming-endpoints/) | SSE (2015) |
+| 07 | [Lifespan, background tasks, concurrency](08-fastapi/07-lifespan-background/) | FastAPI lifespan (0.93, Mar 2023) |
+| 08 | [Persistence with SQLAlchemy 2.0](08-fastapi/08-sqlalchemy-persistence/) | SQLAlchemy 2.0 (Jan 26 2023) |

@@ -4,14 +4,17 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 
 | Term | Meaning | Introduced in |
 |---|---|---|
+| 502 Bad Gateway | A status meaning the server's upstream dependency failed | [08.05](08-fastapi/05-llm-endpoint/) |
 | Acceptance criteria | Conditions a story must satisfy, ideally as Given/When/Then scenarios | [01.02](01-sdlc-planning/02-requirements-user-stories/) |
 | Adapter | An implementation of a port for a specific technology | [04.06](04-architecture-mvc/06-ports-adapters-clean/) |
 | ADR | Architecture Decision Record: a short document capturing one decision and its context | [01.04](01-sdlc-planning/04-design-docs-adrs/) |
 | Aggregate | A cluster of objects changed only through one root | [04.07](04-architecture-mvc/07-domain-modeling/) |
 | Artifact | A concrete output of a phase (document, test report, runbook) | [01.01](01-sdlc-planning/01-what-is-sdlc/) |
+| ASGI | Asynchronous Server Gateway Interface: the Python standard between async servers and apps | [08.02](08-fastapi/02-fastapi-hello/) |
 | Atomic commit | A commit containing one logical change | [00.03](00-orientation/03-git-workflow/) |
 | Attention | Weighting values by how well queries match keys | [05.07](05-llm-fundamentals/07-attention-from-scratch/) |
 | Autograd | Automatic computation of gradients by recording operations | [05.06](05-llm-fundamentals/06-pytorch-essentials/) |
+| Background task | Work scheduled to run after the response is sent | [08.07](08-fastapi/07-lifespan-background/) |
 | Backpropagation | Computing gradients layer by layer from the output back with the chain rule | [05.04](05-llm-fundamentals/04-neural-net-numpy/) |
 | Base model | A model trained only to continue text, before instruction tuning | [05.13](05-llm-fundamentals/13-hf-transformers-intro/) |
 | BPE | Byte Pair Encoding: building a vocabulary by merging frequent adjacent pairs | [05.02](05-llm-fundamentals/02-tokenization-bpe/) |
@@ -34,7 +37,9 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Cross-entropy | The negative log-probability assigned to the correct answer, averaged | [05.05](05-llm-fundamentals/05-softmax-crossentropy/) |
 | Dataclass | A class whose boilerplate methods are generated from annotated fields | [02.01](02-python-for-ai/01-modern-python/) |
 | Dependency injection | Giving a class its collaborators instead of letting it create them | [04.05](04-architecture-mvc/05-dependency-injection/) |
+| Dependency override | Replacing a dependency in tests through app.dependency_overrides | [08.04](08-fastapi/04-fastapi-dependencies/) |
 | Dependency rule | Source-code imports must point only in one direction, toward the core | [04.03](04-architecture-mvc/03-layered-architecture/) |
+| Depends | FastAPI's mechanism for injecting per-request dependencies into handlers | [08.04](08-fastapi/04-fastapi-dependencies/) |
 | Distributional hypothesis | Words in similar contexts tend to have similar meanings | [05.03](05-llm-fundamentals/03-embeddings-intro/) |
 | DPO | Direct Preference Optimization: tuning on preference pairs without RL | [05.15](05-llm-fundamentals/15-base-to-assistant/) |
 | Embedding | A dense vector representing a token, sentence or item so that similar things are close | [05.03](05-llm-fundamentals/03-embeddings-intro/) |
@@ -64,6 +69,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Layered architecture | Organising code in layers that only depend on lower layers | [04.03](04-architecture-mvc/03-layered-architecture/) |
 | LayerNorm | Normalising each token's features to zero mean and unit variance, then scaling | [05.09](05-llm-fundamentals/09-transformer-block/) |
 | Lesson | A folder with `README.md`, code and tests that teaches one concept | [00.01](00-orientation/01-course-map/) |
+| Lifespan | Startup and shutdown logic wrapped around an application's lifetime | [08.07](08-fastapi/07-lifespan-background/) |
 | Linter | A tool that finds likely bugs and style problems without running the code | [03.03](03-code-quality/03-linting-formatting-ruff/) |
 | Lock file | A fully resolved list of every direct and transitive dependency | [00.02](00-orientation/02-dev-environment/) |
 | Logit | A raw, unnormalised score output by a model before softmax | [05.05](05-llm-fundamentals/05-softmax-crossentropy/) |
@@ -74,6 +80,8 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | mypy | A static type checker for Python | [03.04](03-code-quality/04-static-typing-mypy/) |
 | Notebook | A JSON document of code and markdown cells (`.ipynb`) for interactive work | [00.04](00-orientation/04-notebooks-vs-scripts/) |
 | Nucleus (top-p) sampling | Sampling from the smallest set of tokens whose probabilities reach p | [05.11](05-llm-fundamentals/11-sampling-decoding/) |
+| OpenAPI | A standard, machine-readable description of an HTTP API | [08.02](08-fastapi/02-fastapi-hello/) |
+| ORM | Object-relational mapper: maps classes to database tables | [08.08](08-fastapi/08-sqlalchemy-persistence/) |
 | Overfitting | Fitting training data so closely that performance on new data gets worse | [05.10](05-llm-fundamentals/10-tiny-gpt-training/) |
 | Parametrize | Running one test function over several sets of inputs | [03.05](03-code-quality/05-pytest-fundamentals/) |
 | Pattern matching | The `match` statement, selecting code by the shape of a value | [02.01](02-python-for-ai/01-modern-python/) |
@@ -97,6 +105,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Repository | An interface that makes persistence look like a collection of domain objects | [04.04](04-architecture-mvc/04-repository-unit-of-work/) |
 | Residual connection | Adding a layer's input to its output so the layer learns a correction | [05.09](05-llm-fundamentals/09-transformer-block/) |
 | Response cache | Stored model answers reused for identical requests | [07.09](07-llm-apis/09-llm-caching/) |
+| response_model | The schema FastAPI uses to validate and filter what an endpoint returns | [08.03](08-fastapi/03-request-response-models/) |
 | Retry-After | An HTTP header telling clients how long to wait before retrying | [07.06](07-llm-apis/06-retries-timeouts/) |
 | Risk register | A scored list of what might go wrong with owners and mitigations | [01.06](01-sdlc-planning/06-risks-scope-milestones/) |
 | RLHF | Reinforcement learning from human feedback | [05.15](05-llm-fundamentals/15-base-to-assistant/) |
@@ -107,12 +116,14 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | SDLC | The stages software passes through from idea to retirement | [01.01](01-sdlc-planning/01-what-is-sdlc/) |
 | SecretStr | A Pydantic type that hides its value in repr and logs | [03.08](03-code-quality/08-configuration-management/) |
 | Self-consistency | Sampling several answers and taking a majority vote | [06.03](06-prompt-engineering/03-reasoning-prompts/) |
+| Session | SQLAlchemy's unit of work and transaction scope | [08.08](08-fastapi/08-sqlalchemy-persistence/) |
 | SFT | Supervised fine-tuning on example input/output pairs | [05.15](05-llm-fundamentals/15-base-to-assistant/) |
 | Shrinking | Reducing a failing generated input to the smallest example | [03.07](03-code-quality/07-property-based-testing/) |
 | SLO | A target for a service level indicator over a time window | [01.03](01-sdlc-planning/03-nfr-slos/) |
 | src layout | Keeping the package under `src/` so tests must import the installed copy | [03.01](03-code-quality/01-src-layout-packaging/) |
 | SSE | Server-Sent Events: a one-way stream of text events over HTTP | [07.03](07-llm-apis/03-streaming-sse/) |
 | Story point | A relative unit of size for a story, not an hour count | [01.05](01-sdlc-planning/05-estimation/) |
+| StreamingResponse | A response whose body is produced incrementally by a generator | [08.06](08-fastapi/06-streaming-endpoints/) |
 | Strict schema | A JSON Schema the provider enforces during decoding | [07.05](07-llm-apis/05-structured-outputs-api/) |
 | Structured log | A log event recorded as key/value data, usually JSON | [03.09](03-code-quality/09-structured-logging/) |
 | Structured output | Model output constrained or validated against a schema | [06.04](06-prompt-engineering/04-structured-prompting/) |
