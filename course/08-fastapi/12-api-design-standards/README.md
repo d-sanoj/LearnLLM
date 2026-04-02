@@ -18,3 +18,8 @@ Consistency matters more than any single choice. Write the conventions down (an 
 ## Module project: Ticket Triage API
 
 This lesson assembles the module into a small layered (MVC) service: `app/models.py` (domain), `app/service.py` (rules, including keyword triage), `app/api.py` (controllers and response schemas), plus `app/pagination.py` (cursor encoding) and `app/idempotency.py` (an idempotency store). `test_standards.py` tests cursor pagination across pages, idempotent creation with the same and with a mismatched payload (422), and the versioned routes.
+
+## Exercises
+
+1. Add `ETag` support to `GET /v1/tickets/{id}`.
+2. Expire idempotency records after 24 hours.
