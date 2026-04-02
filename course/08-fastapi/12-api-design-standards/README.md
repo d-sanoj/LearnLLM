@@ -14,3 +14,7 @@ Consistency matters more than any single choice. Write the conventions down (an 
 - **Errors**: RFC 9457 Problem Details (previous lessons).
 - **Naming**: plural nouns, kebab-case paths, snake_case JSON fields, ISO 8601 UTC timestamps.
 - **Documentation**: an accurate OpenAPI 3.1 document (OpenAPI 3.1 was released in February 2021).
+
+## Module project: Ticket Triage API
+
+This lesson assembles the module into a small layered (MVC) service: `app/models.py` (domain), `app/service.py` (rules, including keyword triage), `app/api.py` (controllers and response schemas), plus `app/pagination.py` (cursor encoding) and `app/idempotency.py` (an idempotency store). `test_standards.py` tests cursor pagination across pages, idempotent creation with the same and with a mismatched payload (422), and the versioned routes.
