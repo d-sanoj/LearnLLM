@@ -23,3 +23,13 @@ This lesson assembles the module into a small layered (MVC) service: `app/models
 
 1. Add `ETag` support to `GET /v1/tickets/{id}`.
 2. Expire idempotency records after 24 hours.
+
+## Run it
+
+```bash
+cd course/08-fastapi
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -r requirements.txt   # once per module
+cd 12-api-design-standards
+pytest -q
+```
