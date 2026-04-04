@@ -33,3 +33,7 @@ uv pip install -r requirements.txt   # once per module
 cd 12-api-design-standards
 pytest -q
 ```
+
+## Existed since
+
+Everything used in this lesson was publicly available before the commit date:
