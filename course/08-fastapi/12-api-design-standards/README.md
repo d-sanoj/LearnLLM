@@ -37,3 +37,5 @@ pytest -q
 ## Existed since
 
 Everything used in this lesson was publicly available before the commit date:
+
+- RFC 9457 (Jul 2023), OpenAPI 3.1 (Feb 2021)

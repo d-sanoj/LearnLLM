@@ -28,3 +28,4 @@ pytest -q
 | 09 | [Database migrations with Alembic](09-alembic-migrations/) | Alembic (2011) |
 | 10 | [Errors, middleware and request IDs](10-errors-middleware/) | RFC 9457 Problem Details (Jul 2023) |
 | 11 | [Testing APIs](11-api-testing/) | httpx (2019), Starlette TestClient (2018) |
+| 12 | [API design standards](12-api-design-standards/) | RFC 9457 (Jul 2023), OpenAPI 3.1 (Feb 2021) |

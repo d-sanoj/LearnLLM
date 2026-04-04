@@ -37,6 +37,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | CORS | Cross-Origin Resource Sharing: browser rules for calling another origin | [08.10](08-fastapi/10-errors-middleware/) |
 | Cosine similarity | The cosine of the angle between two vectors; 1 means the same direction | [02.05](02-python-for-ai/05-numpy-vectors/) |
 | Cross-entropy | The negative log-probability assigned to the correct answer, averaged | [05.05](05-llm-fundamentals/05-softmax-crossentropy/) |
+| Cursor pagination | Paging with an opaque pointer to the last seen item instead of an offset | [08.12](08-fastapi/12-api-design-standards/) |
 | Dataclass | A class whose boilerplate methods are generated from annotated fields | [02.01](02-python-for-ai/01-modern-python/) |
 | Dependency injection | Giving a class its collaborators instead of letting it create them | [04.05](04-architecture-mvc/05-dependency-injection/) |
 | Dependency override | Replacing a dependency in tests through app.dependency_overrides | [08.04](08-fastapi/04-fastapi-dependencies/) |
@@ -60,6 +61,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Guardrail check | A deterministic validation applied to model output before use | [06.06](06-prompt-engineering/06-enterprise-task-prompts/) |
 | Harness | A script that runs checks the same way every time | [00.05](00-orientation/05-verify-harness/) |
 | Hugging Face Hub | A public registry of models, datasets and demos | [05.13](05-llm-fundamentals/13-hf-transformers-intro/) |
+| Idempotency key | A client-supplied key that makes retried POST requests safe | [08.12](08-fastapi/12-api-design-standards/) |
 | Idempotent | Repeating the request has the same effect as sending it once | [08.01](08-fastapi/01-rest-http-basics/) |
 | In-context learning | A model performing a task from instructions and examples in its prompt | [06.02](06-prompt-engineering/02-few-shot-instructions/) |
 | Indirect prompt injection | Injected instructions arriving in fetched or retrieved content | [06.07](06-prompt-engineering/07-prompt-injection/) |

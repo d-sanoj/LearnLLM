@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **78 of 243 lessons**.
+Progress: **79 of 243 lessons**.
 
 ## Modules
 
@@ -16,7 +16,7 @@ Progress: **78 of 243 lessons**.
 | 05 | [LLM Fundamentals](05-llm-fundamentals/) | 15 / 15 |
 | 06 | [Prompt Engineering](06-prompt-engineering/) | 8 / 8 |
 | 07 | [Calling LLM APIs](07-llm-apis/) | 9 / 9 |
-| 08 | [Building APIs with FastAPI](08-fastapi/) | 11 / 12 |
+| 08 | [Building APIs with FastAPI](08-fastapi/) | 12 / 12 |
 | 09 | Embeddings & Vector Databases | 0 / 8 |
 | 10 | Retrieval-Augmented Generation | 0 / 17 |
 | 11 | Agents & Tool Calling | 0 / 12 |
@@ -173,3 +173,4 @@ REST services around models: validation, DI, streaming, persistence, testing and
 | 09 | [Database migrations with Alembic](08-fastapi/09-alembic-migrations/) | Alembic (2011) |
 | 10 | [Errors, middleware and request IDs](08-fastapi/10-errors-middleware/) | RFC 9457 Problem Details (Jul 2023) |
 | 11 | [Testing APIs](08-fastapi/11-api-testing/) | httpx (2019), Starlette TestClient (2018) |
+| 12 | [API design standards](08-fastapi/12-api-design-standards/) | RFC 9457 (Jul 2023), OpenAPI 3.1 (Feb 2021) |
