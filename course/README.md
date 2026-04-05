@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **79 of 243 lessons**.
+Progress: **86 of 243 lessons**.
 
 ## Modules
 
@@ -17,7 +17,7 @@ Progress: **79 of 243 lessons**.
 | 06 | [Prompt Engineering](06-prompt-engineering/) | 8 / 8 |
 | 07 | [Calling LLM APIs](07-llm-apis/) | 9 / 9 |
 | 08 | [Building APIs with FastAPI](08-fastapi/) | 12 / 12 |
-| 09 | Embeddings & Vector Databases | 0 / 8 |
+| 09 | [Embeddings & Vector Databases](09-embeddings-vectordb/) | 7 / 8 |
 | 10 | Retrieval-Augmented Generation | 0 / 17 |
 | 11 | Agents & Tool Calling | 0 / 12 |
 | 12 | Evaluation & Observability | 0 / 8 |
@@ -174,3 +174,17 @@ REST services around models: validation, DI, streaming, persistence, testing and
 | 10 | [Errors, middleware and request IDs](08-fastapi/10-errors-middleware/) | RFC 9457 Problem Details (Jul 2023) |
 | 11 | [Testing APIs](08-fastapi/11-api-testing/) | httpx (2019), Starlette TestClient (2018) |
 | 12 | [API design standards](08-fastapi/12-api-design-standards/) | RFC 9457 (Jul 2023), OpenAPI 3.1 (Feb 2021) |
+
+## 09 · Embeddings & Vector Databases
+
+Semantic vectors and the databases that search them.
+
+| # | Lesson | Existed since |
+|---|---|---|
+| 01 | [Sentence embeddings in practice](09-embeddings-vectordb/01-sentence-embeddings/) | Sentence-BERT (Aug 2019), all-MiniLM-L6-v2 on HF Hub (2022) |
+| 02 | [Similarity and nearest neighbours](09-embeddings-vectordb/02-similarity-nearest-neighbors/) | Vector space model (1975) |
+| 03 | [Approximate search: HNSW, IVF, PQ](09-embeddings-vectordb/03-ann-hnsw-faiss/) | HNSW (Mar 2016), FAISS (Feb 2017) |
+| 04 | [Vector database basics with Chroma](09-embeddings-vectordb/04-chroma-basics/) | Chroma (Feb 2023) |
+| 05 | [Qdrant and pgvector compared](09-embeddings-vectordb/05-qdrant-pgvector/) | Qdrant (2021), pgvector (2021) |
+| 06 | [Choosing an embedding model](09-embeddings-vectordb/06-embedding-model-selection/) | MTEB (Oct 2022) |
+| 07 | [Visualising embedding space](09-embeddings-vectordb/07-embedding-visualization/) | PCA (1901), t-SNE (2008) |

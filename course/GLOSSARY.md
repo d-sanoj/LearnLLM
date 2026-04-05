@@ -9,6 +9,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Adapter | An implementation of a port for a specific technology | [04.06](04-architecture-mvc/06-ports-adapters-clean/) |
 | ADR | Architecture Decision Record: a short document capturing one decision and its context | [01.04](01-sdlc-planning/04-design-docs-adrs/) |
 | Aggregate | A cluster of objects changed only through one root | [04.07](04-architecture-mvc/07-domain-modeling/) |
+| ANN | Approximate nearest-neighbour search: faster, slightly less accurate | [09.03](09-embeddings-vectordb/03-ann-hnsw-faiss/) |
 | Artifact | A concrete output of a phase (document, test report, runbook) | [01.01](01-sdlc-planning/01-what-is-sdlc/) |
 | ASGI | Asynchronous Server Gateway Interface: the Python standard between async servers and apps | [08.02](08-fastapi/02-fastapi-hello/) |
 | Atomic commit | A commit containing one logical change | [00.03](00-orientation/03-git-workflow/) |
@@ -27,6 +28,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Chat template | The rule for flattening role-tagged messages into one token sequence | [05.15](05-llm-fundamentals/15-base-to-assistant/) |
 | Checkpoint | Saved model weights plus the config needed to reload them | [05.10](05-llm-fundamentals/10-tiny-gpt-training/) |
 | Chinchilla rule | Compute-optimal training uses about 20 tokens per parameter | [05.14](05-llm-fundamentals/14-scaling-laws-memory/) |
+| Collection | A named set of vectors sharing one distance metric | [09.04](09-embeddings-vectordb/04-chroma-basics/) |
 | Composition root | The single place where the object graph is assembled | [04.05](04-architecture-mvc/05-dependency-injection/) |
 | Context manager | An object used with `with` that guarantees setup and cleanup | [02.07](02-python-for-ai/07-errors-context-managers/) |
 | Context window | The maximum number of tokens a model can attend over | [05.12](05-llm-fundamentals/12-kv-cache-context/) |
@@ -49,6 +51,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Entity | A domain object with a persistent identity | [04.07](04-architecture-mvc/07-domain-modeling/) |
 | Error budget | The amount of unreliability an SLO allows | [01.03](01-sdlc-planning/03-nfr-slos/) |
 | ETag | A version identifier for a response, used for conditional requests | [08.01](08-fastapi/01-rest-http-basics/) |
+| Exact k-NN | Finding the k closest vectors by comparing against all of them | [09.02](09-embeddings-vectordb/02-similarity-nearest-neighbors/) |
 | Expand and contract | Changing schemas in backward-compatible steps across releases | [08.09](08-fastapi/09-alembic-migrations/) |
 | Exponential backoff | Waiting longer after each failed attempt, e.g. 1 s, 2 s, 4 s | [02.07](02-python-for-ai/07-errors-context-managers/) |
 | Extraction | Pulling structured fields out of unstructured text | [06.06](06-prompt-engineering/06-enterprise-task-prompts/) |
@@ -60,6 +63,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Gradient descent | Updating parameters a small step against the gradient of the loss | [05.04](05-llm-fundamentals/04-neural-net-numpy/) |
 | Guardrail check | A deterministic validation applied to model output before use | [06.06](06-prompt-engineering/06-enterprise-task-prompts/) |
 | Harness | A script that runs checks the same way every time | [00.05](00-orientation/05-verify-harness/) |
+| HNSW | A layered proximity graph used for fast approximate search | [09.03](09-embeddings-vectordb/03-ann-hnsw-faiss/) |
 | Hugging Face Hub | A public registry of models, datasets and demos | [05.13](05-llm-fundamentals/13-hf-transformers-intro/) |
 | Idempotency key | A client-supplied key that makes retried POST requests safe | [08.12](08-fastapi/12-api-design-standards/) |
 | Idempotent | Repeating the request has the same effect as sending it once | [08.01](08-fastapi/01-rest-http-basics/) |
@@ -78,13 +82,18 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Linter | A tool that finds likely bugs and style problems without running the code | [03.03](03-code-quality/03-linting-formatting-ruff/) |
 | Lock file | A fully resolved list of every direct and transitive dependency | [00.02](00-orientation/02-dev-environment/) |
 | Logit | A raw, unnormalised score output by a model before softmax | [05.05](05-llm-fundamentals/05-softmax-crossentropy/) |
+| Mean pooling | Averaging token vectors (ignoring padding) into one vector | [09.01](09-embeddings-vectordb/01-sentence-embeddings/) |
+| Metadata filter | A structured condition applied alongside vector similarity | [09.04](09-embeddings-vectordb/04-chroma-basics/) |
 | Middleware | Code that wraps every request and response | [08.10](08-fastapi/10-errors-middleware/) |
 | Migration | A versioned script that changes a database schema up or down | [08.09](08-fastapi/09-alembic-migrations/) |
 | Module | A group of lessons that share one pinned `requirements.txt` | [00.01](00-orientation/01-course-map/) |
 | Monte Carlo | Estimating outcomes by random sampling many simulated runs | [01.05](01-sdlc-planning/05-estimation/) |
 | MoSCoW | Prioritisation into Must, Should, Could and Won't | [01.06](01-sdlc-planning/06-risks-scope-milestones/) |
+| MRR | Mean reciprocal rank of the first relevant result | [09.06](09-embeddings-vectordb/06-embedding-model-selection/) |
+| MTEB | A public benchmark comparing embedding models across many tasks | [09.06](09-embeddings-vectordb/06-embedding-model-selection/) |
 | MVC | Model-View-Controller: separating data and rules, presentation and input handling | [04.01](04-architecture-mvc/01-mvc-explained/) |
 | mypy | A static type checker for Python | [03.04](03-code-quality/04-static-typing-mypy/) |
+| nDCG | Normalised discounted cumulative gain, a ranking quality score | [09.06](09-embeddings-vectordb/06-embedding-model-selection/) |
 | Notebook | A JSON document of code and markdown cells (`.ipynb`) for interactive work | [00.04](00-orientation/04-notebooks-vs-scripts/) |
 | Nucleus (top-p) sampling | Sampling from the smallest set of tokens whose probabilities reach p | [05.11](05-llm-fundamentals/11-sampling-decoding/) |
 | OpenAPI | A standard, machine-readable description of an HTTP API | [08.02](08-fastapi/02-fastapi-hello/) |
@@ -92,11 +101,15 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Overfitting | Fitting training data so closely that performance on new data gets worse | [05.10](05-llm-fundamentals/10-tiny-gpt-training/) |
 | Parametrize | Running one test function over several sets of inputs | [03.05](03-code-quality/05-pytest-fundamentals/) |
 | Pattern matching | The `match` statement, selecting code by the shape of a value | [02.01](02-python-for-ai/01-modern-python/) |
+| Payload | JSON metadata attached to a Qdrant point | [09.05](09-embeddings-vectordb/05-qdrant-pgvector/) |
+| PCA | Linear projection onto directions of maximum variance | [09.07](09-embeddings-vectordb/07-embedding-visualization/) |
 | Perplexity | exp(average negative log-likelihood per token); lower is better | [05.01](05-llm-fundamentals/01-language-models-ngram/) |
+| pgvector | A PostgreSQL extension that adds vector columns and indexes | [09.05](09-embeddings-vectordb/05-qdrant-pgvector/) |
 | Pin | An exact dependency version (`name==1.2.3`) so results are reproducible | [00.02](00-orientation/02-dev-environment/) |
 | Port | An interface the application core defines for something it needs | [04.06](04-architecture-mvc/06-ports-adapters-clean/) |
 | pre-commit | A framework that runs checks on staged files before each Git commit | [03.10](03-code-quality/10-quality-gate-precommit/) |
 | Problem Details | RFC 9457's standard JSON format for HTTP API errors | [08.10](08-fastapi/10-errors-middleware/) |
+| Product quantisation | Compressing vectors into short codes of sub-vector centroids | [09.03](09-embeddings-vectordb/03-ann-hnsw-faiss/) |
 | Prompt caching | Provider-side reuse of computation for a repeated prompt prefix | [07.09](07-llm-apis/09-llm-caching/) |
 | Prompt injection | Input text that tries to override a model's instructions | [06.07](06-prompt-engineering/07-prompt-injection/) |
 | Prompt registry | A store that loads prompts by name and version | [06.05](06-prompt-engineering/05-prompt-templates/) |
@@ -107,6 +120,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | pyproject.toml | The standard file for project metadata and tool configuration | [03.01](03-code-quality/01-src-layout-packaging/) |
 | Quality gate | One command that runs all checks and must pass before merging | [03.10](03-code-quality/10-quality-gate-precommit/) |
 | Query, key, value | The three projections each token makes for attention | [05.07](05-llm-fundamentals/07-attention-from-scratch/) |
+| Recall@k | Fraction of the true top-k neighbours an approximate search returns | [09.02](09-embeddings-vectordb/02-similarity-nearest-neighbors/) |
 | Refusal | A model declining to answer, reported separately from content | [07.05](07-llm-apis/05-structured-outputs-api/) |
 | Regression gate | A check that blocks a change if quality gets worse | [06.08](06-prompt-engineering/08-prompt-regression-tests/) |
 | Repair loop | Sending validation errors back to the model to fix its output | [06.04](06-prompt-engineering/04-structured-prompting/) |
@@ -124,9 +138,11 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | SDLC | The stages software passes through from idea to retirement | [01.01](01-sdlc-planning/01-what-is-sdlc/) |
 | SecretStr | A Pydantic type that hides its value in repr and logs | [03.08](03-code-quality/08-configuration-management/) |
 | Self-consistency | Sampling several answers and taking a majority vote | [06.03](06-prompt-engineering/03-reasoning-prompts/) |
+| Sentence embedding | A fixed-size vector representing the meaning of a whole text | [09.01](09-embeddings-vectordb/01-sentence-embeddings/) |
 | Session | SQLAlchemy's unit of work and transaction scope | [08.08](08-fastapi/08-sqlalchemy-persistence/) |
 | SFT | Supervised fine-tuning on example input/output pairs | [05.15](05-llm-fundamentals/15-base-to-assistant/) |
 | Shrinking | Reducing a failing generated input to the smallest example | [03.07](03-code-quality/07-property-based-testing/) |
+| Silhouette score | A cluster quality measure from −1 to 1 | [09.07](09-embeddings-vectordb/07-embedding-visualization/) |
 | SLO | A target for a service level indicator over a time window | [01.03](01-sdlc-planning/03-nfr-slos/) |
 | src layout | Keeping the package under `src/` so tests must import the installed copy | [03.01](03-code-quality/01-src-layout-packaging/) |
 | SSE | Server-Sent Events: a one-way stream of text events over HTTP | [07.03](07-llm-apis/03-streaming-sse/) |
@@ -136,6 +152,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Structured log | A log event recorded as key/value data, usually JSON | [03.09](03-code-quality/09-structured-logging/) |
 | Structured output | Model output constrained or validated against a schema | [06.04](06-prompt-engineering/04-structured-prompting/) |
 | System prompt | Instructions that frame a whole conversation with a chat model | [06.01](06-prompt-engineering/01-prompt-anatomy/) |
+| t-SNE | Non-linear projection that preserves local neighbourhoods | [09.07](09-embeddings-vectordb/07-embedding-visualization/) |
 | Temperature | A divisor applied to logits that controls randomness when sampling | [05.11](05-llm-fundamentals/11-sampling-decoding/) |
 | Tensor | An n-dimensional array, the core data type of PyTorch | [05.06](05-llm-fundamentals/06-pytorch-essentials/) |
 | Test double | A stand-in for a real dependency in a test (stub, spy, mock, fake) | [03.06](03-code-quality/06-test-design-coverage/) |

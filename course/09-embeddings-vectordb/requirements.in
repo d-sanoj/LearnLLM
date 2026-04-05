@@ -1,0 +1,10 @@
+chromadb
+faiss-cpu
+fastapi
+httpx
+matplotlib
+numpy
+pytest
+qdrant-client
+scikit-learn
+sentence-transformers
