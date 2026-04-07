@@ -20,3 +20,8 @@ def test_search_ranks_by_similarity(client: TestClient) -> None:
     hits = client.get("/search", params={"q": "reset password", "k": 2}).json()["hits"]
     assert [h["id"] for h in hits] == ["a", "c"]
     assert hits[0]["score"] >= hits[1]["score"]
+
+
+def test_tag_filter(client: TestClient) -> None:
+    hits = client.get("/search", params={"q": "password", "tag": "security"}).json()["hits"]
+    assert [h["id"] for h in hits] == ["c"]
