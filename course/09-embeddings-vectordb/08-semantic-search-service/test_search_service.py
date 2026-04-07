@@ -14,3 +14,9 @@ def client() -> TestClient:
     ]
     assert c.post("/documents", json={"documents": docs}).status_code == 201
     return c
+
+
+def test_search_ranks_by_similarity(client: TestClient) -> None:
+    hits = client.get("/search", params={"q": "reset password", "k": 2}).json()["hits"]
+    assert [h["id"] for h in hits] == ["a", "c"]
+    assert hits[0]["score"] >= hits[1]["score"]
