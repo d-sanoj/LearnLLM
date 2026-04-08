@@ -34,3 +34,8 @@ def test_upsert_and_delete(client: TestClient) -> None:
     assert hit["text"] == "refunds take ten days"
     assert client.delete("/documents/b").status_code == 204
     assert client.delete("/documents/b").status_code == 404
+
+
+@pytest.mark.parametrize("params", [{"q": ""}, {"q": "x", "k": 0}, {"q": "x", "k": 51}])
+def test_validation(client: TestClient, params: dict[str, str | int]) -> None:
+    assert client.get("/search", params=params).status_code == 422
