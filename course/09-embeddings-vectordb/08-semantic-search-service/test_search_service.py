@@ -25,3 +25,12 @@ def test_search_ranks_by_similarity(client: TestClient) -> None:
 def test_tag_filter(client: TestClient) -> None:
     hits = client.get("/search", params={"q": "password", "tag": "security"}).json()["hits"]
     assert [h["id"] for h in hits] == ["c"]
+
+
+def test_upsert_and_delete(client: TestClient) -> None:
+    client.post("/documents", json={"documents": [{"id": "b", "text": "refunds take ten days"}]})
+    assert client.get("/healthz").json()["documents"] == 3
+    hit = client.get("/search", params={"q": "refunds", "k": 1}).json()["hits"][0]
+    assert hit["text"] == "refunds take ten days"
+    assert client.delete("/documents/b").status_code == 204
+    assert client.delete("/documents/b").status_code == 404
