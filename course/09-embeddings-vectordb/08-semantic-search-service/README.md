@@ -19,3 +19,7 @@ Design choices:
 - **Embedder as a dependency.** The app factory takes an embedder, so tests inject the deterministic hashing embedder and production injects a sentence-transformers model.
 - **Bounded inputs.** `k` is limited (1–50), queries must be non-empty, and batches are capped.
 - **Scores in responses.** Returning the similarity lets clients apply their own thresholds and helps debugging.
+
+## Code
+
+Tests use `TestClient` to index documents, search with and without a tag filter, overwrite a document by ID, delete it, and check validation errors for bad `k` or empty queries.
