@@ -12,3 +12,10 @@ This lesson combines module 08 and this module: a FastAPI service with
 - `GET /search?q=...&k=5&tag=...`: semantic search with an optional metadata filter,
 - `DELETE /documents/{id}`,
 - `GET /healthz`.
+
+Design choices:
+
+- **Store behind a port.** `search/store.py` defines a `VectorStore` protocol and an in-memory NumPy implementation; a Chroma or Qdrant adapter can replace it without touching the API.
+- **Embedder as a dependency.** The app factory takes an embedder, so tests inject the deterministic hashing embedder and production injects a sentence-transformers model.
+- **Bounded inputs.** `k` is limited (1–50), queries must be non-empty, and batches are capped.
+- **Scores in responses.** Returning the similarity lets clients apply their own thresholds and helps debugging.
