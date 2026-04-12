@@ -23,3 +23,8 @@ Design choices:
 ## Code
 
 Tests use `TestClient` to index documents, search with and without a tag filter, overwrite a document by ID, delete it, and check validation errors for bad `k` or empty queries.
+
+## Exercises
+
+1. Implement a `ChromaStore` adapter that satisfies the same protocol and run the tests against it.
+2. Add a `min_score` query parameter.
