@@ -28,3 +28,13 @@ Tests use `TestClient` to index documents, search with and without a tag filter,
 
 1. Implement a `ChromaStore` adapter that satisfies the same protocol and run the tests against it.
 2. Add a `min_score` query parameter.
+
+## Run it
+
+```bash
+cd course/09-embeddings-vectordb
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -r requirements.txt   # once per module
+cd 08-semantic-search-service
+pytest -q
+```
