@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **86 of 243 lessons**.
+Progress: **87 of 243 lessons**.
 
 ## Modules
 
@@ -17,7 +17,7 @@ Progress: **86 of 243 lessons**.
 | 06 | [Prompt Engineering](06-prompt-engineering/) | 8 / 8 |
 | 07 | [Calling LLM APIs](07-llm-apis/) | 9 / 9 |
 | 08 | [Building APIs with FastAPI](08-fastapi/) | 12 / 12 |
-| 09 | [Embeddings & Vector Databases](09-embeddings-vectordb/) | 7 / 8 |
+| 09 | [Embeddings & Vector Databases](09-embeddings-vectordb/) | 8 / 8 |
 | 10 | Retrieval-Augmented Generation | 0 / 17 |
 | 11 | Agents & Tool Calling | 0 / 12 |
 | 12 | Evaluation & Observability | 0 / 8 |
@@ -188,3 +188,4 @@ Semantic vectors and the databases that search them.
 | 05 | [Qdrant and pgvector compared](09-embeddings-vectordb/05-qdrant-pgvector/) | Qdrant (2021), pgvector (2021) |
 | 06 | [Choosing an embedding model](09-embeddings-vectordb/06-embedding-model-selection/) | MTEB (Oct 2022) |
 | 07 | [Visualising embedding space](09-embeddings-vectordb/07-embedding-visualization/) | PCA (1901), t-SNE (2008) |
+| 08 | [Semantic search service](09-embeddings-vectordb/08-semantic-search-service/) | Combines the lessons above |

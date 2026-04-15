@@ -10,6 +10,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | ADR | Architecture Decision Record: a short document capturing one decision and its context | [01.04](01-sdlc-planning/04-design-docs-adrs/) |
 | Aggregate | A cluster of objects changed only through one root | [04.07](04-architecture-mvc/07-domain-modeling/) |
 | ANN | Approximate nearest-neighbour search: faster, slightly less accurate | [09.03](09-embeddings-vectordb/03-ann-hnsw-faiss/) |
+| App factory | A function that builds a configured FastAPI app, easing testing | [09.08](09-embeddings-vectordb/08-semantic-search-service/) |
 | Artifact | A concrete output of a phase (document, test report, runbook) | [01.01](01-sdlc-planning/01-what-is-sdlc/) |
 | ASGI | Asynchronous Server Gateway Interface: the Python standard between async servers and apps | [08.02](08-fastapi/02-fastapi-hello/) |
 | Atomic commit | A commit containing one logical change | [00.03](00-orientation/03-git-workflow/) |

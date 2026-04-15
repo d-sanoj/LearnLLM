@@ -24,3 +24,4 @@ pytest -q
 | 05 | [Qdrant and pgvector compared](05-qdrant-pgvector/) | Qdrant (2021), pgvector (2021) |
 | 06 | [Choosing an embedding model](06-embedding-model-selection/) | MTEB (Oct 2022) |
 | 07 | [Visualising embedding space](07-embedding-visualization/) | PCA (1901), t-SNE (2008) |
+| 08 | [Semantic search service](08-semantic-search-service/) | Combines the lessons above |
