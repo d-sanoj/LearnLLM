@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **87 of 243 lessons**.
+Progress: **100 of 243 lessons**.
 
 ## Modules
 
@@ -18,7 +18,7 @@ Progress: **87 of 243 lessons**.
 | 07 | [Calling LLM APIs](07-llm-apis/) | 9 / 9 |
 | 08 | [Building APIs with FastAPI](08-fastapi/) | 12 / 12 |
 | 09 | [Embeddings & Vector Databases](09-embeddings-vectordb/) | 8 / 8 |
-| 10 | Retrieval-Augmented Generation | 0 / 17 |
+| 10 | [Retrieval-Augmented Generation](10-rag/) | 13 / 17 |
 | 11 | Agents & Tool Calling | 0 / 12 |
 | 12 | Evaluation & Observability | 0 / 8 |
 | 13 | Fine-Tuning | 0 / 10 |
@@ -189,3 +189,23 @@ Semantic vectors and the databases that search them.
 | 06 | [Choosing an embedding model](09-embeddings-vectordb/06-embedding-model-selection/) | MTEB (Oct 2022) |
 | 07 | [Visualising embedding space](09-embeddings-vectordb/07-embedding-visualization/) | PCA (1901), t-SNE (2008) |
 | 08 | [Semantic search service](09-embeddings-vectordb/08-semantic-search-service/) | Combines the lessons above |
+
+## 10 · Retrieval-Augmented Generation
+
+Complete RAG from ingestion to evaluation; the mini project is a Policy Q&A assistant.
+
+| # | Lesson | Existed since |
+|---|---|---|
+| 01 | [RAG: what and why](10-rag/01-rag-overview/) | RAG paper (Lewis et al., May 2020) |
+| 02 | [Loading and parsing documents](10-rag/02-document-loading/) | pypdf (2014), BeautifulSoup (2004) |
+| 03 | [Cleaning and metadata](10-rag/03-cleaning-metadata/) | Data-cleaning practice |
+| 04 | [Chunking I: fixed windows](10-rag/04-chunking-fixed/) | tiktoken (Dec 2022) |
+| 05 | [Chunking II: recursive and structure-aware](10-rag/05-chunking-structure/) | Recursive text splitters (LangChain, Oct 2022) |
+| 06 | [Idempotent ingestion pipeline](10-rag/06-ingestion-pipeline/) | Idempotent pipelines (data-eng practice) |
+| 07 | [Dense retrieval and MMR](10-rag/07-dense-retrieval-mmr/) | MMR (Carbonell and Goldstein, 1998), DPR (Apr 2020) |
+| 08 | [Sparse retrieval with BM25](10-rag/08-bm25-sparse/) | BM25 / Okapi (1994) |
+| 09 | [Hybrid search and RRF](10-rag/09-hybrid-rrf/) | Reciprocal Rank Fusion (2009) |
+| 10 | [Query rewriting and HyDE](10-rag/10-query-transformation/) | HyDE (Dec 2022) |
+| 11 | [Reranking with cross-encoders](10-rag/11-cross-encoder-rerank/) | BERT passage reranking (Jan 2019) |
+| 12 | [Context assembly and citations](10-rag/12-prompt-assembly-citations/) | Lost in the Middle (Jul 2023) |
+| 13 | [Contextual retrieval](10-rag/13-contextual-retrieval/) | Anthropic Contextual Retrieval (Sep 19 2024) |

@@ -1,0 +1,10 @@
+chromadb
+faiss-cpu
+fastapi
+httpx
+numpy
+pydantic
+pypdf
+pytest
+rank-bm25
+sentence-transformers

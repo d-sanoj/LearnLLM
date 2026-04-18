@@ -1,0 +1,6 @@
+{"question": "How many days of annual leave do employees get?", "relevant": ["leave-1"]}
+{"question": "Can unused leave be carried over?", "relevant": ["leave-2"]}
+{"question": "What is the meal allowance on business trips?", "relevant": ["travel-2"]}
+{"question": "Which class must flights under six hours use?", "relevant": ["travel-1"]}
+{"question": "How long do I have to submit an expense claim?", "relevant": ["claims-1", "claims-2"]}
+{"question": "Is a doctor's note needed for sick leave?", "relevant": ["sick-1"]}
