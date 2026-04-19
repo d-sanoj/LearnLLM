@@ -30,3 +30,4 @@ pytest -q
 | 11 | [Reranking with cross-encoders](11-cross-encoder-rerank/) | BERT passage reranking (Jan 2019) |
 | 12 | [Context assembly and citations](12-prompt-assembly-citations/) | Lost in the Middle (Jul 2023) |
 | 13 | [Contextual retrieval](13-contextual-retrieval/) | Anthropic Contextual Retrieval (Sep 19 2024) |
+| 14 | [RAG evaluation I: retrieval](14-rag-eval-retrieval/) | nDCG (2002), MRR (TREC-8, 1999) |

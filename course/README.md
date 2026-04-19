@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **100 of 243 lessons**.
+Progress: **101 of 243 lessons**.
 
 ## Modules
 
@@ -18,7 +18,7 @@ Progress: **100 of 243 lessons**.
 | 07 | [Calling LLM APIs](07-llm-apis/) | 9 / 9 |
 | 08 | [Building APIs with FastAPI](08-fastapi/) | 12 / 12 |
 | 09 | [Embeddings & Vector Databases](09-embeddings-vectordb/) | 8 / 8 |
-| 10 | [Retrieval-Augmented Generation](10-rag/) | 13 / 17 |
+| 10 | [Retrieval-Augmented Generation](10-rag/) | 14 / 17 |
 | 11 | Agents & Tool Calling | 0 / 12 |
 | 12 | Evaluation & Observability | 0 / 8 |
 | 13 | Fine-Tuning | 0 / 10 |
@@ -209,3 +209,4 @@ Complete RAG from ingestion to evaluation; the mini project is a Policy Q&A assi
 | 11 | [Reranking with cross-encoders](10-rag/11-cross-encoder-rerank/) | BERT passage reranking (Jan 2019) |
 | 12 | [Context assembly and citations](10-rag/12-prompt-assembly-citations/) | Lost in the Middle (Jul 2023) |
 | 13 | [Contextual retrieval](10-rag/13-contextual-retrieval/) | Anthropic Contextual Retrieval (Sep 19 2024) |
+| 14 | [RAG evaluation I: retrieval](10-rag/14-rag-eval-retrieval/) | nDCG (2002), MRR (TREC-8, 1999) |
