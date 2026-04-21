@@ -32,3 +32,4 @@ pytest -q
 | 13 | [Contextual retrieval](13-contextual-retrieval/) | Anthropic Contextual Retrieval (Sep 19 2024) |
 | 14 | [RAG evaluation I: retrieval](14-rag-eval-retrieval/) | nDCG (2002), MRR (TREC-8, 1999) |
 | 15 | [RAG evaluation II: generation](15-rag-eval-generation/) | LLM-as-a-judge (Jun 2023), RAGAS (Sep 2023) |
+| 16 | [Advanced RAG patterns](16-advanced-rag/) | GraphRAG (Apr 2024) |

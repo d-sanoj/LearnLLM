@@ -70,6 +70,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Generator | A function that yields values lazily, one at a time | [02.06](02-python-for-ai/06-data-streaming/) |
 | Golden set | A curated list of inputs with expected outputs used for evaluation | [06.08](06-prompt-engineering/08-prompt-regression-tests/) |
 | Gradient descent | Updating parameters a small step against the gradient of the loss | [05.04](05-llm-fundamentals/04-neural-net-numpy/) |
+| GraphRAG | RAG over an extracted knowledge graph and community summaries | [10.16](10-rag/16-advanced-rag/) |
 | Grounding | Constraining answers to provided evidence | [10.12](10-rag/12-prompt-assembly-citations/) |
 | Guardrail check | A deterministic validation applied to model output before use | [06.06](06-prompt-engineering/06-enterprise-task-prompts/) |
 | Hallucination | Model output not supported by its inputs or by facts | [10.15](10-rag/15-rag-eval-generation/) |
@@ -112,6 +113,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | MoSCoW | Prioritisation into Must, Should, Could and Won't | [01.06](01-sdlc-planning/06-risks-scope-milestones/) |
 | MRR | Mean reciprocal rank of the first relevant result | [09.06](09-embeddings-vectordb/06-embedding-model-selection/) |
 | MTEB | A public benchmark comparing embedding models across many tasks | [09.06](09-embeddings-vectordb/06-embedding-model-selection/) |
+| Multi-hop retrieval | Chaining retrievals through an intermediate entity | [10.16](10-rag/16-advanced-rag/) |
 | MVC | Model-View-Controller: separating data and rules, presentation and input handling | [04.01](04-architecture-mvc/01-mvc-explained/) |
 | mypy | A static type checker for Python | [03.04](03-code-quality/04-static-typing-mypy/) |
 | nDCG | Normalised discounted cumulative gain, a ranking quality score | [09.06](09-embeddings-vectordb/06-embedding-model-selection/) |
@@ -161,6 +163,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Risk register | A scored list of what might go wrong with owners and mitigations | [01.06](01-sdlc-planning/06-risks-scope-milestones/) |
 | RLHF | Reinforcement learning from human feedback | [05.15](05-llm-fundamentals/15-base-to-assistant/) |
 | RoPE | Rotary Position Embedding: encoding position by rotating query and key vectors | [05.08](05-llm-fundamentals/08-multihead-masking-positions/) |
+| Router | A component that sends a question to the right source or tool | [10.16](10-rag/16-advanced-rag/) |
 | Routing | Choosing which handler serves a given method and path | [04.02](04-architecture-mvc/02-mvc-web-frameworks/) |
 | RRF | Reciprocal Rank Fusion: merging rankings by summing 1/(k + rank) | [10.09](10-rag/09-hybrid-rrf/) |
 | Scaling law | An empirical power-law relation between model size, data, compute and loss | [05.14](05-llm-fundamentals/14-scaling-laws-memory/) |
