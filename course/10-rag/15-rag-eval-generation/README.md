@@ -35,3 +35,9 @@ uv pip install -r requirements.txt   # once per module
 cd 15-rag-eval-generation
 pytest -q
 ```
+
+## Existed since
+
+Everything used in this lesson was publicly available before the commit date:
+
+- LLM-as-a-judge (Jun 2023), RAGAS (Sep 2023)

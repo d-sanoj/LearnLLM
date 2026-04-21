@@ -63,6 +63,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Expand and contract | Changing schemas in backward-compatible steps across releases | [08.09](08-fastapi/09-alembic-migrations/) |
 | Exponential backoff | Waiting longer after each failed attempt, e.g. 1 s, 2 s, 4 s | [02.07](02-python-for-ai/07-errors-context-managers/) |
 | Extraction | Pulling structured fields out of unstructured text | [06.06](06-prompt-engineering/06-enterprise-task-prompts/) |
+| Faithfulness | Share of answer claims supported by the retrieved context | [10.15](10-rag/15-rag-eval-generation/) |
 | Few-shot prompting | Including solved examples in the prompt to show the task | [06.02](06-prompt-engineering/02-few-shot-instructions/) |
 | finish_reason | Why the model stopped: end of answer, length limit, tool call, filter | [07.01](07-llm-apis/01-api-anatomy/) |
 | Fixture | A function that provides setup (and teardown) to tests by name | [03.05](03-code-quality/05-pytest-fundamentals/) |
@@ -71,6 +72,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Gradient descent | Updating parameters a small step against the gradient of the loss | [05.04](05-llm-fundamentals/04-neural-net-numpy/) |
 | Grounding | Constraining answers to provided evidence | [10.12](10-rag/12-prompt-assembly-citations/) |
 | Guardrail check | A deterministic validation applied to model output before use | [06.06](06-prompt-engineering/06-enterprise-task-prompts/) |
+| Hallucination | Model output not supported by its inputs or by facts | [10.15](10-rag/15-rag-eval-generation/) |
 | Harness | A script that runs checks the same way every time | [00.05](00-orientation/05-verify-harness/) |
 | Heading path | The chain of section titles above a chunk | [10.05](10-rag/05-chunking-structure/) |
 | Hit rate | Fraction of questions with at least one relevant result in the top k | [10.14](10-rag/14-rag-eval-retrieval/) |
@@ -94,6 +96,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Lesson | A folder with `README.md`, code and tests that teaches one concept | [00.01](00-orientation/01-course-map/) |
 | Lifespan | Startup and shutdown logic wrapped around an application's lifetime | [08.07](08-fastapi/07-lifespan-background/) |
 | Linter | A tool that finds likely bugs and style problems without running the code | [03.03](03-code-quality/03-linting-formatting-ruff/) |
+| LLM-as-judge | Using a model with a rubric to grade outputs | [10.15](10-rag/15-rag-eval-generation/) |
 | Loader | Code that turns a file into text plus metadata | [10.02](10-rag/02-document-loading/) |
 | Lock file | A fully resolved list of every direct and transitive dependency | [00.02](00-orientation/02-dev-environment/) |
 | Logit | A raw, unnormalised score output by a model before softmax | [05.05](05-llm-fundamentals/05-softmax-crossentropy/) |
