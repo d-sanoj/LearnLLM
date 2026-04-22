@@ -19,3 +19,9 @@ class IngestRequest(BaseModel):
 
 class AskRequest(BaseModel):
     question: str = Field(min_length=3, max_length=1000)
+
+
+class Citation(BaseModel):
+    doc: str
+    section: str
+    text: str
