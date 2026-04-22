@@ -25,3 +25,9 @@ class Citation(BaseModel):
     doc: str
     section: str
     text: str
+
+
+class AskResponse(BaseModel):
+    answer: str
+    citations: list[Citation]
+    refused: bool
