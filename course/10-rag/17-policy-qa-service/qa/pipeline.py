@@ -36,3 +36,11 @@ STOP = {
 
 def tokens(text: str) -> list[str]:
     return [t for t in re.findall(r"[a-z0-9]+", text.lower()) if t not in STOP]
+
+
+def embed(texts: list[str], dim: int = 512) -> NDArray[np.float32]:
+    out = np.zeros((len(texts), dim), dtype=np.float32)
+    for i, t in enumerate(texts):
+        for tok in tokens(t):
+            out[i, int(hashlib.md5(tok.encode()).hexdigest(), 16) % dim] += 1.0
+    return out / np.maximum(np.linalg.norm(out, axis=1, keepdims=True), 1e-12)
