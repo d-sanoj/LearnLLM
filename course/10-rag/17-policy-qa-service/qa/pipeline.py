@@ -44,3 +44,15 @@ def embed(texts: list[str], dim: int = 512) -> NDArray[np.float32]:
         for tok in tokens(t):
             out[i, int(hashlib.md5(tok.encode()).hexdigest(), 16) % dim] += 1.0
     return out / np.maximum(np.linalg.norm(out, axis=1, keepdims=True), 1e-12)
+
+
+@dataclass
+class Chunk:
+    doc: str
+    section: str
+    text: str
+    title: str = ""
+
+    @property
+    def indexed(self) -> str:
+        return f"{self.title} > {self.section}\n{self.text}"
