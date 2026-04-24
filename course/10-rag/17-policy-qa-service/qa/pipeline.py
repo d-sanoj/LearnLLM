@@ -56,3 +56,15 @@ class Chunk:
     @property
     def indexed(self) -> str:
         return f"{self.title} > {self.section}\n{self.text}"
+
+
+def chunk_markdown(doc: str, md: str) -> list[Chunk]:
+    title, section, out = doc, "", []
+    for block in (b.strip() for b in md.split("\n\n")):
+        if block.startswith("# "):
+            title = block[2:]
+        elif block.startswith("## "):
+            section = block[3:]
+        elif block:
+            out.append(Chunk(doc, section, block, title))
+    return out
