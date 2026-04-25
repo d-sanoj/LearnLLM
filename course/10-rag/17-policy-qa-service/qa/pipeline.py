@@ -68,3 +68,7 @@ def chunk_markdown(doc: str, md: str) -> list[Chunk]:
         elif block:
             out.append(Chunk(doc, section, block, title))
     return out
+
+
+class LLM(Protocol):
+    def complete(self, prompt: str) -> str: ...
