@@ -72,3 +72,17 @@ def chunk_markdown(doc: str, md: str) -> list[Chunk]:
 
 class LLM(Protocol):
     def complete(self, prompt: str) -> str: ...
+
+
+class FakeLLM:
+    """Extractive stand-in: returns the source sentence with most question overlap, cited."""
+
+    def complete(self, prompt: str) -> str:
+        question = set(tokens(prompt.rsplit("Question:", 1)[1]))
+        best, best_score = REFUSAL, 1
+        for m in re.finditer(r"\[(\d+)\] (.+)", prompt):
+            for sentence in re.split(r"(?<=\.) ", m.group(2)):
+                score = len(question & set(tokens(sentence)))
+                if score > best_score:
+                    best, best_score = f"{sentence} [{m.group(1)}]", score
+        return best
