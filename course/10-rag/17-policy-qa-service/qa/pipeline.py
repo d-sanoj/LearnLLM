@@ -86,3 +86,10 @@ class FakeLLM:
                 if score > best_score:
                     best, best_score = f"{sentence} [{m.group(1)}]", score
         return best
+
+
+@dataclass
+class Answer:
+    answer: str
+    citations: list[Chunk] = field(default_factory=list)
+    refused: bool = False
