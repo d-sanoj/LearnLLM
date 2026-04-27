@@ -1,0 +1,35 @@
+import pytest
+from fastapi.testclient import TestClient
+
+from qa.app import create_app
+
+LEAVE = """# Leave policy
+
+## Annual leave
+
+Full-time employees receive 25 days of paid annual leave per year.
+
+## Sick leave
+
+A doctor's note is required after three consecutive sick days."""
+
+EXPENSES = """# Expenses policy
+
+## Meals
+
+The daily meal allowance during business travel is 60 euros.
+
+## Claims
+
+Expense claims must be submitted within 30 days."""
+
+
+@pytest.fixture
+def client() -> TestClient:
+    c = TestClient(create_app())
+    docs = [{"name": "leave.md", "text": LEAVE}, {"name": "expenses.md", "text": EXPENSES}]
+    assert c.post("/ingest", json={"documents": docs}).json() == {
+        "leave.md": "added",
+        "expenses.md": "added",
+    }
+    return c
