@@ -93,3 +93,49 @@ class Answer:
     answer: str
     citations: list[Chunk] = field(default_factory=list)
     refused: bool = False
+
+
+class Pipeline:
+    def __init__(self, llm: LLM | None = None, k: int = 3, min_overlap: int = 1) -> None:
+        self.llm = llm or FakeLLM()
+        self.k, self.min_overlap = k, min_overlap
+        self.docs: dict[str, str] = {}
+        self.chunks: list[Chunk] = []
+
+    def ingest(self, name: str, text: str) -> str:
+        digest = hashlib.sha256(text.encode()).hexdigest()
+        if self.docs.get(name) == digest:
+            return "unchanged"
+        status = "updated" if name in self.docs else "added"
+        self.docs[name] = digest
+        self.chunks = [c for c in self.chunks if c.doc != name] + chunk_markdown(name, text)
+        return status
+
+    def retrieve(self, question: str) -> list[Chunk]:
+        if not self.chunks:
+            return []
+        q = set(tokens(question))
+        texts = [c.indexed for c in self.chunks]
+        dense = list(np.argsort(-(embed(texts) @ embed([question])[0]), kind="stable"))
+        sparse = list(
+            np.argsort(-BM25Okapi([tokens(t) for t in texts]).get_scores(list(q)), kind="stable")
+        )
+        fused: dict[int, float] = defaultdict(float)
+        for ranking in (dense, sparse):
+            for rank, i in enumerate(ranking, 1):
+                fused[int(i)] += 1 / (60 + rank)
+        order = sorted(fused, key=lambda i: -fused[i])
+        hits = [self.chunks[i] for i in order if len(q & set(tokens(texts[i]))) >= self.min_overlap]
+        return hits[: self.k]
+
+    def ask(self, question: str) -> Answer:
+        context = self.retrieve(question)
+        if not context:
+            return Answer(REFUSAL, refused=True)
+        sources = "\n".join(f"[{i}] {c.text}" for i, c in enumerate(context, 1))
+        prompt = f"Answer only from sources, cite [n].\n{sources}\nQuestion: {question}"
+        text = self.llm.complete(prompt)
+        cited = [int(n) for n in re.findall(r"\[(\d+)\]", text)]
+        if text == REFUSAL or not cited or any(not 1 <= n <= len(context) for n in cited):
+            return Answer(REFUSAL, refused=True)
+        return Answer(text, [context[n - 1] for n in dict.fromkeys(cited)])
