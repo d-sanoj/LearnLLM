@@ -33,3 +33,10 @@ def client() -> TestClient:
         "expenses.md": "added",
     }
     return c
+
+
+def ask(c: TestClient, q: str) -> dict[str, object]:
+    r = c.post("/ask", json={"question": q})
+    assert r.status_code == 200
+    data: dict[str, object] = r.json()
+    return data
