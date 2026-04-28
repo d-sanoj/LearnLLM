@@ -40,3 +40,16 @@ def ask(c: TestClient, q: str) -> dict[str, object]:
     assert r.status_code == 200
     data: dict[str, object] = r.json()
     return data
+
+
+def test_answer_with_citation(client: TestClient) -> None:
+    data = ask(client, "How many days of paid annual leave do employees receive?")
+    assert "25 days" in str(data["answer"])
+    assert data["refused"] is False
+    assert data["citations"] == [
+        {
+            "doc": "leave.md",
+            "section": "Annual leave",
+            "text": "Full-time employees receive 25 days of paid annual leave per year.",
+        }
+    ]
