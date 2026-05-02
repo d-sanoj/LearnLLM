@@ -59,3 +59,9 @@ def test_meal_question_cites_expenses(client: TestClient) -> None:
     data = ask(client, "What is the daily meal allowance?")
     assert "60 euros" in str(data["answer"])
     assert data["citations"][0]["doc"] == "expenses.md"  # type: ignore[index]
+
+
+def test_unanswerable_is_refused(client: TestClient) -> None:
+    data = ask(client, "Who is the chief executive?")
+    assert data["refused"] is True
+    assert data["citations"] == []
