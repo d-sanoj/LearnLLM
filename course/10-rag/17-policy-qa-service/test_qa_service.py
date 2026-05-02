@@ -74,3 +74,7 @@ def test_reingest_is_idempotent_and_updates(client: TestClient) -> None:
     changed = client.post("/ingest", json={"documents": [{"name": "leave.md", "text": new}]})
     assert changed.json() == {"leave.md": "updated"}
     assert "28 days" in str(ask(client, "How many days of paid annual leave?")["answer"])
+
+
+def test_validation(client: TestClient) -> None:
+    assert client.post("/ask", json={"question": "x"}).status_code == 422
