@@ -53,3 +53,9 @@ def test_answer_with_citation(client: TestClient) -> None:
             "text": "Full-time employees receive 25 days of paid annual leave per year.",
         }
     ]
+
+
+def test_meal_question_cites_expenses(client: TestClient) -> None:
+    data = ask(client, "What is the daily meal allowance?")
+    assert "60 euros" in str(data["answer"])
+    assert data["citations"][0]["doc"] == "expenses.md"  # type: ignore[index]
