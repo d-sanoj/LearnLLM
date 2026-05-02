@@ -7,3 +7,8 @@ Module 10 · Retrieval-Augmented Generation · lesson 17 of 17
 ## Mini project: a policy Q&A service
 
 Time to assemble the module into a service an HR team could actually use:
+
+- `POST /ingest`: upload Markdown policy documents (name plus text). Ingestion is idempotent: unchanged documents are skipped, changed ones are re-chunked, chunks carry the section heading.
+- `POST /ask`: `{"question": ...}` returns `{"answer", "citations": [{"doc", "section", "text"}], "refused"}`.
+- Retrieval is **hybrid** (hashing "dense" + BM25, fused with RRF), chunks are **contextualised** with their document title and heading, and the answer comes from an LLM behind a port (a fake extractive LLM in tests).
+- Answers whose citations do not validate, or questions without evidence above the threshold, return a refusal.
