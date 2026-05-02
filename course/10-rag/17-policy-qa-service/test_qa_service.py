@@ -65,3 +65,12 @@ def test_unanswerable_is_refused(client: TestClient) -> None:
     data = ask(client, "Who is the chief executive?")
     assert data["refused"] is True
     assert data["citations"] == []
+
+
+def test_reingest_is_idempotent_and_updates(client: TestClient) -> None:
+    same = client.post("/ingest", json={"documents": [{"name": "leave.md", "text": LEAVE}]})
+    assert same.json() == {"leave.md": "unchanged"}
+    new = LEAVE.replace("25 days", "28 days")
+    changed = client.post("/ingest", json={"documents": [{"name": "leave.md", "text": new}]})
+    assert changed.json() == {"leave.md": "updated"}
+    assert "28 days" in str(ask(client, "How many days of paid annual leave?")["answer"])
