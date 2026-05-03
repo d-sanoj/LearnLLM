@@ -14,3 +14,9 @@ Time to assemble the module into a service an HR team could actually use:
 - Answers whose citations do not validate, or questions without evidence above the threshold, return a refusal.
 
 Everything runs offline, so the end-to-end tests run in CI in seconds.
+
+## Code
+
+- `qa/pipeline.py`: chunking, contextualisation, the hybrid index, prompt rendering, the `FakeLLM` and citation validation.
+- `qa/app.py`: the FastAPI app factory with the pipeline as a dependency.
+- `test_qa_service.py`: ingests two policies, asks answerable, unanswerable and updated-document questions, and checks citations.
