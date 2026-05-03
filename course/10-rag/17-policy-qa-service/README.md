@@ -12,3 +12,5 @@ Time to assemble the module into a service an HR team could actually use:
 - `POST /ask`: `{"question": ...}` returns `{"answer", "citations": [{"doc", "section", "text"}], "refused"}`.
 - Retrieval is **hybrid** (hashing "dense" + BM25, fused with RRF), chunks are **contextualised** with their document title and heading, and the answer comes from an LLM behind a port (a fake extractive LLM in tests).
 - Answers whose citations do not validate, or questions without evidence above the threshold, return a refusal.
+
+Everything runs offline, so the end-to-end tests run in CI in seconds.
