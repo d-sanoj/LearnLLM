@@ -20,3 +20,8 @@ Everything runs offline, so the end-to-end tests run in CI in seconds.
 - `qa/pipeline.py`: chunking, contextualisation, the hybrid index, prompt rendering, the `FakeLLM` and citation validation.
 - `qa/app.py`: the FastAPI app factory with the pipeline as a dependency.
 - `test_qa_service.py`: ingests two policies, asks answerable, unanswerable and updated-document questions, and checks citations.
+
+## Exercises
+
+1. Swap in the real sentence-transformers embedder and the cross-encoder reranker; keep the tests on fakes.
+2. Add the golden-set evaluation from lesson 14 as a test that fails below a recall threshold.
