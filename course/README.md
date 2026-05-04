@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **103 of 243 lessons**.
+Progress: **104 of 243 lessons**.
 
 ## Modules
 
@@ -18,7 +18,7 @@ Progress: **103 of 243 lessons**.
 | 07 | [Calling LLM APIs](07-llm-apis/) | 9 / 9 |
 | 08 | [Building APIs with FastAPI](08-fastapi/) | 12 / 12 |
 | 09 | [Embeddings & Vector Databases](09-embeddings-vectordb/) | 8 / 8 |
-| 10 | [Retrieval-Augmented Generation](10-rag/) | 16 / 17 |
+| 10 | [Retrieval-Augmented Generation](10-rag/) | 17 / 17 |
 | 11 | Agents & Tool Calling | 0 / 12 |
 | 12 | Evaluation & Observability | 0 / 8 |
 | 13 | Fine-Tuning | 0 / 10 |
@@ -212,3 +212,4 @@ Complete RAG from ingestion to evaluation; the mini project is a Policy Q&A assi
 | 14 | [RAG evaluation I: retrieval](10-rag/14-rag-eval-retrieval/) | nDCG (2002), MRR (TREC-8, 1999) |
 | 15 | [RAG evaluation II: generation](10-rag/15-rag-eval-generation/) | LLM-as-a-judge (Jun 2023), RAGAS (Sep 2023) |
 | 16 | [Advanced RAG patterns](10-rag/16-advanced-rag/) | GraphRAG (Apr 2024) |
+| 17 | [Mini project: Policy Q&A service](10-rag/17-policy-qa-service/) | Combines the lessons above |

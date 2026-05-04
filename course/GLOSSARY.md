@@ -63,6 +63,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Expand and contract | Changing schemas in backward-compatible steps across releases | [08.09](08-fastapi/09-alembic-migrations/) |
 | Exponential backoff | Waiting longer after each failed attempt, e.g. 1 s, 2 s, 4 s | [02.07](02-python-for-ai/07-errors-context-managers/) |
 | Extraction | Pulling structured fields out of unstructured text | [06.06](06-prompt-engineering/06-enterprise-task-prompts/) |
+| Extractive answer | An answer copied from source text rather than generated freely | [10.17](10-rag/17-policy-qa-service/) |
 | Faithfulness | Share of answer claims supported by the retrieved context | [10.15](10-rag/15-rag-eval-generation/) |
 | Few-shot prompting | Including solved examples in the prompt to show the task | [06.02](06-prompt-engineering/02-few-shot-instructions/) |
 | finish_reason | Why the model stopped: end of answer, length limit, tool call, filter | [07.01](07-llm-apis/01-api-anatomy/) |
