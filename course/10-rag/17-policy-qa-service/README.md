@@ -25,3 +25,13 @@ Everything runs offline, so the end-to-end tests run in CI in seconds.
 
 1. Swap in the real sentence-transformers embedder and the cross-encoder reranker; keep the tests on fakes.
 2. Add the golden-set evaluation from lesson 14 as a test that fails below a recall threshold.
+
+## Run it
+
+```bash
+cd course/10-rag
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -r requirements.txt   # once per module
+cd 17-policy-qa-service
+pytest -q
+```
