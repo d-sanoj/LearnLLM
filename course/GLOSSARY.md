@@ -68,6 +68,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Extraction | Pulling structured fields out of unstructured text | [06.06](06-prompt-engineering/06-enterprise-task-prompts/) |
 | Extractive answer | An answer copied from source text rather than generated freely | [10.17](10-rag/17-policy-qa-service/) |
 | Faithfulness | Share of answer claims supported by the retrieved context | [10.15](10-rag/15-rag-eval-generation/) |
+| FastMCP | The Python MCP SDK's decorator-based server API | [11.10](11-agents/10-mcp-server/) |
 | Few-shot prompting | Including solved examples in the prompt to show the task | [06.02](06-prompt-engineering/02-few-shot-instructions/) |
 | finish_reason | Why the model stopped: end of answer, length limit, tool call, filter | [07.01](07-llm-apis/01-api-anatomy/) |
 | Fix rate | Share of failing outputs repaired by revision | [11.07](11-agents/07-reflection-guardrails/) |
@@ -201,6 +202,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | SLO | A target for a service level indicator over a time window | [01.03](01-sdlc-planning/03-nfr-slos/) |
 | src layout | Keeping the package under `src/` so tests must import the installed copy | [03.01](03-code-quality/01-src-layout-packaging/) |
 | SSE | Server-Sent Events: a one-way stream of text events over HTTP | [07.03](07-llm-apis/03-streaming-sse/) |
+| stdio transport | Talking to a local server over its standard input and output | [11.10](11-agents/10-mcp-server/) |
 | Stop condition | A rule that ends the agent loop | [11.03](11-agents/03-agent-loop/) |
 | Story point | A relative unit of size for a story, not an hour count | [01.05](01-sdlc-planning/05-estimation/) |
 | StreamingResponse | A response whose body is produced incrementally by a generator | [08.06](08-fastapi/06-streaming-endpoints/) |

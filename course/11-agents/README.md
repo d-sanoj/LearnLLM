@@ -26,3 +26,4 @@ pytest -q
 | 07 | [Reflection and guardrails](07-reflection-guardrails/) | Reflexion (Mar 2023) |
 | 08 | [Workflow patterns](08-workflow-patterns/) | Building effective agents (Dec 19 2024) |
 | 09 | [Model Context Protocol concepts](09-mcp-concepts/) | MCP announced (Nov 25 2024) |
+| 10 | [Build an MCP server](10-mcp-server/) | MCP Python SDK (Nov 2024) |
