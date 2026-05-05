@@ -94,6 +94,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | IDF | Inverse document frequency: rarer terms count more | [10.08](10-rag/08-bm25-sparse/) |
 | In-context learning | A model performing a task from instructions and examples in its prompt | [06.02](06-prompt-engineering/02-few-shot-instructions/) |
 | Indirect prompt injection | Injected instructions arriving in fetched or retrieved content | [06.07](06-prompt-engineering/07-prompt-injection/) |
+| Interrupt | Pausing a graph run, often for human approval | [11.11](11-agents/11-graph-orchestration/) |
 | Jinja2 | A Python template engine with variables, loops and conditionals | [06.05](06-prompt-engineering/05-prompt-templates/) |
 | Jitter | Randomness added to retry delays so clients do not retry in lock-step | [07.06](07-llm-apis/06-retries-timeouts/) |
 | JSON Lines | A text format with one JSON value per line | [02.06](02-python-for-ai/06-data-streaming/) |
@@ -202,6 +203,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | SLO | A target for a service level indicator over a time window | [01.03](01-sdlc-planning/03-nfr-slos/) |
 | src layout | Keeping the package under `src/` so tests must import the installed copy | [03.01](03-code-quality/01-src-layout-packaging/) |
 | SSE | Server-Sent Events: a one-way stream of text events over HTTP | [07.03](07-llm-apis/03-streaming-sse/) |
+| State graph | A workflow of nodes and edges operating on shared state | [11.11](11-agents/11-graph-orchestration/) |
 | stdio transport | Talking to a local server over its standard input and output | [11.10](11-agents/10-mcp-server/) |
 | Stop condition | A rule that ends the agent loop | [11.03](11-agents/03-agent-loop/) |
 | Story point | A relative unit of size for a story, not an hour count | [01.05](01-sdlc-planning/05-estimation/) |
