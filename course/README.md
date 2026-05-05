@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **106 of 243 lessons**.
+Progress: **113 of 243 lessons**.
 
 ## Modules
 
@@ -19,7 +19,7 @@ Progress: **106 of 243 lessons**.
 | 08 | [Building APIs with FastAPI](08-fastapi/) | 12 / 12 |
 | 09 | [Embeddings & Vector Databases](09-embeddings-vectordb/) | 8 / 8 |
 | 10 | [Retrieval-Augmented Generation](10-rag/) | 17 / 17 |
-| 11 | [Agents & Tool Calling](11-agents/) | 2 / 12 |
+| 11 | [Agents & Tool Calling](11-agents/) | 9 / 12 |
 | 12 | Evaluation & Observability | 0 / 8 |
 | 13 | Fine-Tuning | 0 / 10 |
 | 14 | LoRA, QLoRA & PEFT | 0 / 9 |
@@ -222,3 +222,10 @@ Agent loops, tools, memory and protocols, built without heavy frameworks first.
 |---|---|---|
 | 01 | [What is an agent?](11-agents/01-what-is-an-agent/) | ReAct (Oct 2022), Building effective agents (Dec 19 2024) |
 | 02 | [Tool schemas and registry](11-agents/02-tool-schemas-registry/) | JSON Schema 2020-12 (Dec 2020) |
+| 03 | [The agent loop from scratch](11-agents/03-agent-loop/) | ReAct (Oct 2022) |
+| 04 | [Safe tool execution](11-agents/04-safe-tool-execution/) | OWASP LLM Top 10 v1.0 (Aug 2023) |
+| 05 | [Planning and decomposition](11-agents/05-planning-decomposition/) | Plan-and-Solve prompting (May 2023) |
+| 06 | [Agent memory](11-agents/06-agent-memory/) | Generative Agents (Apr 2023) |
+| 07 | [Reflection and guardrails](11-agents/07-reflection-guardrails/) | Reflexion (Mar 2023) |
+| 08 | [Workflow patterns](11-agents/08-workflow-patterns/) | Building effective agents (Dec 19 2024) |
+| 09 | [Model Context Protocol concepts](11-agents/09-mcp-concepts/) | MCP announced (Nov 25 2024) |

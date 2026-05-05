@@ -19,3 +19,10 @@ pytest -q
 |---|---|---|
 | 01 | [What is an agent?](01-what-is-an-agent/) | ReAct (Oct 2022), Building effective agents (Dec 19 2024) |
 | 02 | [Tool schemas and registry](02-tool-schemas-registry/) | JSON Schema 2020-12 (Dec 2020) |
+| 03 | [The agent loop from scratch](03-agent-loop/) | ReAct (Oct 2022) |
+| 04 | [Safe tool execution](04-safe-tool-execution/) | OWASP LLM Top 10 v1.0 (Aug 2023) |
+| 05 | [Planning and decomposition](05-planning-decomposition/) | Plan-and-Solve prompting (May 2023) |
+| 06 | [Agent memory](06-agent-memory/) | Generative Agents (Apr 2023) |
+| 07 | [Reflection and guardrails](07-reflection-guardrails/) | Reflexion (Mar 2023) |
+| 08 | [Workflow patterns](08-workflow-patterns/) | Building effective agents (Dec 19 2024) |
+| 09 | [Model Context Protocol concepts](09-mcp-concepts/) | MCP announced (Nov 25 2024) |

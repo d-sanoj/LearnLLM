@@ -1,0 +1,54 @@
+[
+  {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "method": "initialize",
+    "params": {
+      "protocolVersion": "2025-11-25",
+      "capabilities": {},
+      "clientInfo": {"name": "learnllm-host", "version": "0.1.0"}
+    }
+  },
+  {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "protocolVersion": "2025-11-25",
+      "capabilities": {"tools": {"listChanged": false}},
+      "serverInfo": {"name": "tickets", "version": "0.1.0"}
+    }
+  },
+  {"jsonrpc": "2.0", "method": "notifications/initialized"},
+  {"jsonrpc": "2.0", "id": 2, "method": "tools/list"},
+  {
+    "jsonrpc": "2.0",
+    "id": 2,
+    "result": {
+      "tools": [
+        {
+          "name": "create_ticket",
+          "description": "Create a helpdesk ticket.",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "title": {"type": "string"},
+              "priority": {"type": "string", "enum": ["low", "normal", "high"]}
+            },
+            "required": ["title"]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "jsonrpc": "2.0",
+    "id": 3,
+    "method": "tools/call",
+    "params": {"name": "create_ticket", "arguments": {"title": "VPN down", "priority": "high"}}
+  },
+  {
+    "jsonrpc": "2.0",
+    "id": 3,
+    "result": {"content": [{"type": "text", "text": "Created ticket T-1"}], "isError": false}
+  }
+]
