@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **104 of 243 lessons**.
+Progress: **106 of 243 lessons**.
 
 ## Modules
 
@@ -19,7 +19,7 @@ Progress: **104 of 243 lessons**.
 | 08 | [Building APIs with FastAPI](08-fastapi/) | 12 / 12 |
 | 09 | [Embeddings & Vector Databases](09-embeddings-vectordb/) | 8 / 8 |
 | 10 | [Retrieval-Augmented Generation](10-rag/) | 17 / 17 |
-| 11 | Agents & Tool Calling | 0 / 12 |
+| 11 | [Agents & Tool Calling](11-agents/) | 2 / 12 |
 | 12 | Evaluation & Observability | 0 / 8 |
 | 13 | Fine-Tuning | 0 / 10 |
 | 14 | LoRA, QLoRA & PEFT | 0 / 9 |
@@ -213,3 +213,12 @@ Complete RAG from ingestion to evaluation; the mini project is a Policy Q&A assi
 | 15 | [RAG evaluation II: generation](10-rag/15-rag-eval-generation/) | LLM-as-a-judge (Jun 2023), RAGAS (Sep 2023) |
 | 16 | [Advanced RAG patterns](10-rag/16-advanced-rag/) | GraphRAG (Apr 2024) |
 | 17 | [Mini project: Policy Q&A service](10-rag/17-policy-qa-service/) | Combines the lessons above |
+
+## 11 · Agents & Tool Calling
+
+Agent loops, tools, memory and protocols, built without heavy frameworks first.
+
+| # | Lesson | Existed since |
+|---|---|---|
+| 01 | [What is an agent?](11-agents/01-what-is-an-agent/) | ReAct (Oct 2022), Building effective agents (Dec 19 2024) |
+| 02 | [Tool schemas and registry](11-agents/02-tool-schemas-registry/) | JSON Schema 2020-12 (Dec 2020) |
