@@ -8,3 +8,15 @@ def test_kb_search() -> None:
     hits = search_kb("printer error E1047")
     assert hits[0]["id"] == "kb-printer"
     assert search_kb("zzz") == []
+
+
+def test_kb_answer_scenario() -> None:
+    llm = ScriptedLLM(
+        [
+            Reply(calls=[Call("search_kb", {"query": "vpn not connecting"})]),
+            Reply(text="Restart the VPN client and check the corporate Wi-Fi [kb-vpn]."),
+        ]
+    )
+    run = HelpdeskAgent(llm, Tickets()).run("My VPN is not connecting")
+    assert run.stop == "answer"
+    assert "kb-vpn" in run.trace[0].result
