@@ -20,3 +20,18 @@ def test_kb_answer_scenario() -> None:
     run = HelpdeskAgent(llm, Tickets()).run("My VPN is not connecting")
     assert run.stop == "answer"
     assert "kb-vpn" in run.trace[0].result
+
+
+def test_ticket_creation() -> None:
+    tickets = Tickets()
+    llm = ScriptedLLM(
+        [
+            Reply(
+                calls=[Call("create_ticket", {"title": "Laptop screen broken", "priority": "high"})]
+            ),
+            Reply(text="Created T-1."),
+        ]
+    )
+    run = HelpdeskAgent(llm, tickets).run("screen broken")
+    assert json.loads(run.trace[0].result)["id"] == "T-1"
+    assert tickets.items["T-1"]["priority"] == "high"
