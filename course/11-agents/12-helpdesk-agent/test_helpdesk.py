@@ -35,3 +35,13 @@ def test_ticket_creation() -> None:
     run = HelpdeskAgent(llm, tickets).run("screen broken")
     assert json.loads(run.trace[0].result)["id"] == "T-1"
     assert tickets.items["T-1"]["priority"] == "high"
+
+
+def test_password_reset_requires_approval() -> None:
+    script = [Reply(calls=[Call("reset_password", {"username": "ana"})]), Reply(text="done")]
+    tickets = Tickets()
+    denied = HelpdeskAgent(ScriptedLLM(list(script)), tickets).run("reset my password")
+    assert "requires human approval" in denied.trace[0].result
+    assert tickets.resets == []
+    HelpdeskAgent(ScriptedLLM(list(script)), tickets, approve=lambda t, a: True).run("reset")
+    assert tickets.resets == ["ana"]
