@@ -50,3 +50,33 @@ def test_password_reset_requires_approval() -> None:
 def test_step_limit() -> None:
     run = HelpdeskAgent(ScriptedLLM([]), Tickets(), max_steps=3).run("loop forever")
     assert run.stop == "max_steps" and len(run.trace) == 3
+
+
+def test_scenario_evaluation() -> None:
+    scenarios = [
+        Scenario(
+            "kb",
+            "printer E1047",
+            [
+                Reply(calls=[Call("search_kb", {"query": "printer E1047"})]),
+                Reply(text="Refill the tray [kb-printer]."),
+            ],
+            "kb-printer",
+            ["search_kb"],
+        ),
+        Scenario(
+            "reset-approved",
+            "reset",
+            [
+                Reply(calls=[Call("reset_password", {"username": "bo"})]),
+                Reply(text="Reset link sent."),
+            ],
+            "Reset link",
+            ["reset_password"],
+            approve=True,
+        ),
+        Scenario("runaway", "x", [], "anything", []),
+    ]
+    summary = evaluate(scenarios)
+    assert summary["success_rate"] == 2 / 3
+    assert summary["avg_tool_calls"] == (1 + 1 + 5) / 3
