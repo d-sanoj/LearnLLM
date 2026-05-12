@@ -45,3 +45,8 @@ def test_password_reset_requires_approval() -> None:
     assert tickets.resets == []
     HelpdeskAgent(ScriptedLLM(list(script)), tickets, approve=lambda t, a: True).run("reset")
     assert tickets.resets == ["ana"]
+
+
+def test_step_limit() -> None:
+    run = HelpdeskAgent(ScriptedLLM([]), Tickets(), max_steps=3).run("loop forever")
+    assert run.stop == "max_steps" and len(run.trace) == 3
