@@ -7,3 +7,7 @@ Module 11 · Agents & Tool Calling · lesson 12 of 12
 ## Mini project: an IT helpdesk agent
 
 This project combines the module: an agent that answers IT questions from a knowledge base and manages tickets.
+
+- **Tools** (`helpdesk/tools.py`): `search_kb` (keyword retrieval over a small knowledge base), `create_ticket`, `get_ticket_status`, and `reset_password`, which is side-effecting and requires approval.
+- **Agent** (`helpdesk/agent.py`): a tool-calling loop with a step limit, tool errors as observations, an allow-list, an approval gate and a full trace.
+- **Evaluation**: scripted scenarios, each with a scripted LLM, an expected final answer fragment and expected tool usage. The suite reports task success rate and average steps, the same shape of evaluation module 12 automates.
