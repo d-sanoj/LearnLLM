@@ -13,3 +13,7 @@ This project combines the module: an agent that answers IT questions from a know
 - **Evaluation**: scripted scenarios, each with a scripted LLM, an expected final answer fragment and expected tool usage. The suite reports task success rate and average steps, the same shape of evaluation module 12 automates.
 
 The scripted LLM keeps tests deterministic; plugging a real model in means implementing the `LLM` protocol with the provider abstraction from module 07.
+
+## Code
+
+Tests run four scenarios: a knowledge-base answer, ticket creation, a password reset that is refused without approval and succeeds with it, and a runaway script that hits the step limit. They also check the evaluation summary.
