@@ -17,3 +17,8 @@ The scripted LLM keeps tests deterministic; plugging a real model in means imple
 ## Code
 
 Tests run four scenarios: a knowledge-base answer, ticket creation, a password reset that is refused without approval and succeeds with it, and a runaway script that hits the step limit. They also check the evaluation summary.
+
+## Exercises
+
+1. Write a fifth scenario where the KB has no answer and the agent should open a ticket.
+2. Implement the `LLM` protocol with a real model and run the scenarios against it (expect lower success than the scripted runs).
