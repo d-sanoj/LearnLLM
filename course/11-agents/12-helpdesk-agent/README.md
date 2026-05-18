@@ -22,3 +22,13 @@ Tests run four scenarios: a knowledge-base answer, ticket creation, a password r
 
 1. Write a fifth scenario where the KB has no answer and the agent should open a ticket.
 2. Implement the `LLM` protocol with a real model and run the scenarios against it (expect lower success than the scripted runs).
+
+## Run it
+
+```bash
+cd course/11-agents
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -r requirements.txt   # once per module
+cd 12-helpdesk-agent
+pytest -q
+```
