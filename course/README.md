@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **115 of 243 lessons**.
+Progress: **116 of 243 lessons**.
 
 ## Modules
 
@@ -19,7 +19,7 @@ Progress: **115 of 243 lessons**.
 | 08 | [Building APIs with FastAPI](08-fastapi/) | 12 / 12 |
 | 09 | [Embeddings & Vector Databases](09-embeddings-vectordb/) | 8 / 8 |
 | 10 | [Retrieval-Augmented Generation](10-rag/) | 17 / 17 |
-| 11 | [Agents & Tool Calling](11-agents/) | 11 / 12 |
+| 11 | [Agents & Tool Calling](11-agents/) | 12 / 12 |
 | 12 | Evaluation & Observability | 0 / 8 |
 | 13 | Fine-Tuning | 0 / 10 |
 | 14 | LoRA, QLoRA & PEFT | 0 / 9 |
@@ -231,3 +231,4 @@ Agent loops, tools, memory and protocols, built without heavy frameworks first.
 | 09 | [Model Context Protocol concepts](11-agents/09-mcp-concepts/) | MCP announced (Nov 25 2024) |
 | 10 | [Build an MCP server](11-agents/10-mcp-server/) | MCP Python SDK (Nov 2024) |
 | 11 | [State machines and graph orchestration](11-agents/11-graph-orchestration/) | LangGraph (Jan 2024) |
+| 12 | [Mini project: IT helpdesk agent](11-agents/12-helpdesk-agent/) | Combines the lessons above |

@@ -28,3 +28,4 @@ pytest -q
 | 09 | [Model Context Protocol concepts](09-mcp-concepts/) | MCP announced (Nov 25 2024) |
 | 10 | [Build an MCP server](10-mcp-server/) | MCP Python SDK (Nov 2024) |
 | 11 | [State machines and graph orchestration](11-graph-orchestration/) | LangGraph (Jan 2024) |
+| 12 | [Mini project: IT helpdesk agent](12-helpdesk-agent/) | Combines the lessons above |

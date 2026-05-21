@@ -189,6 +189,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Routing | Choosing which handler serves a given method and path | [04.02](04-architecture-mvc/02-mvc-web-frameworks/) |
 | RRF | Reciprocal Rank Fusion: merging rankings by summing 1/(k + rank) | [10.09](10-rag/09-hybrid-rrf/) |
 | Scaling law | An empirical power-law relation between model size, data, compute and loss | [05.14](05-llm-fundamentals/14-scaling-laws-memory/) |
+| Scenario test | A scripted end-to-end task with expected outcome for an agent | [11.12](11-agents/12-helpdesk-agent/) |
 | Scratchpad | The running record of steps the agent reasons over | [11.03](11-agents/03-agent-loop/) |
 | SDK | Software development kit: a library wrapping an API with typed helpers | [07.02](07-llm-apis/02-openai-sdk/) |
 | SDLC | The stages software passes through from idea to retirement | [01.01](01-sdlc-planning/01-what-is-sdlc/) |
@@ -214,6 +215,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Structured output | Model output constrained or validated against a schema | [06.04](06-prompt-engineering/04-structured-prompting/) |
 | System prompt | Instructions that frame a whole conversation with a chat model | [06.01](06-prompt-engineering/01-prompt-anatomy/) |
 | t-SNE | Non-linear projection that preserves local neighbourhoods | [09.07](09-embeddings-vectordb/07-embedding-visualization/) |
+| Task success rate | Share of scenarios an agent completes correctly | [11.12](11-agents/12-helpdesk-agent/) |
 | Temperature | A divisor applied to logits that controls randomness when sampling | [05.11](05-llm-fundamentals/11-sampling-decoding/) |
 | Tensor | An n-dimensional array, the core data type of PyTorch | [05.06](05-llm-fundamentals/06-pytorch-essentials/) |
 | Term saturation | Diminishing returns from repeated occurrences of a term | [10.08](10-rag/08-bm25-sparse/) |
