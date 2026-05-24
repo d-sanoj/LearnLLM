@@ -1,0 +1,11 @@
+fastapi
+httpx
+numpy
+opentelemetry-api
+opentelemetry-sdk
+pandas
+prometheus-client
+pydantic
+pytest
+scikit-learn
+structlog

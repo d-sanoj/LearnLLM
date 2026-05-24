@@ -36,6 +36,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Chunk | A piece of a document indexed and retrieved as a unit | [10.01](10-rag/01-rag-overview/) |
 | Collection | A named set of vectors sharing one distance metric | [09.04](09-embeddings-vectordb/04-chroma-basics/) |
 | Composition root | The single place where the object graph is assembled | [04.05](04-architecture-mvc/05-dependency-injection/) |
+| Contamination | Test data leaking into a model's training data | [12.01](12-evaluation-observability/01-why-eval-hard/) |
 | Context budget | The tokens available for retrieved text in a prompt | [10.12](10-rag/12-prompt-assembly-citations/) |
 | Context manager | An object used with `with` that guarantees setup and cleanup | [02.07](02-python-for-ai/07-errors-context-managers/) |
 | Context window | The maximum number of tokens a model can attend over | [05.12](05-llm-fundamentals/12-kv-cache-context/) |
@@ -135,6 +136,8 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Notebook | A JSON document of code and markdown cells (`.ipynb`) for interactive work | [00.04](00-orientation/04-notebooks-vs-scripts/) |
 | Nucleus (top-p) sampling | Sampling from the smallest set of tokens whose probabilities reach p | [05.11](05-llm-fundamentals/11-sampling-decoding/) |
 | OCR | Optical character recognition, for text inside images | [10.02](10-rag/02-document-loading/) |
+| Offline eval | Evaluation on curated data before release | [12.01](12-evaluation-observability/01-why-eval-hard/) |
+| Online eval | Evaluation on live traffic and feedback | [12.01](12-evaluation-observability/01-why-eval-hard/) |
 | OpenAPI | A standard, machine-readable description of an HTTP API | [08.02](08-fastapi/02-fastapi-hello/) |
 | Orchestrator-workers | A coordinator delegating dynamically created sub-tasks | [11.08](11-agents/08-workflow-patterns/) |
 | ORM | Object-relational mapper: maps classes to database tables | [08.08](08-fastapi/08-sqlalchemy-persistence/) |

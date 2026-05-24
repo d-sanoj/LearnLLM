@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **116 of 243 lessons**.
+Progress: **117 of 243 lessons**.
 
 ## Modules
 
@@ -20,7 +20,7 @@ Progress: **116 of 243 lessons**.
 | 09 | [Embeddings & Vector Databases](09-embeddings-vectordb/) | 8 / 8 |
 | 10 | [Retrieval-Augmented Generation](10-rag/) | 17 / 17 |
 | 11 | [Agents & Tool Calling](11-agents/) | 12 / 12 |
-| 12 | Evaluation & Observability | 0 / 8 |
+| 12 | [Evaluation & Observability](12-evaluation-observability/) | 1 / 8 |
 | 13 | Fine-Tuning | 0 / 10 |
 | 14 | LoRA, QLoRA & PEFT | 0 / 9 |
 | 15 | Image Generation | 0 / 9 |
@@ -232,3 +232,11 @@ Agent loops, tools, memory and protocols, built without heavy frameworks first.
 | 10 | [Build an MCP server](11-agents/10-mcp-server/) | MCP Python SDK (Nov 2024) |
 | 11 | [State machines and graph orchestration](11-agents/11-graph-orchestration/) | LangGraph (Jan 2024) |
 | 12 | [Mini project: IT helpdesk agent](11-agents/12-helpdesk-agent/) | Combines the lessons above |
+
+## 12 · Evaluation & Observability
+
+Measure quality offline and watch the system online.
+
+| # | Lesson | Existed since |
+|---|---|---|
+| 01 | [Why LLM evaluation is hard](12-evaluation-observability/01-why-eval-hard/) | BLEU (2002), ROUGE (2004), MMLU (Sep 2020), HELM (Nov 2022) |
