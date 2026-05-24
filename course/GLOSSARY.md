@@ -21,6 +21,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Background task | Work scheduled to run after the response is sent | [08.07](08-fastapi/07-lifespan-background/) |
 | Backpropagation | Computing gradients layer by layer from the output back with the chain rule | [05.04](05-llm-fundamentals/04-neural-net-numpy/) |
 | Base model | A model trained only to continue text, before instruction tuning | [05.13](05-llm-fundamentals/13-hf-transformers-intro/) |
+| Baseline | Previously accepted results used for comparison | [12.05](12-evaluation-observability/05-eval-ci-gating/) |
 | Bi-encoder | Embeds query and document separately; fast, indexable | [10.11](10-rag/11-cross-encoder-rerank/) |
 | BM25 | A lexical ranking function based on term frequency and rarity | [10.08](10-rag/08-bm25-sparse/) |
 | BPE | Byte Pair Encoding: building a vocabulary by merging frequent adjacent pairs | [05.02](05-llm-fundamentals/02-tokenization-bpe/) |
@@ -34,6 +35,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Checkpoint | Saved model weights plus the config needed to reload them | [05.10](05-llm-fundamentals/10-tiny-gpt-training/) |
 | Chinchilla rule | Compute-optimal training uses about 20 tokens per parameter | [05.14](05-llm-fundamentals/14-scaling-laws-memory/) |
 | Chunk | A piece of a document indexed and retrieved as a unit | [10.01](10-rag/01-rag-overview/) |
+| Cohen's kappa | Agreement between raters corrected for chance | [12.04](12-evaluation-observability/04-llm-as-judge/) |
 | Collection | A named set of vectors sharing one distance metric | [09.04](09-embeddings-vectordb/04-chroma-basics/) |
 | Composition root | The single place where the object graph is assembled | [04.05](04-architecture-mvc/05-dependency-injection/) |
 | Contamination | Test data leaking into a model's training data | [12.01](12-evaluation-observability/01-why-eval-hard/) |
@@ -48,6 +50,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Correlation ID | An identifier shared by all log lines of one request | [03.09](03-code-quality/09-structured-logging/) |
 | CORS | Cross-Origin Resource Sharing: browser rules for calling another origin | [08.10](08-fastapi/10-errors-middleware/) |
 | Cosine similarity | The cosine of the angle between two vectors; 1 means the same direction | [02.05](02-python-for-ai/05-numpy-vectors/) |
+| Counter | A monotonically increasing metric | [12.07](12-evaluation-observability/07-metrics-prometheus/) |
 | Cross-encoder | Scores a query-document pair jointly; slower, more accurate | [10.11](10-rag/11-cross-encoder-rerank/) |
 | Cross-entropy | The negative log-probability assigned to the correct answer, averaged | [05.05](05-llm-fundamentals/05-softmax-crossentropy/) |
 | Cursor pagination | Paging with an opaque pointer to the last seen item instead of an offset | [08.12](08-fastapi/12-api-design-standards/) |
@@ -62,6 +65,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Entity | A domain object with a persistent identity | [04.07](04-architecture-mvc/07-domain-modeling/) |
 | Error budget | The amount of unreliability an SLO allows | [01.03](01-sdlc-planning/03-nfr-slos/) |
 | ETag | A version identifier for a response, used for conditional requests | [08.01](08-fastapi/01-rest-http-basics/) |
+| Eval harness | Code that runs a system over test cases and scores the results | [12.02](12-evaluation-observability/02-golden-datasets-harness/) |
 | Evaluator-optimiser | A generate-evaluate feedback loop between two calls | [11.08](11-agents/08-workflow-patterns/) |
 | Exact k-NN | Finding the k closest vectors by comparing against all of them | [09.02](09-embeddings-vectordb/02-similarity-nearest-neighbors/) |
 | Expand and contract | Changing schemas in backward-compatible steps across releases | [08.09](08-fastapi/09-alembic-migrations/) |
@@ -84,6 +88,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Hallucination | Model output not supported by its inputs or by facts | [10.15](10-rag/15-rag-eval-generation/) |
 | Harness | A script that runs checks the same way every time | [00.05](00-orientation/05-verify-harness/) |
 | Heading path | The chain of section titles above a chunk | [10.05](10-rag/05-chunking-structure/) |
+| Histogram | Bucketed observations used to estimate percentiles | [12.07](12-evaluation-observability/07-metrics-prometheus/) |
 | Hit rate | Fraction of questions with at least one relevant result in the top k | [10.14](10-rag/14-rag-eval-retrieval/) |
 | HNSW | A layered proximity graph used for fast approximate search | [09.03](09-embeddings-vectordb/03-ann-hnsw-faiss/) |
 | Hugging Face Hub | A public registry of models, datasets and demos | [05.13](05-llm-fundamentals/13-hf-transformers-intro/) |
@@ -102,6 +107,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | JSON Schema | A standard format describing the shape of JSON data | [02.03](02-python-for-ai/03-pydantic-validation/) |
 | JSON-RPC 2.0 | A lightweight remote-procedure-call format in JSON | [11.09](11-agents/09-mcp-concepts/) |
 | KV cache | Stored keys and values of past tokens, reused at each generation step | [05.12](05-llm-fundamentals/12-kv-cache-context/) |
+| Label cardinality | The number of distinct label values, which drives storage cost | [12.07](12-evaluation-observability/07-metrics-prometheus/) |
 | Language model | A model that assigns probabilities to sequences of tokens | [05.01](05-llm-fundamentals/01-language-models-ngram/) |
 | Layered architecture | Organising code in layers that only depend on lower layers | [04.03](04-architecture-mvc/03-layered-architecture/) |
 | LayerNorm | Normalising each token's features to zero mean and unit variance, then scaling | [05.09](05-llm-fundamentals/09-transformer-block/) |
@@ -133,6 +139,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | mypy | A static type checker for Python | [03.04](03-code-quality/04-static-typing-mypy/) |
 | nDCG | Normalised discounted cumulative gain, a ranking quality score | [09.06](09-embeddings-vectordb/06-embedding-model-selection/) |
 | NFKC | A Unicode normalisation form that folds compatibility characters | [10.03](10-rag/03-cleaning-metadata/) |
+| Normalisation | Canonicalising text before comparison | [12.03](12-evaluation-observability/03-metrics-scorers/) |
 | Notebook | A JSON document of code and markdown cells (`.ipynb`) for interactive work | [00.04](00-orientation/04-notebooks-vs-scripts/) |
 | Nucleus (top-p) sampling | Sampling from the smallest set of tokens whose probabilities reach p | [05.11](05-llm-fundamentals/11-sampling-decoding/) |
 | OCR | Optical character recognition, for text inside images | [10.02](10-rag/02-document-loading/) |
@@ -143,6 +150,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | ORM | Object-relational mapper: maps classes to database tables | [08.08](08-fastapi/08-sqlalchemy-persistence/) |
 | Overfitting | Fitting training data so closely that performance on new data gets worse | [05.10](05-llm-fundamentals/10-tiny-gpt-training/) |
 | Overlap | Text shared between neighbouring chunks | [10.04](10-rag/04-chunking-fixed/) |
+| Pairwise comparison | Judging which of two answers is better | [12.04](12-evaluation-observability/04-llm-as-judge/) |
 | Parametrize | Running one test function over several sets of inputs | [03.05](03-code-quality/05-pytest-fundamentals/) |
 | Path traversal | Escaping an allowed directory with paths like ../../etc | [11.04](11-agents/04-safe-tool-execution/) |
 | Pattern matching | The `match` statement, selecting code by the shape of a value | [02.01](02-python-for-ai/01-modern-python/) |
@@ -151,8 +159,10 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Perplexity | exp(average negative log-likelihood per token); lower is better | [05.01](05-llm-fundamentals/01-language-models-ngram/) |
 | pgvector | A PostgreSQL extension that adds vector columns and indexes | [09.05](09-embeddings-vectordb/05-qdrant-pgvector/) |
 | Pin | An exact dependency version (`name==1.2.3`) so results are reproducible | [00.02](00-orientation/02-dev-environment/) |
+| Pinned case | A must-pass test case, often a former production bug | [12.05](12-evaluation-observability/05-eval-ci-gating/) |
 | Plan-and-execute | Generating a full plan first, then executing it step by step | [11.05](11-agents/05-planning-decomposition/) |
 | Port | An interface the application core defines for something it needs | [04.06](04-architecture-mvc/06-ports-adapters-clean/) |
+| Position bias | A judge favouring an answer because of its order | [12.04](12-evaluation-observability/04-llm-as-judge/) |
 | pre-commit | A framework that runs checks on staged files before each Git commit | [03.10](03-code-quality/10-quality-gate-precommit/) |
 | Precision@k | Fraction of the top k results that are relevant | [10.14](10-rag/14-rag-eval-retrieval/) |
 | Problem Details | RFC 9457's standard JSON format for HTTP API errors | [08.10](08-fastapi/10-errors-middleware/) |
@@ -191,6 +201,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Router | A component that sends a question to the right source or tool | [10.16](10-rag/16-advanced-rag/) |
 | Routing | Choosing which handler serves a given method and path | [04.02](04-architecture-mvc/02-mvc-web-frameworks/) |
 | RRF | Reciprocal Rank Fusion: merging rankings by summing 1/(k + rank) | [10.09](10-rag/09-hybrid-rrf/) |
+| Rubric | Explicit weighted criteria for grading an answer | [12.03](12-evaluation-observability/03-metrics-scorers/) |
 | Scaling law | An empirical power-law relation between model size, data, compute and loss | [05.14](05-llm-fundamentals/14-scaling-laws-memory/) |
 | Scenario test | A scripted end-to-end task with expected outcome for an agent | [11.12](11-agents/12-helpdesk-agent/) |
 | Scratchpad | The running record of steps the agent reasons over | [11.03](11-agents/03-agent-loop/) |
@@ -198,13 +209,16 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | SDLC | The stages software passes through from idea to retirement | [01.01](01-sdlc-planning/01-what-is-sdlc/) |
 | SecretStr | A Pydantic type that hides its value in repr and logs | [03.08](03-code-quality/08-configuration-management/) |
 | Self-consistency | Sampling several answers and taking a majority vote | [06.03](06-prompt-engineering/03-reasoning-prompts/) |
+| Semantic conventions | Standard attribute names for telemetry | [12.06](12-evaluation-observability/06-tracing-otel/) |
 | Sentence embedding | A fixed-size vector representing the meaning of a whole text | [09.01](09-embeddings-vectordb/01-sentence-embeddings/) |
 | Session | SQLAlchemy's unit of work and transaction scope | [08.08](08-fastapi/08-sqlalchemy-persistence/) |
 | SFT | Supervised fine-tuning on example input/output pairs | [05.15](05-llm-fundamentals/15-base-to-assistant/) |
 | Shrinking | Reducing a failing generated input to the smallest example | [03.07](03-code-quality/07-property-based-testing/) |
 | Silhouette score | A cluster quality measure from −1 to 1 | [09.07](09-embeddings-vectordb/07-embedding-visualization/) |
 | Similarity threshold | A minimum score below which results are dropped | [10.07](10-rag/07-dense-retrieval-mmr/) |
+| Slice | A subset of results grouped by a tag or attribute | [12.02](12-evaluation-observability/02-golden-datasets-harness/) |
 | SLO | A target for a service level indicator over a time window | [01.03](01-sdlc-planning/03-nfr-slos/) |
+| Span | A timed record of one operation within a trace | [12.06](12-evaluation-observability/06-tracing-otel/) |
 | src layout | Keeping the package under `src/` so tests must import the installed copy | [03.01](03-code-quality/01-src-layout-packaging/) |
 | SSE | Server-Sent Events: a one-way stream of text events over HTTP | [07.03](07-llm-apis/03-streaming-sse/) |
 | State graph | A workflow of nodes and edges operating on shared state | [11.11](11-agents/11-graph-orchestration/) |
@@ -224,6 +238,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Term saturation | Diminishing returns from repeated occurrences of a term | [10.08](10-rag/08-bm25-sparse/) |
 | Test double | A stand-in for a real dependency in a test (stub, spy, mock, fake) | [03.06](03-code-quality/06-test-design-coverage/) |
 | Token | The unit a model reads: usually a word piece, mapped to an integer | [05.02](05-llm-fundamentals/02-tokenization-bpe/) |
+| Token F1 | Harmonic mean of token precision and recall against a reference | [12.03](12-evaluation-observability/03-metrics-scorers/) |
 | Token usage | Counts of input and output tokens reported for a model call | [07.07](07-llm-apis/07-token-cost-accounting/) |
 | Tool calling | A model requesting that application code run a described function | [07.04](07-llm-apis/04-tool-calling-api/) |
 | Tool registry | The lookup and execution layer for tools | [11.02](11-agents/02-tool-schemas-registry/) |

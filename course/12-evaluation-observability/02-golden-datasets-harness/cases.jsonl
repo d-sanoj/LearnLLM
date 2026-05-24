@@ -1,0 +1,5 @@
+{"id": "refund-1", "input": "How long do refunds take?", "expected": "5 business days", "tags": ["billing"], "scorer": "contains"}
+{"id": "refund-2", "input": "Can I get a refund on a gift card?", "expected": "no", "tags": ["billing"], "scorer": "contains"}
+{"id": "ship-1", "input": "Is shipping free?", "expected": "over 50 euros", "tags": ["shipping"], "scorer": "contains"}
+{"id": "ship-2", "input": "Do you ship to Norway?", "expected": "yes", "tags": ["shipping"], "scorer": "exact"}
+{"id": "acct-1", "input": "How do I delete my account?", "expected": "settings", "tags": ["account"], "scorer": "contains"}

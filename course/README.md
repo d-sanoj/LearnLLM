@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **117 of 243 lessons**.
+Progress: **123 of 243 lessons**.
 
 ## Modules
 
@@ -20,7 +20,7 @@ Progress: **117 of 243 lessons**.
 | 09 | [Embeddings & Vector Databases](09-embeddings-vectordb/) | 8 / 8 |
 | 10 | [Retrieval-Augmented Generation](10-rag/) | 17 / 17 |
 | 11 | [Agents & Tool Calling](11-agents/) | 12 / 12 |
-| 12 | [Evaluation & Observability](12-evaluation-observability/) | 1 / 8 |
+| 12 | [Evaluation & Observability](12-evaluation-observability/) | 7 / 8 |
 | 13 | Fine-Tuning | 0 / 10 |
 | 14 | LoRA, QLoRA & PEFT | 0 / 9 |
 | 15 | Image Generation | 0 / 9 |
@@ -240,3 +240,9 @@ Measure quality offline and watch the system online.
 | # | Lesson | Existed since |
 |---|---|---|
 | 01 | [Why LLM evaluation is hard](12-evaluation-observability/01-why-eval-hard/) | BLEU (2002), ROUGE (2004), MMLU (Sep 2020), HELM (Nov 2022) |
+| 02 | [Golden datasets and an eval harness](12-evaluation-observability/02-golden-datasets-harness/) | Evals practice |
+| 03 | [Metrics and scorers](12-evaluation-observability/03-metrics-scorers/) | F1 and EM (SQuAD, 2016) |
+| 04 | [LLM-as-a-judge](12-evaluation-observability/04-llm-as-judge/) | MT-Bench and LLM-as-a-judge (Jun 2023) |
+| 05 | [Eval gating in CI](12-evaluation-observability/05-eval-ci-gating/) | Continuous integration (2000s) |
+| 06 | [Tracing with OpenTelemetry](12-evaluation-observability/06-tracing-otel/) | OpenTelemetry (May 2019) |
+| 07 | [Metrics with Prometheus](12-evaluation-observability/07-metrics-prometheus/) | Prometheus (2012, public 2015) |
