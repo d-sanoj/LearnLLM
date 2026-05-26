@@ -19,3 +19,22 @@ Offline evals cover what you anticipated; production shows you the rest.
 ## Code
 
 `feedback.py` has a `FeedbackStore` that redacts PII and aggregates with pandas by variant, a `two_proportion_z` test (standard library only), `centroid_drift` and `psi`. Tests check redaction, aggregation, a significant and a non-significant A/B result, and that drift metrics rise for a shifted distribution.
+
+## Exercises
+
+1. Compute the sample size needed to detect a 3-point lift from a 70 % baseline.
+2. Add a weekly drift report that prints the five most common new query terms.
+
+## Run it
+
+```bash
+cd course/12-evaluation-observability
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -r requirements.txt   # once per module
+cd 08-online-feedback-drift
+pytest -q
+```
+
+## Existed since
+
+Everything used in this lesson was publicly available before the commit date:
