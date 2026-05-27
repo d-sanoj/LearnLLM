@@ -24,3 +24,4 @@ pytest -q
 | 05 | [Eval gating in CI](05-eval-ci-gating/) | Continuous integration (2000s) |
 | 06 | [Tracing with OpenTelemetry](06-tracing-otel/) | OpenTelemetry (May 2019) |
 | 07 | [Metrics with Prometheus](07-metrics-prometheus/) | Prometheus (2012, public 2015) |
+| 08 | [Feedback loops, A/B tests and drift](08-online-feedback-drift/) | A/B testing practice, PSI drift metric |
