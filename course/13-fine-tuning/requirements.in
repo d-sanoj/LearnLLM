@@ -1,0 +1,8 @@
+accelerate
+datasets
+numpy
+pytest
+scikit-learn
+torch
+transformers
+trl
