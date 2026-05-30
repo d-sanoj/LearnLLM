@@ -18,3 +18,4 @@ pytest -q
 | # | Lesson | Existed since |
 |---|---|---|
 | 01 | [Fine-tune, prompt or RAG?](01-finetune-or-not/) | ULMFiT (Jan 2018), BERT (Oct 2018) |
+| 02 | [Dataset design for SFT](02-sft-dataset-design/) | Self-Instruct (Dec 2022), Alpaca (Mar 2023) |

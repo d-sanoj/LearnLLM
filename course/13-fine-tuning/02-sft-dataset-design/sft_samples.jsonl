@@ -1,0 +1,10 @@
+{"group": "faq-refunds", "messages": [{"role": "user", "content": "How long do refunds take?"}, {"role": "assistant", "content": "Refunds are processed within 5 business days."}]}
+{"group": "faq-refunds", "messages": [{"role": "user", "content": "How long do refunds take?"}, {"role": "assistant", "content": "Refunds are processed within 5 business days."}]}
+{"group": "faq-refunds", "messages": [{"role": "user", "content": "When will I get my money back?"}, {"role": "assistant", "content": "Expect your refund within 5 business days."}]}
+{"group": "faq-shipping", "messages": [{"role": "system", "content": "You are a support agent."}, {"role": "user", "content": "Is shipping free?"}, {"role": "assistant", "content": "Yes, for orders over 50 euros."}]}
+{"group": "faq-shipping", "messages": [{"role": "user", "content": "Do you ship abroad?"}, {"role": "assistant", "content": "As an AI language model, I cannot know that."}]}
+{"group": "faq-account", "messages": [{"role": "user", "content": "How do I change my email?"}, {"role": "assistant", "content": "Go to Settings, then Account, then Email."}]}
+{"group": "faq-account", "messages": [{"role": "user", "content": "Delete my account"}]}
+{"group": "faq-account", "messages": [{"role": "assistant", "content": "Hello"}, {"role": "user", "content": "Hi"}]}
+{"group": "faq-billing", "messages": [{"role": "user", "content": "Can I pay by invoice?"}, {"role": "assistant", "content": "Invoices are available for business accounts."}]}
+{"group": "faq-billing", "messages": [{"role": "user", "content": "Which cards do you accept?"}, {"role": "assistant", "content": "Visa, Mastercard and American Express."}]}

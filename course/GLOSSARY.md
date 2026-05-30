@@ -57,6 +57,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Cross-entropy | The negative log-probability assigned to the correct answer, averaged | [05.05](05-llm-fundamentals/05-softmax-crossentropy/) |
 | Cursor pagination | Paging with an opaque pointer to the last seen item instead of an offset | [08.12](08-fastapi/12-api-design-standards/) |
 | Data drift | A change in the input distribution over time | [12.08](12-evaluation-observability/08-online-feedback-drift/) |
+| Data leakage | Evaluation data appearing in training data | [13.02](13-fine-tuning/02-sft-dataset-design/) |
 | Dataclass | A class whose boilerplate methods are generated from annotated fields | [02.01](02-python-for-ai/01-modern-python/) |
 | Dependency injection | Giving a class its collaborators instead of letting it create them | [04.05](04-architecture-mvc/05-dependency-injection/) |
 | Dependency override | Replacing a dependency in tests through app.dependency_overrides | [08.04](08-fastapi/04-fastapi-dependencies/) |
@@ -88,6 +89,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Gradient descent | Updating parameters a small step against the gradient of the loss | [05.04](05-llm-fundamentals/04-neural-net-numpy/) |
 | GraphRAG | RAG over an extracted knowledge graph and community summaries | [10.16](10-rag/16-advanced-rag/) |
 | Grounding | Constraining answers to provided evidence | [10.12](10-rag/12-prompt-assembly-citations/) |
+| Grouped split | Splitting by a group key so related examples stay together | [13.02](13-fine-tuning/02-sft-dataset-design/) |
 | Guardrail | A check that blocks, repairs or escalates unsafe output | [11.07](11-agents/07-reflection-guardrails/) |
 | Guardrail check | A deterministic validation applied to model output before use | [06.06](06-prompt-engineering/06-enterprise-task-prompts/) |
 | Hallucination | Model output not supported by its inputs or by facts | [10.15](10-rag/15-rag-eval-generation/) |
