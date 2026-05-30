@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **124 of 243 lessons**.
+Progress: **125 of 243 lessons**.
 
 ## Modules
 
@@ -21,7 +21,7 @@ Progress: **124 of 243 lessons**.
 | 10 | [Retrieval-Augmented Generation](10-rag/) | 17 / 17 |
 | 11 | [Agents & Tool Calling](11-agents/) | 12 / 12 |
 | 12 | [Evaluation & Observability](12-evaluation-observability/) | 8 / 8 |
-| 13 | Fine-Tuning | 0 / 10 |
+| 13 | [Fine-Tuning](13-fine-tuning/) | 1 / 10 |
 | 14 | LoRA, QLoRA & PEFT | 0 / 9 |
 | 15 | Image Generation | 0 / 9 |
 | 16 | AuthN/AuthZ: OAuth2, OIDC & JWT | 0 / 10 |
@@ -247,3 +247,11 @@ Measure quality offline and watch the system online.
 | 06 | [Tracing with OpenTelemetry](12-evaluation-observability/06-tracing-otel/) | OpenTelemetry (May 2019) |
 | 07 | [Metrics with Prometheus](12-evaluation-observability/07-metrics-prometheus/) | Prometheus (2012, public 2015) |
 | 08 | [Feedback loops, A/B tests and drift](12-evaluation-observability/08-online-feedback-drift/) | A/B testing practice, PSI drift metric |
+
+## 13 · Fine-Tuning
+
+Adapting models to tasks; everything runs on CPU with tiny models and tiny datasets.
+
+| # | Lesson | Existed since |
+|---|---|---|
+| 01 | [Fine-tune, prompt or RAG?](13-fine-tuning/01-finetune-or-not/) | ULMFiT (Jan 2018), BERT (Oct 2018) |

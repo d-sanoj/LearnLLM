@@ -1,0 +1,20 @@
+# 13 · Fine-Tuning
+
+Adapting models to tasks; everything runs on CPU with tiny models and tiny datasets.
+
+## Environment
+
+`requirements.in` lists what the lessons import directly; `requirements.txt` is the full lock with `uv pip compile --exclude-newer 2026-05-28T16:43:02Z`, so every version is one that was published before the module's first lesson.
+
+```bash
+cd course/13-fine-tuning
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -r requirements.txt
+pytest -q
+```
+
+## Lessons
+
+| # | Lesson | Existed since |
+|---|---|---|
+| 01 | [Fine-tune, prompt or RAG?](01-finetune-or-not/) | ULMFiT (Jan 2018), BERT (Oct 2018) |
