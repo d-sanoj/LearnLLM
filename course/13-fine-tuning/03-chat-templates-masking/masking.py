@@ -37,3 +37,17 @@ def build_example(tok: ChatTokenizer, messages: list[Message]) -> dict[str, list
             raise ValueError("chat template is not prefix-stable; cannot locate assistant span")
         labels[len(prefix) : len(upto)] = input_ids[len(prefix) : len(upto)]
     return {"input_ids": input_ids, "labels": labels}
+
+
+class CharChatTokenizer:
+    """Tiny ChatML-style tokenizer: one token per character. For tests and demos."""
+
+    def apply_chat_template(self, conversation: list[Message], **kwargs: Any) -> str:
+        text = "".join(f"<{m['role']}>{m['content']}</s>\n" for m in conversation)
+        return text + ("<assistant>" if kwargs.get("add_generation_prompt") else "")
+
+    def __call__(self, text: str, **kwargs: Any) -> dict[str, list[int]]:
+        return {"input_ids": [ord(c) for c in text]}
+
+    def decode(self, ids: list[int]) -> str:
+        return "".join(chr(i) for i in ids)
