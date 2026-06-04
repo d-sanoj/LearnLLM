@@ -19,3 +19,4 @@ pytest -q
 |---|---|---|
 | 01 | [Fine-tune, prompt or RAG?](01-finetune-or-not/) | ULMFiT (Jan 2018), BERT (Oct 2018) |
 | 02 | [Dataset design for SFT](02-sft-dataset-design/) | Self-Instruct (Dec 2022), Alpaca (Mar 2023) |
+| 03 | [Chat templates and loss masking](03-chat-templates-masking/) | Chat templates in transformers (Oct 2023) |
