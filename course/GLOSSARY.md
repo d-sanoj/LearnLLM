@@ -8,6 +8,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | A/B test | Comparing variants on randomly split traffic | [12.08](12-evaluation-observability/08-online-feedback-drift/) |
 | Acceptance criteria | Conditions a story must satisfy, ideally as Given/When/Then scenarios | [01.02](01-sdlc-planning/02-requirements-user-stories/) |
 | ACL | Access control list: who may see a document | [10.03](10-rag/03-cleaning-metadata/) |
+| AdamW | Adam optimiser with decoupled weight decay | [13.04](13-fine-tuning/04-training-loop-mechanics/) |
 | Adapter | An implementation of a port for a specific technology | [04.06](04-architecture-mvc/06-ports-adapters-clean/) |
 | ADR | Architecture Decision Record: a short document capturing one decision and its context | [01.04](01-sdlc-planning/04-design-docs-adrs/) |
 | Agent | A system where the model chooses its next actions in a loop | [11.01](11-agents/01-what-is-an-agent/) |
@@ -86,6 +87,8 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Fixture | A function that provides setup (and teardown) to tests by name | [03.05](03-code-quality/05-pytest-fundamentals/) |
 | Generator | A function that yields values lazily, one at a time | [02.06](02-python-for-ai/06-data-streaming/) |
 | Golden set | A curated list of inputs with expected outputs used for evaluation | [06.08](06-prompt-engineering/08-prompt-regression-tests/) |
+| Gradient accumulation | Summing gradients over micro-batches before an optimiser step | [13.04](13-fine-tuning/04-training-loop-mechanics/) |
+| Gradient clipping | Limiting the gradient norm to stabilise training | [13.04](13-fine-tuning/04-training-loop-mechanics/) |
 | Gradient descent | Updating parameters a small step against the gradient of the loss | [05.04](05-llm-fundamentals/04-neural-net-numpy/) |
 | GraphRAG | RAG over an extracted knowledge graph and community summaries | [10.16](10-rag/16-advanced-rag/) |
 | Grounding | Constraining answers to provided evidence | [10.12](10-rag/12-prompt-assembly-citations/) |
@@ -260,4 +263,5 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Unit of Work | A pattern that groups changes into one all-or-nothing transaction | [04.04](04-architecture-mvc/04-repository-unit-of-work/) |
 | User story | A one-sentence statement of who wants what and why | [01.02](01-sdlc-planning/02-requirements-user-stories/) |
 | Value object | An immutable domain object defined by its values | [04.07](04-architecture-mvc/07-domain-modeling/) |
+| Warmup | Gradually increasing the learning rate at the start of training | [13.04](13-fine-tuning/04-training-loop-mechanics/) |
 | Workflow | LLM calls and tools composed along predefined code paths | [11.01](11-agents/01-what-is-an-agent/) |
