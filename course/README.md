@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **128 of 243 lessons**.
+Progress: **129 of 243 lessons**.
 
 ## Modules
 
@@ -21,7 +21,7 @@ Progress: **128 of 243 lessons**.
 | 10 | [Retrieval-Augmented Generation](10-rag/) | 17 / 17 |
 | 11 | [Agents & Tool Calling](11-agents/) | 12 / 12 |
 | 12 | [Evaluation & Observability](12-evaluation-observability/) | 8 / 8 |
-| 13 | [Fine-Tuning](13-fine-tuning/) | 4 / 10 |
+| 13 | [Fine-Tuning](13-fine-tuning/) | 5 / 10 |
 | 14 | LoRA, QLoRA & PEFT | 0 / 9 |
 | 15 | Image Generation | 0 / 9 |
 | 16 | AuthN/AuthZ: OAuth2, OIDC & JWT | 0 / 10 |
@@ -258,3 +258,4 @@ Adapting models to tasks; everything runs on CPU with tiny models and tiny datas
 | 02 | [Dataset design for SFT](13-fine-tuning/02-sft-dataset-design/) | Self-Instruct (Dec 2022), Alpaca (Mar 2023) |
 | 03 | [Chat templates and loss masking](13-fine-tuning/03-chat-templates-masking/) | Chat templates in transformers (Oct 2023) |
 | 04 | [Training loop mechanics](13-fine-tuning/04-training-loop-mechanics/) | AdamW (Nov 2017), mixed precision (Oct 2017) |
+| 05 | [Fine-tune a text classifier](13-fine-tuning/05-finetune-encoder-classifier/) | DistilBERT (Oct 2019) |

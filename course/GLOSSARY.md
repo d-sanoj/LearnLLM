@@ -38,6 +38,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Checkpoint | Saved model weights plus the config needed to reload them | [05.10](05-llm-fundamentals/10-tiny-gpt-training/) |
 | Chinchilla rule | Compute-optimal training uses about 20 tokens per parameter | [05.14](05-llm-fundamentals/14-scaling-laws-memory/) |
 | Chunk | A piece of a document indexed and retrieved as a unit | [10.01](10-rag/01-rag-overview/) |
+| Classification head | A small layer on top of an encoder that outputs label scores | [13.05](13-fine-tuning/05-finetune-encoder-classifier/) |
 | Cohen's kappa | Agreement between raters corrected for chance | [12.04](12-evaluation-observability/04-llm-as-judge/) |
 | Collection | A named set of vectors sharing one distance metric | [09.04](09-embeddings-vectordb/04-chroma-basics/) |
 | Composition root | The single place where the object graph is assembled | [04.05](04-architecture-mvc/05-dependency-injection/) |
@@ -68,6 +69,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Distributional hypothesis | Words in similar contexts tend to have similar meanings | [05.03](05-llm-fundamentals/03-embeddings-intro/) |
 | DPO | Direct Preference Optimization: tuning on preference pairs without RL | [05.15](05-llm-fundamentals/15-base-to-assistant/) |
 | Embedding | A dense vector representing a token, sentence or item so that similar things are close | [05.03](05-llm-fundamentals/03-embeddings-intro/) |
+| Encoder | A transformer that maps text to contextual vectors (BERT-style) | [13.05](13-fine-tuning/05-finetune-encoder-classifier/) |
 | Entity | A domain object with a persistent identity | [04.07](04-architecture-mvc/07-domain-modeling/) |
 | Error budget | The amount of unreliability an SLO allows | [01.03](01-sdlc-planning/03-nfr-slos/) |
 | ETag | A version identifier for a response, used for conditional requests | [08.01](08-fastapi/01-rest-http-basics/) |
@@ -256,6 +258,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Tool registry | The lookup and execution layer for tools | [11.02](11-agents/02-tool-schemas-registry/) |
 | Tool spec | Name, description and argument schema shown to the model | [11.02](11-agents/02-tool-schemas-registry/) |
 | Trace | A structured log of every step for debugging and evaluation | [11.03](11-agents/03-agent-loop/) |
+| Trainer | Hugging Face's high-level training loop | [13.05](13-fine-tuning/05-finetune-encoder-classifier/) |
 | TTFT | Time to first token: delay before the first piece of a streamed answer | [07.03](07-llm-apis/03-streaming-sse/) |
 | Twelve-Factor App | A 2011 methodology for building portable, deployable services | [03.02](03-code-quality/02-enterprise-folder-structure/) |
 | Twelve-Factor config | Keeping per-deployment settings in environment variables | [03.08](03-code-quality/08-configuration-management/) |
