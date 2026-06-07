@@ -184,6 +184,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Prompt chaining | Feeding one LLM call's output into the next | [11.08](11-agents/08-workflow-patterns/) |
 | Prompt injection | Input text that tries to override a model's instructions | [06.07](06-prompt-engineering/07-prompt-injection/) |
 | Prompt registry | A store that loads prompts by name and version | [06.05](06-prompt-engineering/05-prompt-templates/) |
+| Prompt-completion format | Training rows split into an input prompt and a target completion | [13.06](13-fine-tuning/06-sft-small-llm/) |
 | Property-based test | A test asserting a rule over many generated inputs | [03.07](03-code-quality/07-property-based-testing/) |
 | Protocol | A structural interface: any class with matching methods satisfies it | [02.02](02-python-for-ai/02-typing-protocols/) |
 | Provider abstraction | One internal interface hiding differences between model vendors | [07.08](07-llm-apis/08-provider-abstraction/) |
@@ -227,6 +228,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Sentence embedding | A fixed-size vector representing the meaning of a whole text | [09.01](09-embeddings-vectordb/01-sentence-embeddings/) |
 | Session | SQLAlchemy's unit of work and transaction scope | [08.08](08-fastapi/08-sqlalchemy-persistence/) |
 | SFT | Supervised fine-tuning on example input/output pairs | [05.15](05-llm-fundamentals/15-base-to-assistant/) |
+| SFTTrainer | TRL's trainer for supervised fine-tuning of language models | [13.06](13-fine-tuning/06-sft-small-llm/) |
 | Shrinking | Reducing a failing generated input to the smallest example | [03.07](03-code-quality/07-property-based-testing/) |
 | Silhouette score | A cluster quality measure from −1 to 1 | [09.07](09-embeddings-vectordb/07-embedding-visualization/) |
 | Similarity threshold | A minimum score below which results are dropped | [10.07](10-rag/07-dense-retrieval-mmr/) |

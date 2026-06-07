@@ -30,3 +30,21 @@ With prompt–completion data, loss is computed on the completion only by defaul
 
 1. Train on `messages` format instead and compare the loss masking behaviour.
 2. Lower the learning rate to 1e-5. How many steps until the style appears?
+
+## Run it
+
+```bash
+cd course/13-fine-tuning
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -r requirements.txt   # once per module
+cd 06-sft-small-llm
+python sft_train.py
+pytest -q
+```
+
+## Existed since
+
+Everything used in this lesson was publicly available before the commit date:
+
+- TRL (2020), SmolLM2 (Nov 2024)
+- Care: trl 1.0 released Mar 30 2026: pin by day and verify API.
