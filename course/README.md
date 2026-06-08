@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **130 of 243 lessons**.
+Progress: **131 of 243 lessons**.
 
 ## Modules
 
@@ -21,7 +21,7 @@ Progress: **130 of 243 lessons**.
 | 10 | [Retrieval-Augmented Generation](10-rag/) | 17 / 17 |
 | 11 | [Agents & Tool Calling](11-agents/) | 12 / 12 |
 | 12 | [Evaluation & Observability](12-evaluation-observability/) | 8 / 8 |
-| 13 | [Fine-Tuning](13-fine-tuning/) | 6 / 10 |
+| 13 | [Fine-Tuning](13-fine-tuning/) | 7 / 10 |
 | 14 | LoRA, QLoRA & PEFT | 0 / 9 |
 | 15 | Image Generation | 0 / 9 |
 | 16 | AuthN/AuthZ: OAuth2, OIDC & JWT | 0 / 10 |
@@ -260,3 +260,4 @@ Adapting models to tasks; everything runs on CPU with tiny models and tiny datas
 | 04 | [Training loop mechanics](13-fine-tuning/04-training-loop-mechanics/) | AdamW (Nov 2017), mixed precision (Oct 2017) |
 | 05 | [Fine-tune a text classifier](13-fine-tuning/05-finetune-encoder-classifier/) | DistilBERT (Oct 2019) |
 | 06 | [SFT of a small causal LM with TRL](13-fine-tuning/06-sft-small-llm/) | TRL (2020), SmolLM2 (Nov 2024) |
+| 07 | [Hyperparameters, overfitting and forgetting](13-fine-tuning/07-overfitting-forgetting/) | Elastic Weight Consolidation (Dec 2016) |

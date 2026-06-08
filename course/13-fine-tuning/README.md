@@ -23,3 +23,4 @@ pytest -q
 | 04 | [Training loop mechanics](04-training-loop-mechanics/) | AdamW (Nov 2017), mixed precision (Oct 2017) |
 | 05 | [Fine-tune a text classifier](05-finetune-encoder-classifier/) | DistilBERT (Oct 2019) |
 | 06 | [SFT of a small causal LM with TRL](06-sft-small-llm/) | TRL (2020), SmolLM2 (Nov 2024) |
+| 07 | [Hyperparameters, overfitting and forgetting](07-overfitting-forgetting/) | Elastic Weight Consolidation (Dec 2016) |

@@ -22,3 +22,14 @@ def test_fine_tuning_on_b_forgets_a(base) -> None:  # type: ignore[no-untyped-de
     high = [r.probe_a for r in runs if r.lr == 1e-2]
     assert max(high) > 5 * before
     assert sum(high) / len(high) > sum(low) / len(low)
+
+
+def test_selection_respects_forgetting_budget() -> None:
+    runs = [
+        Run(1e-3, 100, 0.1, 0.30, 0.05),
+        Run(1e-2, 100, 0.01, 0.10, 0.50),
+        Run(1e-2, 50, 0.05, 0.2, 0.2),
+    ]
+    chosen = select(runs, max_probe_a=0.25)
+    assert chosen is not None and chosen.val_b == 0.2
+    assert select(runs, max_probe_a=0.01) is None

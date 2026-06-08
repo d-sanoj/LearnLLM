@@ -31,6 +31,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Break-even | The volume at which an up-front cost is repaid by savings | [13.01](13-fine-tuning/01-finetune-or-not/) |
 | Broadcasting | NumPy's rule for combining arrays of different shapes | [02.05](02-python-for-ai/05-numpy-vectors/) |
 | Budget guard | A check that blocks calls once a spending limit would be exceeded | [07.07](07-llm-apis/07-token-cost-accounting/) |
+| Catastrophic forgetting | Losing earlier abilities after training on a new task | [13.07](13-fine-tuning/07-overfitting-forgetting/) |
 | Causal mask | A mask preventing each position from attending to later positions | [05.08](05-llm-fundamentals/08-multihead-masking-positions/) |
 | Chain-of-thought | Prompting a model to write intermediate reasoning before its answer | [06.03](06-prompt-engineering/03-reasoning-prompts/) |
 | Chat Completions API | The HTTP API shape of role-tagged messages in, one assistant message out | [07.01](07-llm-apis/01-api-anatomy/) |
@@ -68,6 +69,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Distillation | Training a smaller model to imitate a larger one | [13.01](13-fine-tuning/01-finetune-or-not/) |
 | Distributional hypothesis | Words in similar contexts tend to have similar meanings | [05.03](05-llm-fundamentals/03-embeddings-intro/) |
 | DPO | Direct Preference Optimization: tuning on preference pairs without RL | [05.15](05-llm-fundamentals/15-base-to-assistant/) |
+| Early stopping | Stopping training when validation loss stops improving | [13.07](13-fine-tuning/07-overfitting-forgetting/) |
 | Embedding | A dense vector representing a token, sentence or item so that similar things are close | [05.03](05-llm-fundamentals/03-embeddings-intro/) |
 | Encoder | A transformer that maps text to contextual vectors (BERT-style) | [13.05](13-fine-tuning/05-finetune-encoder-classifier/) |
 | Entity | A domain object with a persistent identity | [04.07](04-architecture-mvc/07-domain-modeling/) |
@@ -178,6 +180,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Position bias | A judge favouring an answer because of its order | [12.04](12-evaluation-observability/04-llm-as-judge/) |
 | pre-commit | A framework that runs checks on staged files before each Git commit | [03.10](03-code-quality/10-quality-gate-precommit/) |
 | Precision@k | Fraction of the top k results that are relevant | [10.14](10-rag/14-rag-eval-retrieval/) |
+| Probe set | A fixed evaluation set for capabilities you want to keep | [13.07](13-fine-tuning/07-overfitting-forgetting/) |
 | Problem Details | RFC 9457's standard JSON format for HTTP API errors | [08.10](08-fastapi/10-errors-middleware/) |
 | Product quantisation | Compressing vectors into short codes of sub-vector centroids | [09.03](09-embeddings-vectordb/03-ann-hnsw-faiss/) |
 | Prompt caching | Provider-side reuse of computation for a repeated prompt prefix | [07.09](07-llm-apis/09-llm-caching/) |
