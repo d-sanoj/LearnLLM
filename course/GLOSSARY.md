@@ -165,6 +165,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | ORM | Object-relational mapper: maps classes to database tables | [08.08](08-fastapi/08-sqlalchemy-persistence/) |
 | Overfitting | Fitting training data so closely that performance on new data gets worse | [05.10](05-llm-fundamentals/10-tiny-gpt-training/) |
 | Overlap | Text shared between neighbouring chunks | [10.04](10-rag/04-chunking-fixed/) |
+| Paired comparison | Comparing two systems case by case on the same inputs | [13.08](13-fine-tuning/08-evaluating-finetuned/) |
 | Pairwise comparison | Judging which of two answers is better | [12.04](12-evaluation-observability/04-llm-as-judge/) |
 | Parametrize | Running one test function over several sets of inputs | [03.05](03-code-quality/05-pytest-fundamentals/) |
 | Path traversal | Escaping an allowed directory with paths like ../../etc | [11.04](11-agents/04-safe-tool-execution/) |
@@ -232,7 +233,9 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Session | SQLAlchemy's unit of work and transaction scope | [08.08](08-fastapi/08-sqlalchemy-persistence/) |
 | SFT | Supervised fine-tuning on example input/output pairs | [05.15](05-llm-fundamentals/15-base-to-assistant/) |
 | SFTTrainer | TRL's trainer for supervised fine-tuning of language models | [13.06](13-fine-tuning/06-sft-small-llm/) |
+| Ship rule | A pre-agreed criterion for releasing a model | [13.08](13-fine-tuning/08-evaluating-finetuned/) |
 | Shrinking | Reducing a failing generated input to the smallest example | [03.07](03-code-quality/07-property-based-testing/) |
+| Sign test | A non-parametric test on the counts of wins and losses | [13.08](13-fine-tuning/08-evaluating-finetuned/) |
 | Silhouette score | A cluster quality measure from −1 to 1 | [09.07](09-embeddings-vectordb/07-embedding-visualization/) |
 | Similarity threshold | A minimum score below which results are dropped | [10.07](10-rag/07-dense-retrieval-mmr/) |
 | Slice | A subset of results grouped by a tag or attribute | [12.02](12-evaluation-observability/02-golden-datasets-harness/) |
