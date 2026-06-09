@@ -85,3 +85,19 @@ def train(steps: int = 50, beta: float = 0.1, lr: float = 0.5) -> tuple[list[flo
         losses.append(loss.item())
     _, margin = dpo_loss(*batch_terms(policy, ref), beta=beta)
     return losses, float((margin0 > 0).float().mean()), float((margin > 0).float().mean())
+
+
+def dry_run_config(output_dir: str) -> Any:
+    """Build (but do not run) a TRL DPO configuration to inspect its knobs."""
+    from trl import DPOConfig
+
+    return DPOConfig(
+        output_dir=output_dir,
+        beta=0.1,
+        loss_type=["sigmoid"],
+        learning_rate=5e-7,
+        per_device_train_batch_size=2,
+        max_length=512,
+        report_to=[],
+        use_cpu=True,
+    )
