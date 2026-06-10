@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **133 of 243 lessons**.
+Progress: **134 of 243 lessons**.
 
 ## Modules
 
@@ -21,7 +21,7 @@ Progress: **133 of 243 lessons**.
 | 10 | [Retrieval-Augmented Generation](10-rag/) | 17 / 17 |
 | 11 | [Agents & Tool Calling](11-agents/) | 12 / 12 |
 | 12 | [Evaluation & Observability](12-evaluation-observability/) | 8 / 8 |
-| 13 | [Fine-Tuning](13-fine-tuning/) | 9 / 10 |
+| 13 | [Fine-Tuning](13-fine-tuning/) | 10 / 10 |
 | 14 | LoRA, QLoRA & PEFT | 0 / 9 |
 | 15 | Image Generation | 0 / 9 |
 | 16 | AuthN/AuthZ: OAuth2, OIDC & JWT | 0 / 10 |
@@ -263,3 +263,4 @@ Adapting models to tasks; everything runs on CPU with tiny models and tiny datas
 | 07 | [Hyperparameters, overfitting and forgetting](13-fine-tuning/07-overfitting-forgetting/) | Elastic Weight Consolidation (Dec 2016) |
 | 08 | [Evaluating a fine-tuned model](13-fine-tuning/08-evaluating-finetuned/) | Evaluation practice |
 | 09 | [Preference tuning and DPO](13-fine-tuning/09-preference-dpo/) | DPO (May 2023) |
+| 10 | [Managed fine-tuning APIs and data formats](13-fine-tuning/10-managed-finetuning-formats/) | OpenAI fine-tuning for gpt-3.5-turbo (Aug 2023) |

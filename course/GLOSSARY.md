@@ -136,6 +136,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Long-term memory | Facts stored outside the prompt and retrieved when relevant | [11.06](11-agents/06-agent-memory/) |
 | Loss masking | Excluding some tokens (labels = -100) from the training loss | [13.03](13-fine-tuning/03-chat-templates-masking/) |
 | Lost in the middle | Models' weaker use of information placed mid-context | [10.12](10-rag/12-prompt-assembly-citations/) |
+| Managed fine-tuning | Training a private model variant through a provider's API | [13.10](13-fine-tuning/10-managed-finetuning-formats/) |
 | Manifest | A record of what was indexed, with hashes, for incremental updates | [10.06](10-rag/06-ingestion-pipeline/) |
 | MCP | Model Context Protocol: an open standard connecting AI apps to tools and data | [11.09](11-agents/09-mcp-concepts/) |
 | MCP host | The application that runs MCP clients and talks to the model | [11.09](11-agents/09-mcp-concepts/) |
@@ -269,6 +270,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Tool spec | Name, description and argument schema shown to the model | [11.02](11-agents/02-tool-schemas-registry/) |
 | Trace | A structured log of every step for debugging and evaluation | [11.03](11-agents/03-agent-loop/) |
 | Trainer | Hugging Face's high-level training loop | [13.05](13-fine-tuning/05-finetune-encoder-classifier/) |
+| Training tokens | Tokens processed per epoch; the unit of fine-tuning cost | [13.10](13-fine-tuning/10-managed-finetuning-formats/) |
 | TTFT | Time to first token: delay before the first piece of a streamed answer | [07.03](07-llm-apis/03-streaming-sse/) |
 | Twelve-Factor App | A 2011 methodology for building portable, deployable services | [03.02](03-code-quality/02-enterprise-folder-structure/) |
 | Twelve-Factor config | Keeping per-deployment settings in environment variables | [03.08](03-code-quality/08-configuration-management/) |
