@@ -15,3 +15,30 @@ The classic RLHF pipeline trains a reward model on preferences and then optimise
 - `β` (often 0.1) controls how far the policy may drift from the reference.
 - The bracket is the **implicit reward margin**; accuracy is the share of pairs with a positive margin.
 - Sequence log-probabilities are sums of token log-probs over the *response* tokens only.
+
+Variants (IPO, KTO, ORPO, SimPO) change the loss or remove the reference model; TRL implements many behind `loss_type`.
+
+## Code
+
+`dpo_demo.py` implements sequence log-probabilities from logits with a response mask, the DPO loss and reward accuracy in PyTorch, and trains a tiny policy (a bigram language model over a toy vocabulary) for a few steps to prefer polite answers. It also builds a TRL `DPOConfig` in **dry-run** form (constructed and inspected, not trained) so you can see the real knobs. Tests check the loss against a hand computation, that the loss is log 2 when policy equals reference, that training raises reward accuracy, and the config values.
+
+## Exercises
+
+1. Implement the IPO loss variant and compare its behaviour with large margins.
+2. Run TRL's `DPOTrainer` on SmolLM2-135M-Instruct with 20 preference pairs.
+
+## Run it
+
+```bash
+cd course/13-fine-tuning
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -r requirements.txt   # once per module
+cd 09-preference-dpo
+pytest -q
+```
+
+## Existed since
+
+Everything used in this lesson was publicly available before the commit date:
+
+- DPO (May 2023)

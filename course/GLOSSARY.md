@@ -181,6 +181,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Position bias | A judge favouring an answer because of its order | [12.04](12-evaluation-observability/04-llm-as-judge/) |
 | pre-commit | A framework that runs checks on staged files before each Git commit | [03.10](03-code-quality/10-quality-gate-precommit/) |
 | Precision@k | Fraction of the top k results that are relevant | [10.14](10-rag/14-rag-eval-retrieval/) |
+| Preference data | Prompts with a chosen and a rejected response | [13.09](13-fine-tuning/09-preference-dpo/) |
 | Probe set | A fixed evaluation set for capabilities you want to keep | [13.07](13-fine-tuning/07-overfitting-forgetting/) |
 | Problem Details | RFC 9457's standard JSON format for HTTP API errors | [08.10](08-fastapi/10-errors-middleware/) |
 | Product quantisation | Compressing vectors into short codes of sub-vector centroids | [09.03](09-embeddings-vectordb/03-ann-hnsw-faiss/) |
@@ -203,6 +204,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Recall@k | Fraction of the true top-k neighbours an approximate search returns | [09.02](09-embeddings-vectordb/02-similarity-nearest-neighbors/) |
 | Recency decay | Down-weighting older memories over time | [11.06](11-agents/06-agent-memory/) |
 | Recursive splitter | Splits with progressively finer separators until pieces fit | [10.05](10-rag/05-chunking-structure/) |
+| Reference model | A frozen copy the policy is regularised against | [13.09](13-fine-tuning/09-preference-dpo/) |
 | Reflection | A critique-and-revise step on the model's own output | [11.07](11-agents/07-reflection-guardrails/) |
 | Refusal | A model declining to answer, reported separately from content | [07.05](07-llm-apis/05-structured-outputs-api/) |
 | Regression gate | A check that blocks a change if quality gets worse | [06.08](06-prompt-engineering/08-prompt-regression-tests/) |

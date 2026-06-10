@@ -25,3 +25,4 @@ pytest -q
 | 06 | [SFT of a small causal LM with TRL](06-sft-small-llm/) | TRL (2020), SmolLM2 (Nov 2024) |
 | 07 | [Hyperparameters, overfitting and forgetting](07-overfitting-forgetting/) | Elastic Weight Consolidation (Dec 2016) |
 | 08 | [Evaluating a fine-tuned model](08-evaluating-finetuned/) | Evaluation practice |
+| 09 | [Preference tuning and DPO](09-preference-dpo/) | DPO (May 2023) |
