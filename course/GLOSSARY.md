@@ -162,6 +162,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Offline eval | Evaluation on curated data before release | [12.01](12-evaluation-observability/01-why-eval-hard/) |
 | Online eval | Evaluation on live traffic and feedback | [12.01](12-evaluation-observability/01-why-eval-hard/) |
 | OpenAPI | A standard, machine-readable description of an HTTP API | [08.02](08-fastapi/02-fastapi-hello/) |
+| Optimiser state | Extra per-parameter values an optimiser keeps (Adam keeps two) | [14.01](14-lora-peft/01-why-peft/) |
 | Orchestrator-workers | A coordinator delegating dynamically created sub-tasks | [11.08](11-agents/08-workflow-patterns/) |
 | ORM | Object-relational mapper: maps classes to database tables | [08.08](08-fastapi/08-sqlalchemy-persistence/) |
 | Overfitting | Fitting training data so closely that performance on new data gets worse | [05.10](05-llm-fundamentals/10-tiny-gpt-training/) |
@@ -173,6 +174,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Pattern matching | The `match` statement, selecting code by the shape of a value | [02.01](02-python-for-ai/01-modern-python/) |
 | Payload | JSON metadata attached to a Qdrant point | [09.05](09-embeddings-vectordb/05-qdrant-pgvector/) |
 | PCA | Linear projection onto directions of maximum variance | [09.07](09-embeddings-vectordb/07-embedding-visualization/) |
+| PEFT | Parameter-efficient fine-tuning: training a small set of parameters | [14.01](14-lora-peft/01-why-peft/) |
 | Perplexity | exp(average negative log-likelihood per token); lower is better | [05.01](05-llm-fundamentals/01-language-models-ngram/) |
 | pgvector | A PostgreSQL extension that adds vector columns and indexes | [09.05](09-embeddings-vectordb/05-qdrant-pgvector/) |
 | Pin | An exact dependency version (`name==1.2.3`) so results are reproducible | [00.02](00-orientation/02-dev-environment/) |

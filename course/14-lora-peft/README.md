@@ -1,0 +1,20 @@
+# 14 · LoRA, QLoRA & PEFT
+
+Parameter-efficient tuning; QLoRA is explained and dry-run because 4-bit training needs a GPU.
+
+## Environment
+
+`requirements.in` lists what the lessons import directly; `requirements.txt` is the full lock with `uv pip compile --exclude-newer 2026-06-09T14:54:01Z`, so every version is one that was published before the module's first lesson.
+
+```bash
+cd course/14-lora-peft
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -r requirements.txt
+pytest -q
+```
+
+## Lessons
+
+| # | Lesson | Existed since |
+|---|---|---|
+| 01 | [Why parameter-efficient tuning](01-why-peft/) | Adapters (Houlsby et al., Feb 2019) |
