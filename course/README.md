@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **136 of 243 lessons**.
+Progress: **137 of 243 lessons**.
 
 ## Modules
 
@@ -22,7 +22,7 @@ Progress: **136 of 243 lessons**.
 | 11 | [Agents & Tool Calling](11-agents/) | 12 / 12 |
 | 12 | [Evaluation & Observability](12-evaluation-observability/) | 8 / 8 |
 | 13 | [Fine-Tuning](13-fine-tuning/) | 10 / 10 |
-| 14 | [LoRA, QLoRA & PEFT](14-lora-peft/) | 2 / 9 |
+| 14 | [LoRA, QLoRA & PEFT](14-lora-peft/) | 3 / 9 |
 | 15 | Image Generation | 0 / 9 |
 | 16 | AuthN/AuthZ: OAuth2, OIDC & JWT | 0 / 10 |
 | 17 | Microservices: Plan, Build, Test, Ship | 0 / 18 |
@@ -273,3 +273,4 @@ Parameter-efficient tuning; QLoRA is explained and dry-run because 4-bit trainin
 |---|---|---|
 | 01 | [Why parameter-efficient tuning](14-lora-peft/01-why-peft/) | Adapters (Houlsby et al., Feb 2019) |
 | 02 | [LoRA from scratch](14-lora-peft/02-lora-from-scratch/) | LoRA (Jun 17 2021) |
+| 03 | [LoRA with Hugging Face PEFT](14-lora-peft/03-lora-with-peft/) | PEFT library (Jan 2023) |

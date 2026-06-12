@@ -177,6 +177,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Payload | JSON metadata attached to a Qdrant point | [09.05](09-embeddings-vectordb/05-qdrant-pgvector/) |
 | PCA | Linear projection onto directions of maximum variance | [09.07](09-embeddings-vectordb/07-embedding-visualization/) |
 | PEFT | Parameter-efficient fine-tuning: training a small set of parameters | [14.01](14-lora-peft/01-why-peft/) |
+| PeftModel | A base model wrapped with parameter-efficient adapters | [14.03](14-lora-peft/03-lora-with-peft/) |
 | Perplexity | exp(average negative log-likelihood per token); lower is better | [05.01](05-llm-fundamentals/01-language-models-ngram/) |
 | pgvector | A PostgreSQL extension that adds vector columns and indexes | [09.05](09-embeddings-vectordb/05-qdrant-pgvector/) |
 | Pin | An exact dependency version (`name==1.2.3`) so results are reproducible | [00.02](00-orientation/02-dev-environment/) |
@@ -262,6 +263,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Structured output | Model output constrained or validated against a schema | [06.04](06-prompt-engineering/04-structured-prompting/) |
 | System prompt | Instructions that frame a whole conversation with a chat model | [06.01](06-prompt-engineering/01-prompt-anatomy/) |
 | t-SNE | Non-linear projection that preserves local neighbourhoods | [09.07](09-embeddings-vectordb/07-embedding-visualization/) |
+| Target modules | The layers that receive LoRA adapters | [14.03](14-lora-peft/03-lora-with-peft/) |
 | Task success rate | Share of scenarios an agent completes correctly | [11.12](11-agents/12-helpdesk-agent/) |
 | Temperature | A divisor applied to logits that controls randomness when sampling | [05.11](05-llm-fundamentals/11-sampling-decoding/) |
 | Tensor | An n-dimensional array, the core data type of PyTorch | [05.06](05-llm-fundamentals/06-pytorch-essentials/) |

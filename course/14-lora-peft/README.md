@@ -19,3 +19,4 @@ pytest -q
 |---|---|---|
 | 01 | [Why parameter-efficient tuning](01-why-peft/) | Adapters (Houlsby et al., Feb 2019) |
 | 02 | [LoRA from scratch](02-lora-from-scratch/) | LoRA (Jun 17 2021) |
+| 03 | [LoRA with Hugging Face PEFT](03-lora-with-peft/) | PEFT library (Jan 2023) |
