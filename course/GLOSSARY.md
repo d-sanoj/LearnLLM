@@ -134,6 +134,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Lock file | A fully resolved list of every direct and transitive dependency | [00.02](00-orientation/02-dev-environment/) |
 | Logit | A raw, unnormalised score output by a model before softmax | [05.05](05-llm-fundamentals/05-softmax-crossentropy/) |
 | Long-term memory | Facts stored outside the prompt and retrieved when relevant | [11.06](11-agents/06-agent-memory/) |
+| LoRA | Low-rank adaptation: learning a weight update as a product of thin matrices | [14.02](14-lora-peft/02-lora-from-scratch/) |
 | Loss masking | Excluding some tokens (labels = -100) from the training loss | [13.03](13-fine-tuning/03-chat-templates-masking/) |
 | Lost in the middle | Models' weaker use of information placed mid-context | [10.12](10-rag/12-prompt-assembly-citations/) |
 | Managed fine-tuning | Training a private model variant through a provider's API | [13.10](13-fine-tuning/10-managed-finetuning-formats/) |
@@ -141,6 +142,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | MCP | Model Context Protocol: an open standard connecting AI apps to tools and data | [11.09](11-agents/09-mcp-concepts/) |
 | MCP host | The application that runs MCP clients and talks to the model | [11.09](11-agents/09-mcp-concepts/) |
 | Mean pooling | Averaging token vectors (ignoring padding) into one vector | [09.01](09-embeddings-vectordb/01-sentence-embeddings/) |
+| Merging | Folding the adapter into the base weights for inference | [14.02](14-lora-peft/02-lora-from-scratch/) |
 | Metadata filter | A structured condition applied alongside vector similarity | [09.04](09-embeddings-vectordb/04-chroma-basics/) |
 | Middleware | Code that wraps every request and response | [08.10](08-fastapi/10-errors-middleware/) |
 | Migration | A versioned script that changes a database schema up or down | [08.09](08-fastapi/09-alembic-migrations/) |
@@ -203,6 +205,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Query expansion | Generating alternative phrasings to widen retrieval | [10.10](10-rag/10-query-transformation/) |
 | Query, key, value | The three projections each token makes for attention | [05.07](05-llm-fundamentals/07-attention-from-scratch/) |
 | RAG | Retrieval-augmented generation: answering from retrieved documents | [10.01](10-rag/01-rag-overview/) |
+| Rank (r) | The inner dimension of the LoRA matrices | [14.02](14-lora-peft/02-lora-from-scratch/) |
 | ReAct | Prompting pattern interleaving reasoning, actions and observations | [11.01](11-agents/01-what-is-an-agent/) |
 | Recall@k | Fraction of the true top-k neighbours an approximate search returns | [09.02](09-embeddings-vectordb/02-similarity-nearest-neighbors/) |
 | Recency decay | Down-weighting older memories over time | [11.06](11-agents/06-agent-memory/) |
