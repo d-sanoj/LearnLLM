@@ -47,3 +47,42 @@ def generate(model: Any, tok: Any, question: str) -> str:
     with torch.no_grad():
         out = model.generate(**ids, max_new_tokens=10, do_sample=False)
     return str(tok.decode(out[0][ids["input_ids"].shape[1] :], skip_special_tokens=True))
+
+
+def train(steps: int = 12, lr: float = 1e-3, seed: int = 0) -> tuple[list[float], str, str, Any]:
+    from peft import LoraConfig, get_peft_model
+    from transformers import AutoModelForCausalLM, AutoTokenizer
+
+    torch.manual_seed(seed)
+    tok = AutoTokenizer.from_pretrained(MODEL)
+    base = AutoModelForCausalLM.from_pretrained(MODEL, dtype=torch.float32)
+    before = generate(base, tok, "How do I bake bread?")
+    model = get_peft_model(
+        base,
+        LoraConfig(
+            r=16,
+            lora_alpha=32,
+            lora_dropout=0.0,
+            target_modules="all-linear",
+            task_type="CAUSAL_LM",
+        ),
+    )
+    opt = torch.optim.AdamW([p for p in model.parameters() if p.requires_grad], lr=lr)
+    batch = build_batch(tok, PAIRS)
+    losses = []
+    model.train()
+    for _ in range(steps):
+        loss = model(**batch).loss
+        opt.zero_grad()
+        loss.backward()
+        opt.step()
+        losses.append(float(loss))
+    return losses, before, generate(model, tok, "How do I bake bread?"), model
+
+
+if __name__ == "__main__":
+    losses, before, after, _ = train()
+    Path(__file__).with_name("loss_curve.json").write_text(
+        json.dumps([round(x, 4) for x in losses])
+    )
+    print(f"loss {losses[0]:.2f} -> {losses[-1]:.2f}\nbefore: {before}\nafter:  {after}")

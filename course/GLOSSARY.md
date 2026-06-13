@@ -10,6 +10,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | ACL | Access control list: who may see a document | [10.03](10-rag/03-cleaning-metadata/) |
 | AdamW | Adam optimiser with decoupled weight decay | [13.04](13-fine-tuning/04-training-loop-mechanics/) |
 | Adapter | An implementation of a port for a specific technology | [04.06](04-architecture-mvc/06-ports-adapters-clean/) |
+| Adapter checkpoint | The saved LoRA weights and config, without the base model | [14.04](14-lora-peft/04-train-lora-cpu/) |
 | ADR | Architecture Decision Record: a short document capturing one decision and its context | [01.04](01-sdlc-planning/04-design-docs-adrs/) |
 | Agent | A system where the model chooses its next actions in a loop | [11.01](11-agents/01-what-is-an-agent/) |
 | Aggregate | A cluster of objects changed only through one root | [04.07](04-architecture-mvc/07-domain-modeling/) |
