@@ -21,3 +21,4 @@ pytest -q
 | 02 | [LoRA from scratch](02-lora-from-scratch/) | LoRA (Jun 17 2021) |
 | 03 | [LoRA with Hugging Face PEFT](03-lora-with-peft/) | PEFT library (Jan 2023) |
 | 04 | [Train a LoRA adapter on CPU](04-train-lora-cpu/) | LoRA (2021), SmolLM2 (Nov 2024) |
+| 05 | [Save, load and merge adapters](05-adapter-merge-serve/) | safetensors (Sep 2022) |

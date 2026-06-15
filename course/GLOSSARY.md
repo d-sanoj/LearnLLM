@@ -143,6 +143,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | MCP | Model Context Protocol: an open standard connecting AI apps to tools and data | [11.09](11-agents/09-mcp-concepts/) |
 | MCP host | The application that runs MCP clients and talks to the model | [11.09](11-agents/09-mcp-concepts/) |
 | Mean pooling | Averaging token vectors (ignoring padding) into one vector | [09.01](09-embeddings-vectordb/01-sentence-embeddings/) |
+| merge_and_unload | PEFT call that folds adapters into base weights | [14.05](14-lora-peft/05-adapter-merge-serve/) |
 | Merging | Folding the adapter into the base weights for inference | [14.02](14-lora-peft/02-lora-from-scratch/) |
 | Metadata filter | A structured condition applied alongside vector similarity | [09.04](09-embeddings-vectordb/04-chroma-basics/) |
 | Middleware | Code that wraps every request and response | [08.10](08-fastapi/10-errors-middleware/) |
@@ -153,6 +154,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | MoSCoW | Prioritisation into Must, Should, Could and Won't | [01.06](01-sdlc-planning/06-risks-scope-milestones/) |
 | MRR | Mean reciprocal rank of the first relevant result | [09.06](09-embeddings-vectordb/06-embedding-model-selection/) |
 | MTEB | A public benchmark comparing embedding models across many tasks | [09.06](09-embeddings-vectordb/06-embedding-model-selection/) |
+| Multi-adapter serving | Serving many adapters on one shared base model | [14.05](14-lora-peft/05-adapter-merge-serve/) |
 | Multi-hop retrieval | Chaining retrievals through an intermediate entity | [10.16](10-rag/16-advanced-rag/) |
 | MVC | Model-View-Controller: separating data and rules, presentation and input handling | [04.01](04-architecture-mvc/01-mvc-explained/) |
 | mypy | A static type checker for Python | [03.04](03-code-quality/04-static-typing-mypy/) |
@@ -231,6 +233,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Routing | Choosing which handler serves a given method and path | [04.02](04-architecture-mvc/02-mvc-web-frameworks/) |
 | RRF | Reciprocal Rank Fusion: merging rankings by summing 1/(k + rank) | [10.09](10-rag/09-hybrid-rrf/) |
 | Rubric | Explicit weighted criteria for grading an answer | [12.03](12-evaluation-observability/03-metrics-scorers/) |
+| safetensors | A safe, fast file format for tensors | [14.05](14-lora-peft/05-adapter-merge-serve/) |
 | Scaling law | An empirical power-law relation between model size, data, compute and loss | [05.14](05-llm-fundamentals/14-scaling-laws-memory/) |
 | Scenario test | A scripted end-to-end task with expected outcome for an agent | [11.12](11-agents/12-helpdesk-agent/) |
 | Scratchpad | The running record of steps the agent reasons over | [11.03](11-agents/03-agent-loop/) |

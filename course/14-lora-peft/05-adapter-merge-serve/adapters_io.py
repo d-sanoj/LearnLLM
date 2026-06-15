@@ -53,3 +53,18 @@ def save_both(out: Path) -> dict[str, Path]:
 def tensor_names(adapter_dir: Path) -> list[str]:
     with safe_open(str(adapter_dir / "adapter_model.safetensors"), framework="pt") as f:
         return sorted(f.keys())
+
+
+def load_with_both(paths: dict[str, Path]) -> Any:
+    from peft import PeftModel
+
+    model: Any = PeftModel.from_pretrained(
+        tiny_llama(), str(paths["support"]), adapter_name="support"
+    )
+    model.load_adapter(str(paths["legal"]), adapter_name="legal")
+    return model.eval()
+
+
+def logits(model: Any, ids: torch.Tensor) -> torch.Tensor:
+    with torch.no_grad():
+        return model(ids).logits
