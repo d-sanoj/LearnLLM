@@ -6,6 +6,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 |---|---|---|
 | 502 Bad Gateway | A status meaning the server's upstream dependency failed | [08.05](08-fastapi/05-llm-endpoint/) |
 | A/B test | Comparing variants on randomly split traffic | [12.08](12-evaluation-observability/08-online-feedback-drift/) |
+| Absmax scaling | Scaling by the largest absolute value so it maps to the top integer | [14.06](14-lora-peft/06-quantization-basics/) |
 | Acceptance criteria | Conditions a story must satisfy, ideally as Given/When/Then scenarios | [01.02](01-sdlc-planning/02-requirements-user-stories/) |
 | ACL | Access control list: who may see a document | [10.03](10-rag/03-cleaning-metadata/) |
 | AdamW | Adam optimiser with decoupled weight decay | [13.04](13-fine-tuning/04-training-loop-mechanics/) |
@@ -26,6 +27,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Base model | A model trained only to continue text, before instruction tuning | [05.13](05-llm-fundamentals/13-hf-transformers-intro/) |
 | Baseline | Previously accepted results used for comparison | [12.05](12-evaluation-observability/05-eval-ci-gating/) |
 | Bi-encoder | Embeds query and document separately; fast, indexable | [10.11](10-rag/11-cross-encoder-rerank/) |
+| Block quantisation | Quantising small groups of weights, each with its own scale | [14.06](14-lora-peft/06-quantization-basics/) |
 | BM25 | A lexical ranking function based on term frequency and rarity | [10.08](10-rag/08-bm25-sparse/) |
 | BPE | Byte Pair Encoding: building a vocabulary by merging frequent adjacent pairs | [05.02](05-llm-fundamentals/02-tokenization-bpe/) |
 | Branch coverage | Measuring which decision outcomes (if/else paths) tests exercised | [03.06](03-code-quality/06-test-design-coverage/) |
@@ -91,6 +93,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Fix rate | Share of failing outputs repaired by revision | [11.07](11-agents/07-reflection-guardrails/) |
 | Fixture | A function that provides setup (and teardown) to tests by name | [03.05](03-code-quality/05-pytest-fundamentals/) |
 | Generator | A function that yields values lazily, one at a time | [02.06](02-python-for-ai/06-data-streaming/) |
+| GGUF | llama.cpp's file format for quantised models | [14.06](14-lora-peft/06-quantization-basics/) |
 | Golden set | A curated list of inputs with expected outputs used for evaluation | [06.08](06-prompt-engineering/08-prompt-regression-tests/) |
 | Gradient accumulation | Summing gradients over micro-batches before an optimiser step | [13.04](13-fine-tuning/04-training-loop-mechanics/) |
 | Gradient clipping | Limiting the gradient norm to stabilise training | [13.04](13-fine-tuning/04-training-loop-mechanics/) |
@@ -206,6 +209,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Pydantic | A library that validates data using Python type hints | [02.03](02-python-for-ai/03-pydantic-validation/) |
 | pyproject.toml | The standard file for project metadata and tool configuration | [03.01](03-code-quality/01-src-layout-packaging/) |
 | Quality gate | One command that runs all checks and must pass before merging | [03.10](03-code-quality/10-quality-gate-precommit/) |
+| Quantisation | Representing values with fewer bits | [14.06](14-lora-peft/06-quantization-basics/) |
 | Query expansion | Generating alternative phrasings to widen retrieval | [10.10](10-rag/10-query-transformation/) |
 | Query, key, value | The three projections each token makes for attention | [05.07](05-llm-fundamentals/07-attention-from-scratch/) |
 | RAG | Retrieval-augmented generation: answering from retrieved documents | [10.01](10-rag/01-rag-overview/) |

@@ -22,3 +22,4 @@ pytest -q
 | 03 | [LoRA with Hugging Face PEFT](03-lora-with-peft/) | PEFT library (Jan 2023) |
 | 04 | [Train a LoRA adapter on CPU](04-train-lora-cpu/) | LoRA (2021), SmolLM2 (Nov 2024) |
 | 05 | [Save, load and merge adapters](05-adapter-merge-serve/) | safetensors (Sep 2022) |
+| 06 | [Quantization basics](06-quantization-basics/) | LLM.int8 (Aug 2022), GPTQ (Oct 2022), AWQ (Jun 2023), GGUF (Aug 2023) |

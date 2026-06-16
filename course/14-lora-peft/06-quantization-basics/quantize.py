@@ -35,3 +35,13 @@ def pack_int4(q: NDArray[np.int8]) -> NDArray[np.uint8]:
     if u.size % 2:
         u = np.append(u, np.uint8(0))
     return (u[0::2] | (u[1::2] << 4)).astype(np.uint8)
+
+
+def unpack_int4(packed: NDArray[np.uint8], n: int) -> NDArray[np.int8]:
+    lo, hi = packed & 0x0F, packed >> 4
+    u = np.stack([lo, hi], axis=1).reshape(-1)[:n].astype(np.int16)
+    return np.where(u > 7, u - 16, u).astype(np.int8)
+
+
+def size_bytes(n_weights: int, bits: int, block: int) -> int:
+    return n_weights * bits // 8 + (n_weights // block) * 2  # fp16 scale per block
