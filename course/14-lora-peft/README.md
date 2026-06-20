@@ -24,3 +24,4 @@ pytest -q
 | 05 | [Save, load and merge adapters](05-adapter-merge-serve/) | safetensors (Sep 2022) |
 | 06 | [Quantization basics](06-quantization-basics/) | LLM.int8 (Aug 2022), GPTQ (Oct 2022), AWQ (Jun 2023), GGUF (Aug 2023) |
 | 07 | [QLoRA explained and dry-run](07-qlora/) | QLoRA (May 23 2023) |
+| 08 | [Other PEFT methods](08-other-peft-methods/) | Prefix tuning (Jan 2021), prompt tuning (Apr 2021), IA3 (May 2022), DoRA (Feb 2024) |

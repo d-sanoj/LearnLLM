@@ -4,6 +4,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 
 | Term | Meaning | Introduced in |
 |---|---|---|
+| (IA)³ | Learned rescaling vectors for activations | [14.08](14-lora-peft/08-other-peft-methods/) |
 | 502 Bad Gateway | A status meaning the server's upstream dependency failed | [08.05](08-fastapi/05-llm-endpoint/) |
 | A/B test | Comparing variants on randomly split traffic | [12.08](12-evaluation-observability/08-online-feedback-drift/) |
 | Absmax scaling | Scaling by the largest absolute value so it maps to the top integer | [14.06](14-lora-peft/06-quantization-basics/) |
@@ -71,6 +72,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Depends | FastAPI's mechanism for injecting per-request dependencies into handlers | [08.04](08-fastapi/04-fastapi-dependencies/) |
 | Distillation | Training a smaller model to imitate a larger one | [13.01](13-fine-tuning/01-finetune-or-not/) |
 | Distributional hypothesis | Words in similar contexts tend to have similar meanings | [05.03](05-llm-fundamentals/03-embeddings-intro/) |
+| DoRA | Weight-decomposed LoRA: separate magnitude and direction | [14.08](14-lora-peft/08-other-peft-methods/) |
 | Double quantisation | Quantising the quantisation scales themselves | [14.07](14-lora-peft/07-qlora/) |
 | DPO | Direct Preference Optimization: tuning on preference pairs without RL | [05.15](05-llm-fundamentals/15-base-to-assistant/) |
 | Early stopping | Stopping training when validation loss stops improving | [13.07](13-fine-tuning/07-overfitting-forgetting/) |
@@ -196,6 +198,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | pre-commit | A framework that runs checks on staged files before each Git commit | [03.10](03-code-quality/10-quality-gate-precommit/) |
 | Precision@k | Fraction of the top k results that are relevant | [10.14](10-rag/14-rag-eval-retrieval/) |
 | Preference data | Prompts with a chosen and a rejected response | [13.09](13-fine-tuning/09-preference-dpo/) |
+| Prefix tuning | Learning per-layer key/value prefixes | [14.08](14-lora-peft/08-other-peft-methods/) |
 | Probe set | A fixed evaluation set for capabilities you want to keep | [13.07](13-fine-tuning/07-overfitting-forgetting/) |
 | Problem Details | RFC 9457's standard JSON format for HTTP API errors | [08.10](08-fastapi/10-errors-middleware/) |
 | Product quantisation | Compressing vectors into short codes of sub-vector centroids | [09.03](09-embeddings-vectordb/03-ann-hnsw-faiss/) |
@@ -203,6 +206,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Prompt chaining | Feeding one LLM call's output into the next | [11.08](11-agents/08-workflow-patterns/) |
 | Prompt injection | Input text that tries to override a model's instructions | [06.07](06-prompt-engineering/07-prompt-injection/) |
 | Prompt registry | A store that loads prompts by name and version | [06.05](06-prompt-engineering/05-prompt-templates/) |
+| Prompt tuning | Learning soft prompt embeddings prepended to the input | [14.08](14-lora-peft/08-other-peft-methods/) |
 | Prompt-completion format | Training rows split into an input prompt and a target completion | [13.06](13-fine-tuning/06-sft-small-llm/) |
 | Property-based test | A test asserting a rule over many generated inputs | [03.07](03-code-quality/07-property-based-testing/) |
 | Protocol | A structural interface: any class with matching methods satisfies it | [02.02](02-python-for-ai/02-typing-protocols/) |

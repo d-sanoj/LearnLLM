@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **141 of 243 lessons**.
+Progress: **142 of 243 lessons**.
 
 ## Modules
 
@@ -22,7 +22,7 @@ Progress: **141 of 243 lessons**.
 | 11 | [Agents & Tool Calling](11-agents/) | 12 / 12 |
 | 12 | [Evaluation & Observability](12-evaluation-observability/) | 8 / 8 |
 | 13 | [Fine-Tuning](13-fine-tuning/) | 10 / 10 |
-| 14 | [LoRA, QLoRA & PEFT](14-lora-peft/) | 7 / 9 |
+| 14 | [LoRA, QLoRA & PEFT](14-lora-peft/) | 8 / 9 |
 | 15 | Image Generation | 0 / 9 |
 | 16 | AuthN/AuthZ: OAuth2, OIDC & JWT | 0 / 10 |
 | 17 | Microservices: Plan, Build, Test, Ship | 0 / 18 |
@@ -278,3 +278,4 @@ Parameter-efficient tuning; QLoRA is explained and dry-run because 4-bit trainin
 | 05 | [Save, load and merge adapters](14-lora-peft/05-adapter-merge-serve/) | safetensors (Sep 2022) |
 | 06 | [Quantization basics](14-lora-peft/06-quantization-basics/) | LLM.int8 (Aug 2022), GPTQ (Oct 2022), AWQ (Jun 2023), GGUF (Aug 2023) |
 | 07 | [QLoRA explained and dry-run](14-lora-peft/07-qlora/) | QLoRA (May 23 2023) |
+| 08 | [Other PEFT methods](14-lora-peft/08-other-peft-methods/) | Prefix tuning (Jan 2021), prompt tuning (Apr 2021), IA3 (May 2022), DoRA (Feb 2024) |
