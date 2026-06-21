@@ -37,3 +37,22 @@ def test_blocked_promotion(tmp_path: Path) -> None:
     )
     with pytest.raises(PromotionBlocked, match="target 0.70 < 0.8; probe_safety dropped 0.05"):
         reg.promote("support", "1.0.0")
+
+
+def test_promote_and_rollback(tmp_path: Path) -> None:
+    reg = Registry()
+    reg.register("support", "1.0.0", BASE, "abc", weights(tmp_path, b"a"), {"target": 0.85})
+    reg.register(
+        "support",
+        "1.1.0",
+        BASE,
+        "abc",
+        weights(tmp_path, b"bb"),
+        {"target": 0.9, "probe_general": 0.0},
+    )
+    to_production(reg, "1.0.0")
+    to_production(reg, "1.1.0")
+    assert reg.current("support").version == "1.1.0"
+    assert reg.rollback("support").version == "1.0.0"
+    with pytest.raises(ValueError):
+        reg.rollback("support")
