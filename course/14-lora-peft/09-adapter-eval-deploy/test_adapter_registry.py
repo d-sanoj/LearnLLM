@@ -16,3 +16,10 @@ def weights(tmp_path: Path, content: bytes) -> Path:
 def to_production(reg: Registry, version: str) -> None:
     reg.promote("support", version)
     reg.promote("support", version)
+
+
+def test_register_checksum(tmp_path: Path) -> None:
+    v = Registry().register(
+        "support", "1.0.0", BASE, "abc123", weights(tmp_path, b"x"), {"target": 0.9}
+    )
+    assert len(v.sha256) == 64 and v.stage == "candidate"
