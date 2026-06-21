@@ -23,3 +23,17 @@ def test_register_checksum(tmp_path: Path) -> None:
         "support", "1.0.0", BASE, "abc123", weights(tmp_path, b"x"), {"target": 0.9}
     )
     assert len(v.sha256) == 64 and v.stage == "candidate"
+
+
+def test_blocked_promotion(tmp_path: Path) -> None:
+    reg = Registry()
+    reg.register(
+        "support",
+        "1.0.0",
+        BASE,
+        "abc",
+        weights(tmp_path, b"x"),
+        {"target": 0.7, "probe_safety": -0.05},
+    )
+    with pytest.raises(PromotionBlocked, match="target 0.70 < 0.8; probe_safety dropped 0.05"):
+        reg.promote("support", "1.0.0")
