@@ -56,3 +56,12 @@ def test_promote_and_rollback(tmp_path: Path) -> None:
     assert reg.rollback("support").version == "1.0.0"
     with pytest.raises(ValueError):
         reg.rollback("support")
+
+
+def test_compatibility(tmp_path: Path) -> None:
+    reg = Registry()
+    reg.register("support", "1.0.0", BASE, "abc", weights(tmp_path, b"a"), {"target": 0.9})
+    to_production(reg, "1.0.0")
+    reg.check_compatible("support", BASE, "abc")
+    with pytest.raises(Incompatible):
+        reg.check_compatible("support", BASE, "def")
