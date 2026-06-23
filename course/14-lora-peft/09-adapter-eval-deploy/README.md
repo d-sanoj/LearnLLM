@@ -21,3 +21,7 @@ Deployment checklist:
 4. Adapter weights stored as safetensors with a checksum.
 5. Canary or A/B rollout with monitoring (module 12), and a rollback plan.
 6. Model card: intended use, data, limitations, evaluation.
+
+## Code
+
+`adapter_registry.py` implements an in-memory registry with registration (checksum of the weights file), stage promotion guarded by eval gates, base-compatibility checks, production pointers and rollback. Tests cover registration, a blocked promotion, a successful promotion and rollback, and a compatibility refusal.
