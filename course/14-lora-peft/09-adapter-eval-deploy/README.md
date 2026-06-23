@@ -12,3 +12,12 @@ Once teams train adapters routinely, you need the same discipline as for any rel
 - **Eval gates**: an adapter can be promoted from `candidate` to `staging` to `production` only if its scores pass thresholds and do not regress probe sets (module 13, lesson 8).
 - **Compatibility**: refuse to attach an adapter to a different base model or revision.
 - **Rollback**: production points to a version, so rolling back is a pointer change.
+
+Deployment checklist:
+
+1. Base model revision pinned and matches the adapter.
+2. Target eval ≥ threshold; probe categories within tolerance; safety suite passed.
+3. Latency and memory measured with the adapter attached (merged or unmerged).
+4. Adapter weights stored as safetensors with a checksum.
+5. Canary or A/B rollout with monitoring (module 12), and a rollback plan.
+6. Model card: intended use, data, limitations, evaluation.
