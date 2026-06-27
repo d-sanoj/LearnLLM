@@ -25,3 +25,8 @@ Deployment checklist:
 ## Code
 
 `adapter_registry.py` implements an in-memory registry with registration (checksum of the weights file), stage promotion guarded by eval gates, base-compatibility checks, production pointers and rollback. Tests cover registration, a blocked promotion, a successful promotion and rollback, and a compatibility refusal.
+
+## Exercises
+
+1. Persist the registry to SQLite.
+2. Generate a Markdown model card from a registry entry.
