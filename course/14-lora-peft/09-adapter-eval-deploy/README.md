@@ -30,3 +30,13 @@ Deployment checklist:
 
 1. Persist the registry to SQLite.
 2. Generate a Markdown model card from a registry entry.
+
+## Run it
+
+```bash
+cd course/14-lora-peft
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -r requirements.txt   # once per module
+cd 09-adapter-eval-deploy
+pytest -q
+```
