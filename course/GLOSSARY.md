@@ -155,6 +155,8 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Middleware | Code that wraps every request and response | [08.10](08-fastapi/10-errors-middleware/) |
 | Migration | A versioned script that changes a database schema up or down | [08.09](08-fastapi/09-alembic-migrations/) |
 | MMR | Maximal marginal relevance: balances relevance against redundancy | [10.07](10-rag/07-dense-retrieval-mmr/) |
+| Model card | Documentation of a model's purpose, data, evaluation and limits | [14.09](14-lora-peft/09-adapter-eval-deploy/) |
+| Model registry | A catalogue of model artefacts with versions and metadata | [14.09](14-lora-peft/09-adapter-eval-deploy/) |
 | Module | A group of lessons that share one pinned `requirements.txt` | [00.01](00-orientation/01-course-map/) |
 | Monte Carlo | Estimating outcomes by random sampling many simulated runs | [01.05](01-sdlc-planning/05-estimation/) |
 | MoSCoW | Prioritisation into Must, Should, Could and Won't | [01.06](01-sdlc-planning/06-risks-scope-milestones/) |
@@ -202,6 +204,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Probe set | A fixed evaluation set for capabilities you want to keep | [13.07](13-fine-tuning/07-overfitting-forgetting/) |
 | Problem Details | RFC 9457's standard JSON format for HTTP API errors | [08.10](08-fastapi/10-errors-middleware/) |
 | Product quantisation | Compressing vectors into short codes of sub-vector centroids | [09.03](09-embeddings-vectordb/03-ann-hnsw-faiss/) |
+| Promotion | Moving an artefact to a higher deployment stage | [14.09](14-lora-peft/09-adapter-eval-deploy/) |
 | Prompt caching | Provider-side reuse of computation for a repeated prompt prefix | [07.09](07-llm-apis/09-llm-caching/) |
 | Prompt chaining | Feeding one LLM call's output into the next | [11.08](11-agents/08-workflow-patterns/) |
 | Prompt injection | Input text that tries to override a model's instructions | [06.07](06-prompt-engineering/07-prompt-injection/) |
