@@ -1,0 +1,11 @@
+accelerate
+diffusers
+fastapi
+httpx
+matplotlib
+numpy
+pillow
+pytest
+scikit-learn
+torch
+transformers

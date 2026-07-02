@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **143 of 243 lessons**.
+Progress: **149 of 243 lessons**.
 
 ## Modules
 
@@ -23,7 +23,7 @@ Progress: **143 of 243 lessons**.
 | 12 | [Evaluation & Observability](12-evaluation-observability/) | 8 / 8 |
 | 13 | [Fine-Tuning](13-fine-tuning/) | 10 / 10 |
 | 14 | [LoRA, QLoRA & PEFT](14-lora-peft/) | 9 / 9 |
-| 15 | Image Generation | 0 / 9 |
+| 15 | [Image Generation](15-image-generation/) | 6 / 9 |
 | 16 | AuthN/AuthZ: OAuth2, OIDC & JWT | 0 / 10 |
 | 17 | Microservices: Plan, Build, Test, Ship | 0 / 18 |
 | 18 | Architecture Design for an App Service | 0 / 6 |
@@ -280,3 +280,16 @@ Parameter-efficient tuning; QLoRA is explained and dry-run because 4-bit trainin
 | 07 | [QLoRA explained and dry-run](14-lora-peft/07-qlora/) | QLoRA (May 23 2023) |
 | 08 | [Other PEFT methods](14-lora-peft/08-other-peft-methods/) | Prefix tuning (Jan 2021), prompt tuning (Apr 2021), IA3 (May 2022), DoRA (Feb 2024) |
 | 09 | [Adapter evaluation and deployment checklist](14-lora-peft/09-adapter-eval-deploy/) | Practice |
+
+## 15 · Image Generation
+
+Diffusion models explained, trained tiny on CPU, and used through diffusers with small or random-weight pipelines.
+
+| # | Lesson | Existed since |
+|---|---|---|
+| 01 | [Map of generative models](15-image-generation/01-generative-models-map/) | GAN (Jun 2014), VAE (Dec 2013) |
+| 02 | [Diffusion intuition](15-image-generation/02-diffusion-intuition/) | DDPM (Jun 2020), Sohl-Dickstein (Mar 2015) |
+| 03 | [Train a tiny DDPM on CPU](15-image-generation/03-tiny-ddpm-train/) | DDPM (Jun 2020), U-Net (May 2015) |
+| 04 | [Samplers: DDPM vs DDIM](15-image-generation/04-ddim-sampling/) | DDIM (Oct 2020) |
+| 05 | [Conditioning and guidance](15-image-generation/05-classifier-free-guidance/) | Classifier-free guidance (Dec 2021 workshop, arXiv Jul 2022) |
+| 06 | [Latent diffusion and Stable Diffusion](15-image-generation/06-latent-diffusion-sd/) | CLIP (Jan 2021), Latent Diffusion (Dec 2021), Stable Diffusion release (Aug 22 2022) |

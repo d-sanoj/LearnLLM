@@ -16,6 +16,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | ADR | Architecture Decision Record: a short document capturing one decision and its context | [01.04](01-sdlc-planning/04-design-docs-adrs/) |
 | Agent | A system where the model chooses its next actions in a loop | [11.01](11-agents/01-what-is-an-agent/) |
 | Aggregate | A cluster of objects changed only through one root | [04.07](04-architecture-mvc/07-domain-modeling/) |
+| Ancestral sampling | Running the learned reverse chain step by step with fresh noise | [15.03](15-image-generation/03-tiny-ddpm-train/) |
 | ANN | Approximate nearest-neighbour search: faster, slightly less accurate | [09.03](09-embeddings-vectordb/03-ann-hnsw-faiss/) |
 | App factory | A function that builds a configured FastAPI app, easing testing | [09.08](09-embeddings-vectordb/08-semantic-search-service/) |
 | Artifact | A concrete output of a phase (document, test report, runbook) | [01.01](01-sdlc-planning/01-what-is-sdlc/) |
@@ -44,6 +45,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Chinchilla rule | Compute-optimal training uses about 20 tokens per parameter | [05.14](05-llm-fundamentals/14-scaling-laws-memory/) |
 | Chunk | A piece of a document indexed and retrieved as a unit | [10.01](10-rag/01-rag-overview/) |
 | Classification head | A small layer on top of an encoder that outputs label scores | [13.05](13-fine-tuning/05-finetune-encoder-classifier/) |
+| Classifier-free guidance | Extrapolating from unconditional towards conditional predictions | [15.05](15-image-generation/05-classifier-free-guidance/) |
 | Cohen's kappa | Agreement between raters corrected for chance | [12.04](12-evaluation-observability/04-llm-as-judge/) |
 | Collection | A named set of vectors sharing one distance metric | [09.04](09-embeddings-vectordb/04-chroma-basics/) |
 | Composition root | The single place where the object graph is assembled | [04.05](04-architecture-mvc/05-dependency-injection/) |
@@ -60,12 +62,15 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | CORS | Cross-Origin Resource Sharing: browser rules for calling another origin | [08.10](08-fastapi/10-errors-middleware/) |
 | Cosine similarity | The cosine of the angle between two vectors; 1 means the same direction | [02.05](02-python-for-ai/05-numpy-vectors/) |
 | Counter | A monotonically increasing metric | [12.07](12-evaluation-observability/07-metrics-prometheus/) |
+| Cross-attention | Attention from image features to text embeddings | [15.06](15-image-generation/06-latent-diffusion-sd/) |
 | Cross-encoder | Scores a query-document pair jointly; slower, more accurate | [10.11](10-rag/11-cross-encoder-rerank/) |
 | Cross-entropy | The negative log-probability assigned to the correct answer, averaged | [05.05](05-llm-fundamentals/05-softmax-crossentropy/) |
 | Cursor pagination | Paging with an opaque pointer to the last seen item instead of an offset | [08.12](08-fastapi/12-api-design-standards/) |
 | Data drift | A change in the input distribution over time | [12.08](12-evaluation-observability/08-online-feedback-drift/) |
 | Data leakage | Evaluation data appearing in training data | [13.02](13-fine-tuning/02-sft-dataset-design/) |
 | Dataclass | A class whose boilerplate methods are generated from annotated fields | [02.01](02-python-for-ai/01-modern-python/) |
+| DDIM | Denoising diffusion implicit models: a fast, optionally deterministic sampler | [15.04](15-image-generation/04-ddim-sampling/) |
+| Denoiser | A network predicting the noise added to an input | [15.03](15-image-generation/03-tiny-ddpm-train/) |
 | Dependency injection | Giving a class its collaborators instead of letting it create them | [04.05](04-architecture-mvc/05-dependency-injection/) |
 | Dependency override | Replacing a dependency in tests through app.dependency_overrides | [08.04](08-fastapi/04-fastapi-dependencies/) |
 | Dependency rule | Source-code imports must point only in one direction, toward the core | [04.03](04-architecture-mvc/03-layered-architecture/) |
@@ -78,6 +83,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Early stopping | Stopping training when validation loss stops improving | [13.07](13-fine-tuning/07-overfitting-forgetting/) |
 | Embedding | A dense vector representing a token, sentence or item so that similar things are close | [05.03](05-llm-fundamentals/03-embeddings-intro/) |
 | Encoder | A transformer that maps text to contextual vectors (BERT-style) | [13.05](13-fine-tuning/05-finetune-encoder-classifier/) |
+| Energy distance | A distance between two sample sets used to compare distributions | [15.01](15-image-generation/01-generative-models-map/) |
 | Entity | A domain object with a persistent identity | [04.07](04-architecture-mvc/07-domain-modeling/) |
 | Error budget | The amount of unreliability an SLO allows | [01.03](01-sdlc-planning/03-nfr-slos/) |
 | ETag | A version identifier for a response, used for conditional requests | [08.01](08-fastapi/01-rest-http-basics/) |
@@ -95,6 +101,8 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | finish_reason | Why the model stopped: end of answer, length limit, tool call, filter | [07.01](07-llm-apis/01-api-anatomy/) |
 | Fix rate | Share of failing outputs repaired by revision | [11.07](11-agents/07-reflection-guardrails/) |
 | Fixture | A function that provides setup (and teardown) to tests by name | [03.05](03-code-quality/05-pytest-fundamentals/) |
+| Forward process | The fixed procedure that gradually adds noise to data | [15.02](15-image-generation/02-diffusion-intuition/) |
+| GAN | Generative adversarial network: generator vs discriminator | [15.01](15-image-generation/01-generative-models-map/) |
 | Generator | A function that yields values lazily, one at a time | [02.06](02-python-for-ai/06-data-streaming/) |
 | GGUF | llama.cpp's file format for quantised models | [14.06](14-lora-peft/06-quantization-basics/) |
 | Golden set | A curated list of inputs with expected outputs used for evaluation | [06.08](06-prompt-engineering/08-prompt-regression-tests/) |
@@ -106,6 +114,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Grouped split | Splitting by a group key so related examples stay together | [13.02](13-fine-tuning/02-sft-dataset-design/) |
 | Guardrail | A check that blocks, repairs or escalates unsafe output | [11.07](11-agents/07-reflection-guardrails/) |
 | Guardrail check | A deterministic validation applied to model output before use | [06.06](06-prompt-engineering/06-enterprise-task-prompts/) |
+| Guidance scale (w) | How strongly sampling is pushed towards the condition | [15.05](15-image-generation/05-classifier-free-guidance/) |
 | Hallucination | Model output not supported by its inputs or by facts | [10.15](10-rag/15-rag-eval-generation/) |
 | Harness | A script that runs checks the same way every time | [00.05](00-orientation/05-verify-harness/) |
 | Heading path | The chain of section titles above a chunk | [10.05](10-rag/05-chunking-structure/) |
@@ -122,6 +131,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | In-context learning | A model performing a task from instructions and examples in its prompt | [06.02](06-prompt-engineering/02-few-shot-instructions/) |
 | Indirect prompt injection | Injected instructions arriving in fetched or retrieved content | [06.07](06-prompt-engineering/07-prompt-injection/) |
 | Interrupt | Pausing a graph run, often for human approval | [11.11](11-agents/11-graph-orchestration/) |
+| Inversion | Running a deterministic sampler backwards to find an image's noise | [15.04](15-image-generation/04-ddim-sampling/) |
 | Jinja2 | A Python template engine with variables, loops and conditionals | [06.05](06-prompt-engineering/05-prompt-templates/) |
 | Jitter | Randomness added to retry delays so clients do not retry in lock-step | [07.06](07-llm-apis/06-retries-timeouts/) |
 | JSON Lines | A text format with one JSON value per line | [02.06](02-python-for-ai/06-data-streaming/) |
@@ -130,6 +140,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | KV cache | Stored keys and values of past tokens, reused at each generation step | [05.12](05-llm-fundamentals/12-kv-cache-context/) |
 | Label cardinality | The number of distinct label values, which drives storage cost | [12.07](12-evaluation-observability/07-metrics-prometheus/) |
 | Language model | A model that assigns probabilities to sequences of tokens | [05.01](05-llm-fundamentals/01-language-models-ngram/) |
+| Latent diffusion | Running diffusion in a learned compressed space | [15.06](15-image-generation/06-latent-diffusion-sd/) |
 | Layered architecture | Organising code in layers that only depend on lower layers | [04.03](04-architecture-mvc/03-layered-architecture/) |
 | LayerNorm | Normalising each token's features to zero mean and unit variance, then scaling | [05.09](05-llm-fundamentals/09-transformer-block/) |
 | Least privilege | Granting only the permissions a task strictly needs | [11.04](11-agents/04-safe-tool-execution/) |
@@ -155,6 +166,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Middleware | Code that wraps every request and response | [08.10](08-fastapi/10-errors-middleware/) |
 | Migration | A versioned script that changes a database schema up or down | [08.09](08-fastapi/09-alembic-migrations/) |
 | MMR | Maximal marginal relevance: balances relevance against redundancy | [10.07](10-rag/07-dense-retrieval-mmr/) |
+| Mode collapse | A generator producing only a few kinds of output | [15.01](15-image-generation/01-generative-models-map/) |
 | Model card | Documentation of a model's purpose, data, evaluation and limits | [14.09](14-lora-peft/09-adapter-eval-deploy/) |
 | Model registry | A catalogue of model artefacts with versions and metadata | [14.09](14-lora-peft/09-adapter-eval-deploy/) |
 | Module | A group of lessons that share one pinned `requirements.txt` | [00.01](00-orientation/01-course-map/) |
@@ -167,8 +179,10 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | MVC | Model-View-Controller: separating data and rules, presentation and input handling | [04.01](04-architecture-mvc/01-mvc-explained/) |
 | mypy | A static type checker for Python | [03.04](03-code-quality/04-static-typing-mypy/) |
 | nDCG | Normalised discounted cumulative gain, a ranking quality score | [09.06](09-embeddings-vectordb/06-embedding-model-selection/) |
+| Negative prompt | A condition to steer away from | [15.05](15-image-generation/05-classifier-free-guidance/) |
 | NF4 | 4-bit NormalFloat: levels at normal-distribution quantiles | [14.07](14-lora-peft/07-qlora/) |
 | NFKC | A Unicode normalisation form that folds compatibility characters | [10.03](10-rag/03-cleaning-metadata/) |
+| Noise schedule | The sequence of noise levels β_t over diffusion steps | [15.02](15-image-generation/02-diffusion-intuition/) |
 | Normalisation | Canonicalising text before comparison | [12.03](12-evaluation-observability/03-metrics-scorers/) |
 | Notebook | A JSON document of code and markdown cells (`.ipynb`) for interactive work | [00.04](00-orientation/04-notebooks-vs-scripts/) |
 | Nucleus (top-p) sampling | Sampling from the smallest set of tokens whose probabilities reach p | [05.11](05-llm-fundamentals/11-sampling-decoding/) |
@@ -250,6 +264,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | safetensors | A safe, fast file format for tensors | [14.05](14-lora-peft/05-adapter-merge-serve/) |
 | Scaling law | An empirical power-law relation between model size, data, compute and loss | [05.14](05-llm-fundamentals/14-scaling-laws-memory/) |
 | Scenario test | A scripted end-to-end task with expected outcome for an agent | [11.12](11-agents/12-helpdesk-agent/) |
+| Scheduler | The component implementing the sampling algorithm | [15.06](15-image-generation/06-latent-diffusion-sd/) |
 | Scratchpad | The running record of steps the agent reasons over | [11.03](11-agents/03-agent-loop/) |
 | SDK | Software development kit: a library wrapping an API with typed helpers | [07.02](07-llm-apis/02-openai-sdk/) |
 | SDLC | The stages software passes through from idea to retirement | [01.01](01-sdlc-planning/01-what-is-sdlc/) |
@@ -267,6 +282,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Similarity threshold | A minimum score below which results are dropped | [10.07](10-rag/07-dense-retrieval-mmr/) |
 | Slice | A subset of results grouped by a tag or attribute | [12.02](12-evaluation-observability/02-golden-datasets-harness/) |
 | SLO | A target for a service level indicator over a time window | [01.03](01-sdlc-planning/03-nfr-slos/) |
+| SNR | Signal-to-noise ratio | [15.02](15-image-generation/02-diffusion-intuition/) |
 | Span | A timed record of one operation within a trace | [12.06](12-evaluation-observability/06-tracing-otel/) |
 | src layout | Keeping the package under `src/` so tests must import the installed copy | [03.01](03-code-quality/01-src-layout-packaging/) |
 | SSE | Server-Sent Events: a one-way stream of text events over HTTP | [07.03](07-llm-apis/03-streaming-sse/) |
@@ -287,6 +303,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Tensor | An n-dimensional array, the core data type of PyTorch | [05.06](05-llm-fundamentals/06-pytorch-essentials/) |
 | Term saturation | Diminishing returns from repeated occurrences of a term | [10.08](10-rag/08-bm25-sparse/) |
 | Test double | A stand-in for a real dependency in a test (stub, spy, mock, fake) | [03.06](03-code-quality/06-test-design-coverage/) |
+| Time embedding | A vector encoding the diffusion step for the network | [15.03](15-image-generation/03-tiny-ddpm-train/) |
 | Token | The unit a model reads: usually a word piece, mapped to an integer | [05.02](05-llm-fundamentals/02-tokenization-bpe/) |
 | Token F1 | Harmonic mean of token precision and recall against a reference | [12.03](12-evaluation-observability/03-metrics-scorers/) |
 | Token usage | Counts of input and output tokens reported for a model call | [07.07](07-llm-apis/07-token-cost-accounting/) |
@@ -300,8 +317,12 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Twelve-Factor App | A 2011 methodology for building portable, deployable services | [03.02](03-code-quality/02-enterprise-folder-structure/) |
 | Twelve-Factor config | Keeping per-deployment settings in environment variables | [03.08](03-code-quality/08-configuration-management/) |
 | Type hint | An annotation describing the expected type of a value | [03.04](03-code-quality/04-static-typing-mypy/) |
+| U-Net | A convolutional encoder-decoder with skip connections | [15.03](15-image-generation/03-tiny-ddpm-train/) |
 | Unit of Work | A pattern that groups changes into one all-or-nothing transaction | [04.04](04-architecture-mvc/04-repository-unit-of-work/) |
 | User story | A one-sentence statement of who wants what and why | [01.02](01-sdlc-planning/02-requirements-user-stories/) |
+| VAE | Variational autoencoder: latent-variable model trained on a likelihood bound | [15.01](15-image-generation/01-generative-models-map/) |
 | Value object | An immutable domain object defined by its values | [04.07](04-architecture-mvc/07-domain-modeling/) |
 | Warmup | Gradually increasing the learning rate at the start of training | [13.04](13-fine-tuning/04-training-loop-mechanics/) |
 | Workflow | LLM calls and tools composed along predefined code paths | [11.01](11-agents/01-what-is-an-agent/) |
+| η (eta) | DDIM parameter controlling how much fresh noise is added | [15.04](15-image-generation/04-ddim-sampling/) |
+| ᾱ_t (alpha-bar) | The cumulative product of 1 − β, i.e. remaining signal | [15.02](15-image-generation/02-diffusion-intuition/) |
