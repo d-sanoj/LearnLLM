@@ -23,3 +23,4 @@ pytest -q
 | 04 | [Samplers: DDPM vs DDIM](04-ddim-sampling/) | DDIM (Oct 2020) |
 | 05 | [Conditioning and guidance](05-classifier-free-guidance/) | Classifier-free guidance (Dec 2021 workshop, arXiv Jul 2022) |
 | 06 | [Latent diffusion and Stable Diffusion](06-latent-diffusion-sd/) | CLIP (Jan 2021), Latent Diffusion (Dec 2021), Stable Diffusion release (Aug 22 2022) |
+| 07 | [Diffusers pipelines](07-diffusers-pipelines/) | diffusers (May 2022), SD-Turbo (Nov 2023) |

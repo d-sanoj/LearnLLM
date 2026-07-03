@@ -76,6 +76,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Dependency rule | Source-code imports must point only in one direction, toward the core | [04.03](04-architecture-mvc/03-layered-architecture/) |
 | Depends | FastAPI's mechanism for injecting per-request dependencies into handlers | [08.04](08-fastapi/04-fastapi-dependencies/) |
 | Distillation | Training a smaller model to imitate a larger one | [13.01](13-fine-tuning/01-finetune-or-not/) |
+| Distilled model | A model trained to imitate a slower one in fewer steps | [15.07](15-image-generation/07-diffusers-pipelines/) |
 | Distributional hypothesis | Words in similar contexts tend to have similar meanings | [05.03](05-llm-fundamentals/03-embeddings-intro/) |
 | DoRA | Weight-decomposed LoRA: separate magnitude and direction | [14.08](14-lora-peft/08-other-peft-methods/) |
 | Double quantisation | Quantising the quantisation scales themselves | [14.07](14-lora-peft/07-qlora/) |
@@ -208,6 +209,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | pgvector | A PostgreSQL extension that adds vector columns and indexes | [09.05](09-embeddings-vectordb/05-qdrant-pgvector/) |
 | Pin | An exact dependency version (`name==1.2.3`) so results are reproducible | [00.02](00-orientation/02-dev-environment/) |
 | Pinned case | A must-pass test case, often a former production bug | [12.05](12-evaluation-observability/05-eval-ci-gating/) |
+| Pipeline | A diffusers object bundling all components for generation | [15.07](15-image-generation/07-diffusers-pipelines/) |
 | Plan-and-execute | Generating a full plan first, then executing it step by step | [11.05](11-agents/05-planning-decomposition/) |
 | Port | An interface the application core defines for something it needs | [04.06](04-architecture-mvc/06-ports-adapters-clean/) |
 | Position bias | A judge favouring an answer because of its order | [12.04](12-evaluation-observability/04-llm-as-judge/) |
