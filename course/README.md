@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **150 of 243 lessons**.
+Progress: **151 of 243 lessons**.
 
 ## Modules
 
@@ -23,7 +23,7 @@ Progress: **150 of 243 lessons**.
 | 12 | [Evaluation & Observability](12-evaluation-observability/) | 8 / 8 |
 | 13 | [Fine-Tuning](13-fine-tuning/) | 10 / 10 |
 | 14 | [LoRA, QLoRA & PEFT](14-lora-peft/) | 9 / 9 |
-| 15 | [Image Generation](15-image-generation/) | 7 / 9 |
+| 15 | [Image Generation](15-image-generation/) | 8 / 9 |
 | 16 | AuthN/AuthZ: OAuth2, OIDC & JWT | 0 / 10 |
 | 17 | Microservices: Plan, Build, Test, Ship | 0 / 18 |
 | 18 | Architecture Design for an App Service | 0 / 6 |
@@ -294,3 +294,4 @@ Diffusion models explained, trained tiny on CPU, and used through diffusers with
 | 05 | [Conditioning and guidance](15-image-generation/05-classifier-free-guidance/) | Classifier-free guidance (Dec 2021 workshop, arXiv Jul 2022) |
 | 06 | [Latent diffusion and Stable Diffusion](15-image-generation/06-latent-diffusion-sd/) | CLIP (Jan 2021), Latent Diffusion (Dec 2021), Stable Diffusion release (Aug 22 2022) |
 | 07 | [Diffusers pipelines](15-image-generation/07-diffusers-pipelines/) | diffusers (May 2022), SD-Turbo (Nov 2023) |
+| 08 | [Adapting image models](15-image-generation/08-adapting-image-models/) | ControlNet (Feb 2023) |

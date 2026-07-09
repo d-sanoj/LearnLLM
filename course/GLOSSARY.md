@@ -55,6 +55,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Context window | The maximum number of tokens a model can attend over | [05.12](05-llm-fundamentals/12-kv-cache-context/) |
 | Contextual retrieval | Prepending LLM-written document context to chunks before indexing | [10.13](10-rag/13-contextual-retrieval/) |
 | Contract snapshot | A stored copy of the API description compared on every build | [08.11](08-fastapi/11-api-testing/) |
+| ControlNet | A trainable conditioning branch attached through zero convolutions | [15.08](15-image-generation/08-adapting-image-models/) |
 | Conventional Commits | A message convention: `type(scope): summary` | [00.03](00-orientation/03-git-workflow/) |
 | Conversation buffer | Recent turns kept verbatim within a budget | [11.06](11-agents/06-agent-memory/) |
 | Coroutine | A function defined with `async def` that can pause at `await` | [02.04](02-python-for-ai/04-asyncio-basics/) |
@@ -129,8 +130,10 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Idempotency key | A client-supplied key that makes retried POST requests safe | [08.12](08-fastapi/12-api-design-standards/) |
 | Idempotent | Repeating the request has the same effect as sending it once | [08.01](08-fastapi/01-rest-http-basics/) |
 | IDF | Inverse document frequency: rarer terms count more | [10.08](10-rag/08-bm25-sparse/) |
+| img2img | Generating from a partially noised input image | [15.08](15-image-generation/08-adapting-image-models/) |
 | In-context learning | A model performing a task from instructions and examples in its prompt | [06.02](06-prompt-engineering/02-few-shot-instructions/) |
 | Indirect prompt injection | Injected instructions arriving in fetched or retrieved content | [06.07](06-prompt-engineering/07-prompt-injection/) |
+| Inpainting | Regenerating a masked region of an image | [15.08](15-image-generation/08-adapting-image-models/) |
 | Interrupt | Pausing a graph run, often for human approval | [11.11](11-agents/11-graph-orchestration/) |
 | Inversion | Running a deterministic sampler backwards to find an image's noise | [15.04](15-image-generation/04-ddim-sampling/) |
 | Jinja2 | A Python template engine with variables, loops and conditionals | [06.05](06-prompt-engineering/05-prompt-templates/) |
@@ -326,5 +329,6 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Value object | An immutable domain object defined by its values | [04.07](04-architecture-mvc/07-domain-modeling/) |
 | Warmup | Gradually increasing the learning rate at the start of training | [13.04](13-fine-tuning/04-training-loop-mechanics/) |
 | Workflow | LLM calls and tools composed along predefined code paths | [11.01](11-agents/01-what-is-an-agent/) |
+| Zero convolution | A convolution initialised to zero so it starts as a no-op | [15.08](15-image-generation/08-adapting-image-models/) |
 | η (eta) | DDIM parameter controlling how much fresh noise is added | [15.04](15-image-generation/04-ddim-sampling/) |
 | ᾱ_t (alpha-bar) | The cumulative product of 1 − β, i.e. remaining signal | [15.02](15-image-generation/02-diffusion-intuition/) |

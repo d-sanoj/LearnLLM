@@ -21,3 +21,31 @@ Two numbers are worth computing by hand: how many denoising steps img2img actual
 ## Code
 
 `controlnet_lora_overview.py` gives you small, runnable versions of the ideas:
+
+- `img2img_schedule` returns which timesteps run for a given strength.
+- `LoRALinear` wraps a linear layer with a zero-initialised low-rank update, and `add_lora` injects it into the attention projections of the tiny Stable Diffusion U-Net, then counts trainable parameters.
+- `ZeroConv` shows why ControlNet starts as a no-op: at initialisation its output is exactly zero, so the base model's behaviour is unchanged until training moves it.
+
+Tests check the strength arithmetic, that LoRA leaves outputs unchanged at initialisation and trains only a small share of parameters, and the zero-convolution property.
+
+## Exercises
+
+1. Train the LoRA-wrapped tiny U-Net for 20 steps on a fixed random target and confirm only LoRA weights change.
+2. Run img2img with the tiny pipeline at strengths 0.3 and 0.8.
+
+## Run it
+
+```bash
+cd course/15-image-generation
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -r requirements.txt   # once per module
+cd 08-adapting-image-models
+python controlnet_lora_overview.py
+pytest -q
+```
+
+## Existed since
+
+Everything used in this lesson was publicly available before the commit date:
+
+- ControlNet (Feb 2023)
