@@ -46,3 +46,10 @@ def test_safety_and_validation() -> None:
         assert client.post("/jobs", json={"prompt": "x", "steps": 500}).status_code == 422
         assert client.post("/jobs", json={"prompt": "x", "size": 100}).status_code == 422
         assert client.get("/jobs/nope").status_code == 404
+
+
+def test_generator_failure_is_reported() -> None:
+    with TestClient(create_app(fake_generate)) as client:
+        job_id = client.post("/jobs", json={"prompt": "explode"}).json()["id"]
+        body = wait(client, job_id)
+        assert body["status"] == "failed" and "crashed" in body["error"]
