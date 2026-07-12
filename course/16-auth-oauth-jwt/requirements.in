@@ -1,0 +1,8 @@
+argon2-cffi
+authlib
+cryptography
+fastapi
+httpx
+pwdlib
+pyjwt
+pytest
