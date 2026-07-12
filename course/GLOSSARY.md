@@ -21,6 +21,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | App factory | A function that builds a configured FastAPI app, easing testing | [09.08](09-embeddings-vectordb/08-semantic-search-service/) |
 | Artifact | A concrete output of a phase (document, test report, runbook) | [01.01](01-sdlc-planning/01-what-is-sdlc/) |
 | ASGI | Asynchronous Server Gateway Interface: the Python standard between async servers and apps | [08.02](08-fastapi/02-fastapi-hello/) |
+| Async job API | Submit-then-poll interface for long-running work | [15.09](15-image-generation/09-image-gen-service/) |
 | Atomic commit | A commit containing one logical change | [00.03](00-orientation/03-git-workflow/) |
 | Attention | Weighting values by how well queries match keys | [05.07](05-llm-fundamentals/07-attention-from-scratch/) |
 | Autograd | Automatic computation of gradients by recording operations | [05.06](05-llm-fundamentals/06-pytorch-essentials/) |
@@ -36,6 +37,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Break-even | The volume at which an up-front cost is repaid by savings | [13.01](13-fine-tuning/01-finetune-or-not/) |
 | Broadcasting | NumPy's rule for combining arrays of different shapes | [02.05](02-python-for-ai/05-numpy-vectors/) |
 | Budget guard | A check that blocks calls once a spending limit would be exceeded | [07.07](07-llm-apis/07-token-cost-accounting/) |
+| C2PA | Standard for signed content-provenance metadata | [15.09](15-image-generation/09-image-gen-service/) |
 | Catastrophic forgetting | Losing earlier abilities after training on a new task | [13.07](13-fine-tuning/07-overfitting-forgetting/) |
 | Causal mask | A mask preventing each position from attending to later positions | [05.08](05-llm-fundamentals/08-multihead-masking-positions/) |
 | Chain-of-thought | Prompting a model to write intermediate reasoning before its answer | [06.03](06-prompt-engineering/03-reasoning-prompts/) |
@@ -267,6 +269,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | RRF | Reciprocal Rank Fusion: merging rankings by summing 1/(k + rank) | [10.09](10-rag/09-hybrid-rrf/) |
 | Rubric | Explicit weighted criteria for grading an answer | [12.03](12-evaluation-observability/03-metrics-scorers/) |
 | safetensors | A safe, fast file format for tensors | [14.05](14-lora-peft/05-adapter-merge-serve/) |
+| Safety filter | A check that rejects disallowed prompts or outputs | [15.09](15-image-generation/09-image-gen-service/) |
 | Scaling law | An empirical power-law relation between model size, data, compute and loss | [05.14](05-llm-fundamentals/14-scaling-laws-memory/) |
 | Scenario test | A scripted end-to-end task with expected outcome for an agent | [11.12](11-agents/12-helpdesk-agent/) |
 | Scheduler | The component implementing the sampling algorithm | [15.06](15-image-generation/06-latent-diffusion-sd/) |

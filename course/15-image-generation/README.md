@@ -25,3 +25,4 @@ pytest -q
 | 06 | [Latent diffusion and Stable Diffusion](06-latent-diffusion-sd/) | CLIP (Jan 2021), Latent Diffusion (Dec 2021), Stable Diffusion release (Aug 22 2022) |
 | 07 | [Diffusers pipelines](07-diffusers-pipelines/) | diffusers (May 2022), SD-Turbo (Nov 2023) |
 | 08 | [Adapting image models](08-adapting-image-models/) | ControlNet (Feb 2023) |
+| 09 | [Image generation as a service](09-image-gen-service/) | C2PA (2021) |
