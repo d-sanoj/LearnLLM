@@ -46,3 +46,5 @@ pytest -q
 ## Existed since
 
 Everything used in this lesson was publicly available before the commit date:
+
+- RBAC (ANSI standard, 2004), STRIDE (1999)

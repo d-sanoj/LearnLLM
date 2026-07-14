@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **152 of 243 lessons**.
+Progress: **153 of 243 lessons**.
 
 ## Modules
 
@@ -24,7 +24,7 @@ Progress: **152 of 243 lessons**.
 | 13 | [Fine-Tuning](13-fine-tuning/) | 10 / 10 |
 | 14 | [LoRA, QLoRA & PEFT](14-lora-peft/) | 9 / 9 |
 | 15 | [Image Generation](15-image-generation/) | 9 / 9 |
-| 16 | AuthN/AuthZ: OAuth2, OIDC & JWT | 0 / 10 |
+| 16 | [AuthN/AuthZ: OAuth2, OIDC & JWT](16-auth-oauth-jwt/) | 1 / 10 |
 | 17 | Microservices: Plan, Build, Test, Ship | 0 / 18 |
 | 18 | Architecture Design for an App Service | 0 / 6 |
 | 19 | System Design for AI Services | 0 / 12 |
@@ -296,3 +296,11 @@ Diffusion models explained, trained tiny on CPU, and used through diffusers with
 | 07 | [Diffusers pipelines](15-image-generation/07-diffusers-pipelines/) | diffusers (May 2022), SD-Turbo (Nov 2023) |
 | 08 | [Adapting image models](15-image-generation/08-adapting-image-models/) | ControlNet (Feb 2023) |
 | 09 | [Image generation as a service](15-image-generation/09-image-gen-service/) | C2PA (2021) |
+
+## 16 · AuthN/AuthZ: OAuth2, OIDC & JWT
+
+Identity and access for AI services, with a local mini identity provider so everything runs offline.
+
+| # | Lesson | Existed since |
+|---|---|---|
+| 01 | [Authentication vs authorization](16-auth-oauth-jwt/01-authn-vs-authz/) | RBAC (ANSI standard, 2004), STRIDE (1999) |

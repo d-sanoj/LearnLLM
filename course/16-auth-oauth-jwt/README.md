@@ -1,0 +1,20 @@
+# 16 · AuthN/AuthZ: OAuth2, OIDC & JWT
+
+Identity and access for AI services, with a local mini identity provider so everything runs offline.
+
+## Environment
+
+`requirements.in` lists what the lessons import directly; `requirements.txt` is the full lock with `uv pip compile --exclude-newer 2026-07-09T17:56:08Z`, so every version is one that was published before the module's first lesson.
+
+```bash
+cd course/16-auth-oauth-jwt
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -r requirements.txt
+pytest -q
+```
+
+## Lessons
+
+| # | Lesson | Existed since |
+|---|---|---|
+| 01 | [Authentication vs authorization](01-authn-vs-authz/) | RBAC (ANSI standard, 2004), STRIDE (1999) |

@@ -24,6 +24,8 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Async job API | Submit-then-poll interface for long-running work | [15.09](15-image-generation/09-image-gen-service/) |
 | Atomic commit | A commit containing one logical change | [00.03](00-orientation/03-git-workflow/) |
 | Attention | Weighting values by how well queries match keys | [05.07](05-llm-fundamentals/07-attention-from-scratch/) |
+| Authentication | Establishing who the caller is | [16.01](16-auth-oauth-jwt/01-authn-vs-authz/) |
+| Authorization | Deciding what an authenticated caller may do | [16.01](16-auth-oauth-jwt/01-authn-vs-authz/) |
 | Autograd | Automatic computation of gradients by recording operations | [05.06](05-llm-fundamentals/06-pytorch-essentials/) |
 | Background task | Work scheduled to run after the response is sent | [08.07](08-fastapi/07-lifespan-background/) |
 | Backpropagation | Computing gradients layer by layer from the output back with the chain rule | [05.04](05-llm-fundamentals/04-neural-net-numpy/) |
@@ -245,6 +247,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Query, key, value | The three projections each token makes for attention | [05.07](05-llm-fundamentals/07-attention-from-scratch/) |
 | RAG | Retrieval-augmented generation: answering from retrieved documents | [10.01](10-rag/01-rag-overview/) |
 | Rank (r) | The inner dimension of the LoRA matrices | [14.02](14-lora-peft/02-lora-from-scratch/) |
+| RBAC | Role-based access control: permissions granted through roles | [16.01](16-auth-oauth-jwt/01-authn-vs-authz/) |
 | ReAct | Prompting pattern interleaving reasoning, actions and observations | [11.01](11-agents/01-what-is-an-agent/) |
 | Recall@k | Fraction of the true top-k neighbours an approximate search returns | [09.02](09-embeddings-vectordb/02-similarity-nearest-neighbors/) |
 | Recency decay | Down-weighting older memories over time | [11.06](11-agents/06-agent-memory/) |
