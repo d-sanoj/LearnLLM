@@ -16,6 +16,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | ADR | Architecture Decision Record: a short document capturing one decision and its context | [01.04](01-sdlc-planning/04-design-docs-adrs/) |
 | Agent | A system where the model chooses its next actions in a loop | [11.01](11-agents/01-what-is-an-agent/) |
 | Aggregate | A cluster of objects changed only through one root | [04.07](04-architecture-mvc/07-domain-modeling/) |
+| Algorithm confusion | Tricking a verifier into using the wrong algorithm or key | [16.03](16-auth-oauth-jwt/03-jwt-anatomy/) |
 | Ancestral sampling | Running the learned reverse chain step by step with fresh noise | [15.03](15-image-generation/03-tiny-ddpm-train/) |
 | ANN | Approximate nearest-neighbour search: faster, slightly less accurate | [09.03](09-embeddings-vectordb/03-ann-hnsw-faiss/) |
 | App factory | A function that builds a configured FastAPI app, easing testing | [09.08](09-embeddings-vectordb/08-semantic-search-service/) |
@@ -49,6 +50,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Checkpoint | Saved model weights plus the config needed to reload them | [05.10](05-llm-fundamentals/10-tiny-gpt-training/) |
 | Chinchilla rule | Compute-optimal training uses about 20 tokens per parameter | [05.14](05-llm-fundamentals/14-scaling-laws-memory/) |
 | Chunk | A piece of a document indexed and retrieved as a unit | [10.01](10-rag/01-rag-overview/) |
+| Claim | A statement inside a token, such as `sub` or `exp` | [16.03](16-auth-oauth-jwt/03-jwt-anatomy/) |
 | Classification head | A small layer on top of an encoder that outputs label scores | [13.05](13-fine-tuning/05-finetune-encoder-classifier/) |
 | Classifier-free guidance | Extrapolating from unconditional towards conditional predictions | [15.05](15-image-generation/05-classifier-free-guidance/) |
 | Cohen's kappa | Agreement between raters corrected for chance | [12.04](12-evaluation-observability/04-llm-as-judge/) |
@@ -146,6 +148,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | JSON Lines | A text format with one JSON value per line | [02.06](02-python-for-ai/06-data-streaming/) |
 | JSON Schema | A standard format describing the shape of JSON data | [02.03](02-python-for-ai/03-pydantic-validation/) |
 | JSON-RPC 2.0 | A lightweight remote-procedure-call format in JSON | [11.09](11-agents/09-mcp-concepts/) |
+| JWT | JSON Web Token: signed, base64url-encoded claims | [16.03](16-auth-oauth-jwt/03-jwt-anatomy/) |
 | KV cache | Stored keys and values of past tokens, reused at each generation step | [05.12](05-llm-fundamentals/12-kv-cache-context/) |
 | Label cardinality | The number of distinct label values, which drives storage cost | [12.07](12-evaluation-observability/07-metrics-prometheus/) |
 | Language model | A model that assigns probabilities to sequences of tokens | [05.01](05-llm-fundamentals/01-language-models-ngram/) |

@@ -19,3 +19,4 @@ pytest -q
 |---|---|---|
 | 01 | [Authentication vs authorization](01-authn-vs-authz/) | RBAC (ANSI standard, 2004), STRIDE (1999) |
 | 02 | [Passwords done right](02-password-hashing/) | Argon2 (PHC winner, 2015), RFC 9106 (Sep 2021) |
+| 03 | [JWT anatomy and pitfalls](03-jwt-anatomy/) | JWT RFC 7519 (May 2015), JWT BCP RFC 8725 (Feb 2020) |
