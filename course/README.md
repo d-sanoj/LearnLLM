@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **153 of 243 lessons**.
+Progress: **154 of 243 lessons**.
 
 ## Modules
 
@@ -24,7 +24,7 @@ Progress: **153 of 243 lessons**.
 | 13 | [Fine-Tuning](13-fine-tuning/) | 10 / 10 |
 | 14 | [LoRA, QLoRA & PEFT](14-lora-peft/) | 9 / 9 |
 | 15 | [Image Generation](15-image-generation/) | 9 / 9 |
-| 16 | [AuthN/AuthZ: OAuth2, OIDC & JWT](16-auth-oauth-jwt/) | 1 / 10 |
+| 16 | [AuthN/AuthZ: OAuth2, OIDC & JWT](16-auth-oauth-jwt/) | 2 / 10 |
 | 17 | Microservices: Plan, Build, Test, Ship | 0 / 18 |
 | 18 | Architecture Design for an App Service | 0 / 6 |
 | 19 | System Design for AI Services | 0 / 12 |
@@ -304,3 +304,4 @@ Identity and access for AI services, with a local mini identity provider so ever
 | # | Lesson | Existed since |
 |---|---|---|
 | 01 | [Authentication vs authorization](16-auth-oauth-jwt/01-authn-vs-authz/) | RBAC (ANSI standard, 2004), STRIDE (1999) |
+| 02 | [Passwords done right](16-auth-oauth-jwt/02-password-hashing/) | Argon2 (PHC winner, 2015), RFC 9106 (Sep 2021) |
