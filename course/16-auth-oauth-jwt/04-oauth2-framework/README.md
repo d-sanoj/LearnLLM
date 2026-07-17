@@ -39,3 +39,19 @@ Module 16 · AuthN/AuthZ: OAuth2, OIDC & JWT · lesson 4 of 10
 
 1. Add a "browser extension" client type and decide its grant.
 2. Implement scope downscoping: a refresh may request fewer scopes, never more.
+
+## Run it
+
+```bash
+cd course/16-auth-oauth-jwt
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -r requirements.txt   # once per module
+cd 04-oauth2-framework
+pytest -q
+```
+
+## Existed since
+
+Everything used in this lesson was publicly available before the commit date:
+
+- OAuth 2.0 RFC 6749 and RFC 6750 (Oct 2012)

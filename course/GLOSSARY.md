@@ -33,6 +33,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Backpropagation | Computing gradients layer by layer from the output back with the chain rule | [05.04](05-llm-fundamentals/04-neural-net-numpy/) |
 | Base model | A model trained only to continue text, before instruction tuning | [05.13](05-llm-fundamentals/13-hf-transformers-intro/) |
 | Baseline | Previously accepted results used for comparison | [12.05](12-evaluation-observability/05-eval-ci-gating/) |
+| Bearer token | A token whose possession alone grants access | [16.04](16-auth-oauth-jwt/04-oauth2-framework/) |
 | Bi-encoder | Embeds query and document separately; fast, indexable | [10.11](10-rag/11-cross-encoder-rerank/) |
 | Block quantisation | Quantising small groups of weights, each with its own scale | [14.06](14-lora-peft/06-quantization-basics/) |
 | BM25 | A lexical ranking function based on term frequency and rarity | [10.08](10-rag/08-bm25-sparse/) |
@@ -118,6 +119,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Gradient accumulation | Summing gradients over micro-batches before an optimiser step | [13.04](13-fine-tuning/04-training-loop-mechanics/) |
 | Gradient clipping | Limiting the gradient norm to stabilise training | [13.04](13-fine-tuning/04-training-loop-mechanics/) |
 | Gradient descent | Updating parameters a small step against the gradient of the loss | [05.04](05-llm-fundamentals/04-neural-net-numpy/) |
+| Grant | A method for a client to obtain an access token | [16.04](16-auth-oauth-jwt/04-oauth2-framework/) |
 | GraphRAG | RAG over an extracted knowledge graph and community summaries | [10.16](10-rag/16-advanced-rag/) |
 | Grounding | Constraining answers to provided evidence | [10.12](10-rag/12-prompt-assembly-citations/) |
 | Grouped split | Splitting by a group key so related examples stay together | [13.02](13-fine-tuning/02-sft-dataset-design/) |
@@ -198,6 +200,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Normalisation | Canonicalising text before comparison | [12.03](12-evaluation-observability/03-metrics-scorers/) |
 | Notebook | A JSON document of code and markdown cells (`.ipynb`) for interactive work | [00.04](00-orientation/04-notebooks-vs-scripts/) |
 | Nucleus (top-p) sampling | Sampling from the smallest set of tokens whose probabilities reach p | [05.11](05-llm-fundamentals/11-sampling-decoding/) |
+| OAuth 2.0 | Framework for delegated authorization, RFC 6749 | [16.04](16-auth-oauth-jwt/04-oauth2-framework/) |
 | OCR | Optical character recognition, for text inside images | [10.02](10-rag/02-document-loading/) |
 | Offline eval | Evaluation on curated data before release | [12.01](12-evaluation-observability/01-why-eval-hard/) |
 | Online eval | Evaluation on live traffic and feedback | [12.01](12-evaluation-observability/01-why-eval-hard/) |
@@ -242,6 +245,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Protocol | A structural interface: any class with matching methods satisfies it | [02.02](02-python-for-ai/02-typing-protocols/) |
 | Provider abstraction | One internal interface hiding differences between model vendors | [07.08](07-llm-apis/08-provider-abstraction/) |
 | PSI | Population stability index, a drift measure over categories | [12.08](12-evaluation-observability/08-online-feedback-drift/) |
+| Public client | A client that cannot keep a secret | [16.04](16-auth-oauth-jwt/04-oauth2-framework/) |
 | Pydantic | A library that validates data using Python type hints | [02.03](02-python-for-ai/03-pydantic-validation/) |
 | pyproject.toml | The standard file for project metadata and tool configuration | [03.01](03-code-quality/01-src-layout-packaging/) |
 | QLoRA | LoRA training on a 4-bit quantised, frozen base model | [14.07](14-lora-peft/07-qlora/) |
@@ -282,6 +286,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Scaling law | An empirical power-law relation between model size, data, compute and loss | [05.14](05-llm-fundamentals/14-scaling-laws-memory/) |
 | Scenario test | A scripted end-to-end task with expected outcome for an agent | [11.12](11-agents/12-helpdesk-agent/) |
 | Scheduler | The component implementing the sampling algorithm | [15.06](15-image-generation/06-latent-diffusion-sd/) |
+| Scope | A named permission requested by a client | [16.04](16-auth-oauth-jwt/04-oauth2-framework/) |
 | Scratchpad | The running record of steps the agent reasons over | [11.03](11-agents/03-agent-loop/) |
 | SDK | Software development kit: a library wrapping an API with typed helpers | [07.02](07-llm-apis/02-openai-sdk/) |
 | SDLC | The stages software passes through from idea to retirement | [01.01](01-sdlc-planning/01-what-is-sdlc/) |
