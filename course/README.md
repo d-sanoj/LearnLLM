@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **157 of 243 lessons**.
+Progress: **158 of 243 lessons**.
 
 ## Modules
 
@@ -24,7 +24,7 @@ Progress: **157 of 243 lessons**.
 | 13 | [Fine-Tuning](13-fine-tuning/) | 10 / 10 |
 | 14 | [LoRA, QLoRA & PEFT](14-lora-peft/) | 9 / 9 |
 | 15 | [Image Generation](15-image-generation/) | 9 / 9 |
-| 16 | [AuthN/AuthZ: OAuth2, OIDC & JWT](16-auth-oauth-jwt/) | 5 / 10 |
+| 16 | [AuthN/AuthZ: OAuth2, OIDC & JWT](16-auth-oauth-jwt/) | 6 / 10 |
 | 17 | Microservices: Plan, Build, Test, Ship | 0 / 18 |
 | 18 | Architecture Design for an App Service | 0 / 6 |
 | 19 | System Design for AI Services | 0 / 12 |
@@ -308,3 +308,4 @@ Identity and access for AI services, with a local mini identity provider so ever
 | 03 | [JWT anatomy and pitfalls](16-auth-oauth-jwt/03-jwt-anatomy/) | JWT RFC 7519 (May 2015), JWT BCP RFC 8725 (Feb 2020) |
 | 04 | [The OAuth 2.0 framework](16-auth-oauth-jwt/04-oauth2-framework/) | OAuth 2.0 RFC 6749 and RFC 6750 (Oct 2012) |
 | 05 | [Authorization Code flow with PKCE](16-auth-oauth-jwt/05-auth-code-pkce/) | PKCE RFC 7636 (Sep 2015) |
+| 06 | [Build a mini authorization server](16-auth-oauth-jwt/06-mini-auth-server/) | Authlib (2017) |

@@ -28,6 +28,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Attention | Weighting values by how well queries match keys | [05.07](05-llm-fundamentals/07-attention-from-scratch/) |
 | Authentication | Establishing who the caller is | [16.01](16-auth-oauth-jwt/01-authn-vs-authz/) |
 | Authorization | Deciding what an authenticated caller may do | [16.01](16-auth-oauth-jwt/01-authn-vs-authz/) |
+| Authorization server | Issues tokens after authenticating users or clients | [16.06](16-auth-oauth-jwt/06-mini-auth-server/) |
 | Autograd | Automatic computation of gradients by recording operations | [05.06](05-llm-fundamentals/06-pytorch-essentials/) |
 | Background task | Work scheduled to run after the response is sent | [08.07](08-fastapi/07-lifespan-background/) |
 | Backpropagation | Computing gradients layer by layer from the output back with the chain rule | [05.04](05-llm-fundamentals/04-neural-net-numpy/) |
@@ -152,6 +153,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | JSON Lines | A text format with one JSON value per line | [02.06](02-python-for-ai/06-data-streaming/) |
 | JSON Schema | A standard format describing the shape of JSON data | [02.03](02-python-for-ai/03-pydantic-validation/) |
 | JSON-RPC 2.0 | A lightweight remote-procedure-call format in JSON | [11.09](11-agents/09-mcp-concepts/) |
+| JWKS | JSON Web Key Set: published public keys | [16.06](16-auth-oauth-jwt/06-mini-auth-server/) |
 | JWT | JSON Web Token: signed, base64url-encoded claims | [16.03](16-auth-oauth-jwt/03-jwt-anatomy/) |
 | KV cache | Stored keys and values of past tokens, reused at each generation step | [05.12](05-llm-fundamentals/12-kv-cache-context/) |
 | Label cardinality | The number of distinct label values, which drives storage cost | [12.07](12-evaluation-observability/07-metrics-prometheus/) |
@@ -265,6 +267,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Recursive splitter | Splits with progressively finer separators until pieces fit | [10.05](10-rag/05-chunking-structure/) |
 | Reference model | A frozen copy the policy is regularised against | [13.09](13-fine-tuning/09-preference-dpo/) |
 | Reflection | A critique-and-revise step on the model's own output | [11.07](11-agents/07-reflection-guardrails/) |
+| Refresh token rotation | Issuing a new refresh token on each use and invalidating the old one | [16.06](16-auth-oauth-jwt/06-mini-auth-server/) |
 | Refusal | A model declining to answer, reported separately from content | [07.05](07-llm-apis/05-structured-outputs-api/) |
 | Regression gate | A check that blocks a change if quality gets worse | [06.08](06-prompt-engineering/08-prompt-regression-tests/) |
 | Rehash on login | Upgrading a stored hash after a successful verification | [16.02](16-auth-oauth-jwt/02-password-hashing/) |

@@ -22,3 +22,4 @@ pytest -q
 | 03 | [JWT anatomy and pitfalls](03-jwt-anatomy/) | JWT RFC 7519 (May 2015), JWT BCP RFC 8725 (Feb 2020) |
 | 04 | [The OAuth 2.0 framework](04-oauth2-framework/) | OAuth 2.0 RFC 6749 and RFC 6750 (Oct 2012) |
 | 05 | [Authorization Code flow with PKCE](05-auth-code-pkce/) | PKCE RFC 7636 (Sep 2015) |
+| 06 | [Build a mini authorization server](06-mini-auth-server/) | Authlib (2017) |
