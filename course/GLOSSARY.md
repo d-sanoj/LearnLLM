@@ -54,6 +54,8 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Claim | A statement inside a token, such as `sub` or `exp` | [16.03](16-auth-oauth-jwt/03-jwt-anatomy/) |
 | Classification head | A small layer on top of an encoder that outputs label scores | [13.05](13-fine-tuning/05-finetune-encoder-classifier/) |
 | Classifier-free guidance | Extrapolating from unconditional towards conditional predictions | [15.05](15-image-generation/05-classifier-free-guidance/) |
+| Code challenge | Hash of the verifier sent at the start of the flow | [16.05](16-auth-oauth-jwt/05-auth-code-pkce/) |
+| Code verifier | Secret random string kept by the client | [16.05](16-auth-oauth-jwt/05-auth-code-pkce/) |
 | Cohen's kappa | Agreement between raters corrected for chance | [12.04](12-evaluation-observability/04-llm-as-judge/) |
 | Collection | A named set of vectors sharing one distance metric | [09.04](09-embeddings-vectordb/04-chroma-basics/) |
 | Composition root | The single place where the object graph is assembled | [04.05](04-architecture-mvc/05-dependency-injection/) |
@@ -224,6 +226,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Pin | An exact dependency version (`name==1.2.3`) so results are reproducible | [00.02](00-orientation/02-dev-environment/) |
 | Pinned case | A must-pass test case, often a former production bug | [12.05](12-evaluation-observability/05-eval-ci-gating/) |
 | Pipeline | A diffusers object bundling all components for generation | [15.07](15-image-generation/07-diffusers-pipelines/) |
+| PKCE | Proof Key for Code Exchange, RFC 7636 | [16.05](16-auth-oauth-jwt/05-auth-code-pkce/) |
 | Plan-and-execute | Generating a full plan first, then executing it step by step | [11.05](11-agents/05-planning-decomposition/) |
 | Port | An interface the application core defines for something it needs | [04.06](04-architecture-mvc/06-ports-adapters-clean/) |
 | Position bias | A judge favouring an answer because of its order | [12.04](12-evaluation-observability/04-llm-as-judge/) |
@@ -308,6 +311,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Span | A timed record of one operation within a trace | [12.06](12-evaluation-observability/06-tracing-otel/) |
 | src layout | Keeping the package under `src/` so tests must import the installed copy | [03.01](03-code-quality/01-src-layout-packaging/) |
 | SSE | Server-Sent Events: a one-way stream of text events over HTTP | [07.03](07-llm-apis/03-streaming-sse/) |
+| State | Random value that ties the redirect to the request (CSRF defence) | [16.05](16-auth-oauth-jwt/05-auth-code-pkce/) |
 | State graph | A workflow of nodes and edges operating on shared state | [11.11](11-agents/11-graph-orchestration/) |
 | stdio transport | Talking to a local server over its standard input and output | [11.10](11-agents/10-mcp-server/) |
 | Stop condition | A rule that ends the agent loop | [11.03](11-agents/03-agent-loop/) |

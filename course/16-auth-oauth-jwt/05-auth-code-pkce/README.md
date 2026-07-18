@@ -20,3 +20,25 @@ Server-side rules: codes are single-use and short-lived (about a minute), the `r
 ## Code
 
 `pkce.py` generates verifiers and challenges (checked against the RFC 7636 Appendix B test vector, and against Authlib's helper), and simulates the whole flow with an in-memory authorization server: authorize, redirect, state check, code exchange. Tests cover the happy path and the attacks: wrong verifier, code reuse, redirect mismatch, state mismatch and expired code.
+
+## Exercises
+
+1. Add a `nonce` parameter in preparation for OpenID Connect.
+2. Bind issued tokens to the client id and check it at the token endpoint.
+
+## Run it
+
+```bash
+cd course/16-auth-oauth-jwt
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -r requirements.txt   # once per module
+cd 05-auth-code-pkce
+pytest -q
+```
+
+## Existed since
+
+Everything used in this lesson was publicly available before the commit date:
+
+- PKCE RFC 7636 (Sep 2015)
+- Care: OAuth 2.1 is still a draft in the sources used: do not call it a final standard.
