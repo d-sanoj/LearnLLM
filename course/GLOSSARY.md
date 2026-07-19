@@ -148,6 +148,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | In-context learning | A model performing a task from instructions and examples in its prompt | [06.02](06-prompt-engineering/02-few-shot-instructions/) |
 | Indirect prompt injection | Injected instructions arriving in fetched or retrieved content | [06.07](06-prompt-engineering/07-prompt-injection/) |
 | Inpainting | Regenerating a masked region of an image | [15.08](15-image-generation/08-adapting-image-models/) |
+| insufficient_scope | RFC 6750 error for a valid token lacking a scope | [16.08](16-auth-oauth-jwt/08-protect-fastapi/) |
 | Interrupt | Pausing a graph run, often for human approval | [11.11](11-agents/11-graph-orchestration/) |
 | Inversion | Running a deterministic sampler backwards to find an image's noise | [15.04](15-image-generation/04-ddim-sampling/) |
 | Jinja2 | A Python template engine with variables, loops and conditionals | [06.05](06-prompt-engineering/05-prompt-templates/) |
@@ -280,6 +281,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Repository | An interface that makes persistence look like a collection of domain objects | [04.04](04-architecture-mvc/04-repository-unit-of-work/) |
 | Reranking | Reordering first-stage candidates with a stronger model | [10.11](10-rag/11-cross-encoder-rerank/) |
 | Residual connection | Adding a layer's input to its output so the layer learns a correction | [05.09](05-llm-fundamentals/09-transformer-block/) |
+| Resource server | The API that accepts and verifies access tokens | [16.08](16-auth-oauth-jwt/08-protect-fastapi/) |
 | Response cache | Stored model answers reused for identical requests | [07.09](07-llm-apis/09-llm-caching/) |
 | response_model | The schema FastAPI uses to validate and filter what an endpoint returns | [08.03](08-fastapi/03-request-response-models/) |
 | Retry-After | An HTTP header telling clients how long to wait before retrying | [07.06](07-llm-apis/06-retries-timeouts/) |
@@ -357,6 +359,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Value object | An immutable domain object defined by its values | [04.07](04-architecture-mvc/07-domain-modeling/) |
 | Warmup | Gradually increasing the learning rate at the start of training | [13.04](13-fine-tuning/04-training-loop-mechanics/) |
 | Workflow | LLM calls and tools composed along predefined code paths | [11.01](11-agents/01-what-is-an-agent/) |
+| WWW-Authenticate | Header telling the client how to authenticate | [16.08](16-auth-oauth-jwt/08-protect-fastapi/) |
 | Zero convolution | A convolution initialised to zero so it starts as a no-op | [15.08](15-image-generation/08-adapting-image-models/) |
 | η (eta) | DDIM parameter controlling how much fresh noise is added | [15.04](15-image-generation/04-ddim-sampling/) |
 | ᾱ_t (alpha-bar) | The cumulative product of 1 − β, i.e. remaining signal | [15.02](15-image-generation/02-diffusion-intuition/) |

@@ -24,3 +24,4 @@ pytest -q
 | 05 | [Authorization Code flow with PKCE](05-auth-code-pkce/) | PKCE RFC 7636 (Sep 2015) |
 | 06 | [Build a mini authorization server](06-mini-auth-server/) | Authlib (2017) |
 | 07 | [OpenID Connect and ID tokens](07-oidc-id-tokens/) | OIDC Core 1.0 (Feb 2014), JWK RFC 7517 (May 2015) |
+| 08 | [Protect FastAPI endpoints](08-protect-fastapi/) | FastAPI security utilities (2019) |
