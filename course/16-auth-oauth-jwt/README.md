@@ -23,3 +23,4 @@ pytest -q
 | 04 | [The OAuth 2.0 framework](04-oauth2-framework/) | OAuth 2.0 RFC 6749 and RFC 6750 (Oct 2012) |
 | 05 | [Authorization Code flow with PKCE](05-auth-code-pkce/) | PKCE RFC 7636 (Sep 2015) |
 | 06 | [Build a mini authorization server](06-mini-auth-server/) | Authlib (2017) |
+| 07 | [OpenID Connect and ID tokens](07-oidc-id-tokens/) | OIDC Core 1.0 (Feb 2014), JWK RFC 7517 (May 2015) |

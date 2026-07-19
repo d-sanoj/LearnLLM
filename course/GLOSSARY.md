@@ -87,6 +87,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Dependency override | Replacing a dependency in tests through app.dependency_overrides | [08.04](08-fastapi/04-fastapi-dependencies/) |
 | Dependency rule | Source-code imports must point only in one direction, toward the core | [04.03](04-architecture-mvc/03-layered-architecture/) |
 | Depends | FastAPI's mechanism for injecting per-request dependencies into handlers | [08.04](08-fastapi/04-fastapi-dependencies/) |
+| Discovery document | Provider metadata at /.well-known/openid-configuration | [16.07](16-auth-oauth-jwt/07-oidc-id-tokens/) |
 | Distillation | Training a smaller model to imitate a larger one | [13.01](13-fine-tuning/01-finetune-or-not/) |
 | Distilled model | A model trained to imitate a slower one in fewer steps | [15.07](15-image-generation/07-diffusers-pipelines/) |
 | Distributional hypothesis | Words in similar contexts tend to have similar meanings | [05.03](05-llm-fundamentals/03-embeddings-intro/) |
@@ -139,6 +140,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Human in the loop | Requiring a person to approve certain actions | [11.04](11-agents/04-safe-tool-execution/) |
 | Hybrid search | Combining lexical and semantic retrieval | [10.09](10-rag/09-hybrid-rrf/) |
 | HyDE | Searching with the embedding of a generated hypothetical answer | [10.10](10-rag/10-query-transformation/) |
+| ID token | JWT describing the user's authentication, addressed to the client | [16.07](16-auth-oauth-jwt/07-oidc-id-tokens/) |
 | Idempotency key | A client-supplied key that makes retried POST requests safe | [08.12](08-fastapi/12-api-design-standards/) |
 | Idempotent | Repeating the request has the same effect as sending it once | [08.01](08-fastapi/01-rest-http-basics/) |
 | IDF | Inverse document frequency: rarer terms count more | [10.08](10-rag/08-bm25-sparse/) |
@@ -201,12 +203,14 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | NF4 | 4-bit NormalFloat: levels at normal-distribution quantiles | [14.07](14-lora-peft/07-qlora/) |
 | NFKC | A Unicode normalisation form that folds compatibility characters | [10.03](10-rag/03-cleaning-metadata/) |
 | Noise schedule | The sequence of noise levels β_t over diffusion steps | [15.02](15-image-generation/02-diffusion-intuition/) |
+| Nonce | Client-chosen value echoed in the ID token to prevent replay | [16.07](16-auth-oauth-jwt/07-oidc-id-tokens/) |
 | Normalisation | Canonicalising text before comparison | [12.03](12-evaluation-observability/03-metrics-scorers/) |
 | Notebook | A JSON document of code and markdown cells (`.ipynb`) for interactive work | [00.04](00-orientation/04-notebooks-vs-scripts/) |
 | Nucleus (top-p) sampling | Sampling from the smallest set of tokens whose probabilities reach p | [05.11](05-llm-fundamentals/11-sampling-decoding/) |
 | OAuth 2.0 | Framework for delegated authorization, RFC 6749 | [16.04](16-auth-oauth-jwt/04-oauth2-framework/) |
 | OCR | Optical character recognition, for text inside images | [10.02](10-rag/02-document-loading/) |
 | Offline eval | Evaluation on curated data before release | [12.01](12-evaluation-observability/01-why-eval-hard/) |
+| OIDC | OpenID Connect: identity layer on top of OAuth 2.0 | [16.07](16-auth-oauth-jwt/07-oidc-id-tokens/) |
 | Online eval | Evaluation on live traffic and feedback | [12.01](12-evaluation-observability/01-why-eval-hard/) |
 | OpenAPI | A standard, machine-readable description of an HTTP API | [08.02](08-fastapi/02-fastapi-hello/) |
 | Optimiser state | Extra per-parameter values an optimiser keeps (Adam keeps two) | [14.01](14-lora-peft/01-why-peft/) |
