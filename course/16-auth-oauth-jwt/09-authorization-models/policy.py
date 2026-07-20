@@ -47,3 +47,19 @@ def _other_tenant(s: Attrs, r: Attrs, c: Attrs) -> bool:
 
 def _cleared(s: Attrs, r: Attrs, c: Attrs) -> bool:
     return LEVELS[s.get("clearance", "public")] >= LEVELS[r.get("classification", "public")]
+
+
+def _owner(s: Attrs, r: Attrs, c: Attrs) -> bool:
+    return r.get("owner") == s.get("id")
+
+
+def _support_with_ticket(s: Attrs, r: Attrs, c: Attrs) -> bool:
+    return s.get("role") == "support" and bool(c.get("ticket"))
+
+
+POLICY = [
+    Rule("tenant-isolation", "deny", frozenset({"read", "edit", "delete"}), _other_tenant),
+    Rule("read-if-cleared", "allow", frozenset({"read"}), _cleared),
+    Rule("owner-edits-own", "allow", frozenset({"edit", "delete"}), _owner),
+    Rule("break-glass-read", "allow", frozenset({"read"}), _support_with_ticket),
+]

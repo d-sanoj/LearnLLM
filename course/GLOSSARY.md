@@ -7,6 +7,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | (IA)³ | Learned rescaling vectors for activations | [14.08](14-lora-peft/08-other-peft-methods/) |
 | 502 Bad Gateway | A status meaning the server's upstream dependency failed | [08.05](08-fastapi/05-llm-endpoint/) |
 | A/B test | Comparing variants on randomly split traffic | [12.08](12-evaluation-observability/08-online-feedback-drift/) |
+| ABAC | Attribute-based access control | [16.09](16-auth-oauth-jwt/09-authorization-models/) |
 | Absmax scaling | Scaling by the largest absolute value so it maps to the top integer | [14.06](14-lora-peft/06-quantization-basics/) |
 | Acceptance criteria | Conditions a story must satisfy, ideally as Given/When/Then scenarios | [01.02](01-sdlc-planning/02-requirements-user-stories/) |
 | ACL | Access control list: who may see a document | [10.03](10-rag/03-cleaning-metadata/) |
@@ -82,7 +83,9 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Data leakage | Evaluation data appearing in training data | [13.02](13-fine-tuning/02-sft-dataset-design/) |
 | Dataclass | A class whose boilerplate methods are generated from annotated fields | [02.01](02-python-for-ai/01-modern-python/) |
 | DDIM | Denoising diffusion implicit models: a fast, optionally deterministic sampler | [15.04](15-image-generation/04-ddim-sampling/) |
+| Default deny | Refuse unless a rule explicitly allows | [16.09](16-auth-oauth-jwt/09-authorization-models/) |
 | Denoiser | A network predicting the noise added to an input | [15.03](15-image-generation/03-tiny-ddpm-train/) |
+| Deny overrides | An explicit deny wins over any allow | [16.09](16-auth-oauth-jwt/09-authorization-models/) |
 | Dependency injection | Giving a class its collaborators instead of letting it create them | [04.05](04-architecture-mvc/05-dependency-injection/) |
 | Dependency override | Replacing a dependency in tests through app.dependency_overrides | [08.04](08-fastapi/04-fastapi-dependencies/) |
 | Dependency rule | Source-code imports must point only in one direction, toward the core | [04.03](04-architecture-mvc/03-layered-architecture/) |
@@ -267,6 +270,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Rank (r) | The inner dimension of the LoRA matrices | [14.02](14-lora-peft/02-lora-from-scratch/) |
 | RBAC | Role-based access control: permissions granted through roles | [16.01](16-auth-oauth-jwt/01-authn-vs-authz/) |
 | ReAct | Prompting pattern interleaving reasoning, actions and observations | [11.01](11-agents/01-what-is-an-agent/) |
+| ReBAC | Relationship-based access control | [16.09](16-auth-oauth-jwt/09-authorization-models/) |
 | Recall@k | Fraction of the true top-k neighbours an approximate search returns | [09.02](09-embeddings-vectordb/02-similarity-nearest-neighbors/) |
 | Recency decay | Down-weighting older memories over time | [11.06](11-agents/06-agent-memory/) |
 | Recursive splitter | Splits with progressively finer separators until pieces fit | [10.05](10-rag/05-chunking-structure/) |

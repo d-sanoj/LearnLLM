@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **160 of 243 lessons**.
+Progress: **161 of 243 lessons**.
 
 ## Modules
 
@@ -24,7 +24,7 @@ Progress: **160 of 243 lessons**.
 | 13 | [Fine-Tuning](13-fine-tuning/) | 10 / 10 |
 | 14 | [LoRA, QLoRA & PEFT](14-lora-peft/) | 9 / 9 |
 | 15 | [Image Generation](15-image-generation/) | 9 / 9 |
-| 16 | [AuthN/AuthZ: OAuth2, OIDC & JWT](16-auth-oauth-jwt/) | 8 / 10 |
+| 16 | [AuthN/AuthZ: OAuth2, OIDC & JWT](16-auth-oauth-jwt/) | 9 / 10 |
 | 17 | Microservices: Plan, Build, Test, Ship | 0 / 18 |
 | 18 | Architecture Design for an App Service | 0 / 6 |
 | 19 | System Design for AI Services | 0 / 12 |
@@ -311,3 +311,4 @@ Identity and access for AI services, with a local mini identity provider so ever
 | 06 | [Build a mini authorization server](16-auth-oauth-jwt/06-mini-auth-server/) | Authlib (2017) |
 | 07 | [OpenID Connect and ID tokens](16-auth-oauth-jwt/07-oidc-id-tokens/) | OIDC Core 1.0 (Feb 2014), JWK RFC 7517 (May 2015) |
 | 08 | [Protect FastAPI endpoints](16-auth-oauth-jwt/08-protect-fastapi/) | FastAPI security utilities (2019) |
+| 09 | [RBAC, ABAC and multi-tenancy](16-auth-oauth-jwt/09-authorization-models/) | RBAC (2004), ABAC (NIST, 2014), OPA (2016) |
