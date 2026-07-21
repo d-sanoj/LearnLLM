@@ -65,3 +65,74 @@ class Issuer:
 def decode(token: str, aud: str | None) -> dict[str, Any]:
     opts: Any = {} if aud else {"verify_aud": False}
     return jwt.decode(token, SECRET, algorithms=["HS256"], audience=aud, issuer=ISS, options=opts)
+
+
+class CachingClient:
+    def __init__(
+        self, issuer: Issuer, client_id: str, secret: str, scope: set[str], skew: int = 30
+    ) -> None:
+        self.issuer, self.client_id, self.secret, self.scope, self.skew = (
+            issuer,
+            client_id,
+            secret,
+            scope,
+            skew,
+        )
+        self._token: str | None = None
+        self._expires = 0.0
+
+    def token(self) -> str:
+        if self._token is None or self.issuer.clock() >= self._expires - self.skew:
+            r = self.issuer.client_credentials(self.client_id, self.secret, self.scope)
+            self._token, self._expires = r["access_token"], self.issuer.clock() + r["expires_in"]
+        return self._token
+
+
+def self_signed_cert(name: str) -> x509.Certificate:
+    key = ec.generate_private_key(ec.SECP256R1())
+    subject = x509.Name([x509.NameAttribute(NameOID.COMMON_NAME, name)])
+    now = dt.datetime.now(dt.UTC)
+    return (
+        x509.CertificateBuilder()
+        .subject_name(subject)
+        .issuer_name(subject)
+        .public_key(key.public_key())
+        .serial_number(x509.random_serial_number())
+        .not_valid_before(now)
+        .not_valid_after(now + dt.timedelta(days=1))
+        .sign(key, hashes.SHA256())
+    )
+
+
+def thumbprint(cert: x509.Certificate) -> str:
+    der = cert.public_bytes(serialization.Encoding.DER)
+    return base64.urlsafe_b64encode(hashlib.sha256(der).digest()).rstrip(b"=").decode()
+
+
+def check_binding(claims: dict[str, Any], presented: x509.Certificate) -> bool:
+    expected = claims.get("cnf", {}).get("x5t#S256")
+    return expected is not None and hmac.compare_digest(expected, thumbprint(presented))
+
+
+class ApiKeys:
+    PREFIX = "lllm_"
+
+    def __init__(self) -> None:
+        self.records: dict[str, dict[str, Any]] = {}  # key id -> {salt, hash, scopes}
+
+    def create(self, scopes: set[str]) -> str:
+        key_id, secret = secrets.token_hex(4), secrets.token_hex(24)
+        salt = secrets.token_bytes(16)
+        digest = hashlib.sha256(salt + secret.encode()).hexdigest()
+        self.records[key_id] = {"salt": salt, "hash": digest, "scopes": scopes}
+        return f"{self.PREFIX}{key_id}_{secret}"  # shown once
+
+    def check(self, key: str, scope: str) -> bool:
+        if not key.startswith(self.PREFIX):
+            return False
+        key_id, _, secret = key[len(self.PREFIX) :].partition("_")
+        rec = self.records.get(key_id)
+        if rec is None:
+            return False
+        digest = hashlib.sha256(rec["salt"] + secret.encode()).hexdigest()
+        return hmac.compare_digest(digest, rec["hash"]) and scope in rec["scopes"]
