@@ -26,3 +26,4 @@ pytest -q
 | 07 | [OpenID Connect and ID tokens](07-oidc-id-tokens/) | OIDC Core 1.0 (Feb 2014), JWK RFC 7517 (May 2015) |
 | 08 | [Protect FastAPI endpoints](08-protect-fastapi/) | FastAPI security utilities (2019) |
 | 09 | [RBAC, ABAC and multi-tenancy](09-authorization-models/) | RBAC (2004), ABAC (NIST, 2014), OPA (2016) |
+| 10 | [Service-to-service and tool auth](10-service-auth/) | RFC 8693 (Jan 2020), RFC 8705 (Feb 2020) |

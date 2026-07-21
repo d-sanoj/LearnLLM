@@ -11,6 +11,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Absmax scaling | Scaling by the largest absolute value so it maps to the top integer | [14.06](14-lora-peft/06-quantization-basics/) |
 | Acceptance criteria | Conditions a story must satisfy, ideally as Given/When/Then scenarios | [01.02](01-sdlc-planning/02-requirements-user-stories/) |
 | ACL | Access control list: who may see a document | [10.03](10-rag/03-cleaning-metadata/) |
+| Actor claim (act) | Identifies the party acting on behalf of the subject | [16.10](16-auth-oauth-jwt/10-service-auth/) |
 | AdamW | Adam optimiser with decoupled weight decay | [13.04](13-fine-tuning/04-training-loop-mechanics/) |
 | Adapter | An implementation of a port for a specific technology | [04.06](04-architecture-mvc/06-ports-adapters-clean/) |
 | Adapter checkpoint | The saved LoRA weights and config, without the base model | [14.04](14-lora-peft/04-train-lora-cpu/) |
@@ -47,6 +48,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | C2PA | Standard for signed content-provenance metadata | [15.09](15-image-generation/09-image-gen-service/) |
 | Catastrophic forgetting | Losing earlier abilities after training on a new task | [13.07](13-fine-tuning/07-overfitting-forgetting/) |
 | Causal mask | A mask preventing each position from attending to later positions | [05.08](05-llm-fundamentals/08-multihead-masking-positions/) |
+| Certificate-bound token | A token usable only with a specific client certificate (RFC 8705) | [16.10](16-auth-oauth-jwt/10-service-auth/) |
 | Chain-of-thought | Prompting a model to write intermediate reasoning before its answer | [06.03](06-prompt-engineering/03-reasoning-prompts/) |
 | Chat Completions API | The HTTP API shape of role-tagged messages in, one assistant message out | [07.01](07-llm-apis/01-api-anatomy/) |
 | Chat template | The rule for flattening role-tagged messages into one token sequence | [05.15](05-llm-fundamentals/15-base-to-assistant/) |
@@ -56,6 +58,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Claim | A statement inside a token, such as `sub` or `exp` | [16.03](16-auth-oauth-jwt/03-jwt-anatomy/) |
 | Classification head | A small layer on top of an encoder that outputs label scores | [13.05](13-fine-tuning/05-finetune-encoder-classifier/) |
 | Classifier-free guidance | Extrapolating from unconditional towards conditional predictions | [15.05](15-image-generation/05-classifier-free-guidance/) |
+| Client credentials | OAuth grant where a service authenticates as itself | [16.10](16-auth-oauth-jwt/10-service-auth/) |
 | Code challenge | Hash of the verifier sent at the start of the flow | [16.05](16-auth-oauth-jwt/05-auth-code-pkce/) |
 | Code verifier | Secret random string kept by the client | [16.05](16-auth-oauth-jwt/05-auth-code-pkce/) |
 | Cohen's kappa | Agreement between raters corrected for chance | [12.04](12-evaluation-observability/04-llm-as-judge/) |
@@ -344,6 +347,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Test double | A stand-in for a real dependency in a test (stub, spy, mock, fake) | [03.06](03-code-quality/06-test-design-coverage/) |
 | Time embedding | A vector encoding the diffusion step for the network | [15.03](15-image-generation/03-tiny-ddpm-train/) |
 | Token | The unit a model reads: usually a word piece, mapped to an integer | [05.02](05-llm-fundamentals/02-tokenization-bpe/) |
+| Token exchange | RFC 8693: trading one token for another with different audience or scopes | [16.10](16-auth-oauth-jwt/10-service-auth/) |
 | Token F1 | Harmonic mean of token precision and recall against a reference | [12.03](12-evaluation-observability/03-metrics-scorers/) |
 | Token usage | Counts of input and output tokens reported for a model call | [07.07](07-llm-apis/07-token-cost-accounting/) |
 | Tool calling | A model requesting that application code run a described function | [07.04](07-llm-apis/04-tool-calling-api/) |
