@@ -1,0 +1,46 @@
+openapi: 3.1.0
+info:
+  title: Triage service
+  version: 1.0.0
+paths:
+  /triage:
+    post:
+      operationId: triageTicket
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {$ref: "#/components/schemas/TriageIn"}
+      responses:
+        "200":
+          description: Triage result
+          content:
+            application/json:
+              schema: {$ref: "#/components/schemas/TriageOut"}
+        "422":
+          description: Validation error
+        "503":
+          description: LLM unavailable
+          content:
+            application/json:
+              schema: {$ref: "#/components/schemas/Error"}
+components:
+  schemas:
+    TriageIn:
+      type: object
+      required: [subject, body]
+      properties:
+        subject: {type: string, minLength: 1}
+        body: {type: string, minLength: 1}
+    TriageOut:
+      type: object
+      required: [category, priority, summary]
+      properties:
+        category: {type: string, enum: [billing, bug, account, how_to, other]}
+        priority: {type: string, enum: [low, normal, high, urgent]}
+        summary: {type: string, maxLength: 280}
+    Error:
+      type: object
+      required: [detail]
+      properties:
+        detail: {type: string}

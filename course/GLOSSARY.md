@@ -21,6 +21,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Algorithm confusion | Tricking a verifier into using the wrong algorithm or key | [16.03](16-auth-oauth-jwt/03-jwt-anatomy/) |
 | Ancestral sampling | Running the learned reverse chain step by step with fresh noise | [15.03](15-image-generation/03-tiny-ddpm-train/) |
 | ANN | Approximate nearest-neighbour search: faster, slightly less accurate | [09.03](09-embeddings-vectordb/03-ann-hnsw-faiss/) |
+| API-first | Designing and agreeing the API contract before implementation | [17.04](17-microservices/04-api-first-openapi/) |
 | App factory | A function that builds a configured FastAPI app, easing testing | [09.08](09-embeddings-vectordb/08-semantic-search-service/) |
 | Argon2id | Memory-hard password hashing function, RFC 9106 | [16.02](16-auth-oauth-jwt/02-password-hashing/) |
 | Artifact | A concrete output of a phase (document, test report, runbook) | [01.01](01-sdlc-planning/01-what-is-sdlc/) |
@@ -226,6 +227,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | OIDC | OpenID Connect: identity layer on top of OAuth 2.0 | [16.07](16-auth-oauth-jwt/07-oidc-id-tokens/) |
 | Online eval | Evaluation on live traffic and feedback | [12.01](12-evaluation-observability/01-why-eval-hard/) |
 | OpenAPI | A standard, machine-readable description of an HTTP API | [08.02](08-fastapi/02-fastapi-hello/) |
+| operationId | Unique identifier of an API operation in an OpenAPI document | [17.04](17-microservices/04-api-first-openapi/) |
 | Optimiser state | Extra per-parameter values an optimiser keeps (Adam keeps two) | [14.01](14-lora-peft/01-why-peft/) |
 | Orchestrator-workers | A coordinator delegating dynamically created sub-tasks | [11.08](11-agents/08-workflow-patterns/) |
 | ORM | Object-relational mapper: maps classes to database tables | [08.08](08-fastapi/08-sqlalchemy-persistence/) |

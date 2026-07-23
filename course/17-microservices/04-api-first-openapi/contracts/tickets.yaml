@@ -1,0 +1,105 @@
+openapi: 3.1.0
+info:
+  title: Tickets service
+  version: 1.0.0
+paths:
+  /tickets:
+    post:
+      operationId: createTicket
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {$ref: "#/components/schemas/TicketIn"}
+      responses:
+        "201":
+          description: Created
+          content:
+            application/json:
+              schema: {$ref: "#/components/schemas/Ticket"}
+        "422":
+          description: Validation error
+    get:
+      operationId: listTickets
+      parameters:
+        - {name: status, in: query, required: false, schema: {$ref: "#/components/schemas/Status"}}
+      responses:
+        "200":
+          description: Tickets
+          content:
+            application/json:
+              schema:
+                type: array
+                items: {$ref: "#/components/schemas/Ticket"}
+        "422":
+          description: Validation error
+  /tickets/{ticket_id}:
+    parameters:
+      - {name: ticket_id, in: path, required: true, schema: {type: integer}}
+    get:
+      operationId: getTicket
+      responses:
+        "200":
+          description: Ticket
+          content:
+            application/json:
+              schema: {$ref: "#/components/schemas/Ticket"}
+        "404":
+          description: Not found
+          content:
+            application/json:
+              schema: {$ref: "#/components/schemas/Error"}
+    patch:
+      operationId: updateTicket
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {$ref: "#/components/schemas/TicketPatch"}
+      responses:
+        "200":
+          description: Updated
+          content:
+            application/json:
+              schema: {$ref: "#/components/schemas/Ticket"}
+        "404":
+          description: Not found
+          content:
+            application/json:
+              schema: {$ref: "#/components/schemas/Error"}
+components:
+  schemas:
+    Status:
+      type: string
+      enum: [open, triaged, resolved]
+    TicketIn:
+      type: object
+      required: [customer, subject, body]
+      properties:
+        customer: {type: string, minLength: 1}
+        subject: {type: string, minLength: 1, maxLength: 200}
+        body: {type: string, minLength: 1}
+    TicketPatch:
+      type: object
+      properties:
+        status: {$ref: "#/components/schemas/Status"}
+        category: {type: [string, "null"]}
+        priority: {type: [string, "null"]}
+        summary: {type: [string, "null"]}
+    Ticket:
+      type: object
+      required: [id, customer, subject, body, status]
+      properties:
+        id: {type: integer}
+        customer: {type: string}
+        subject: {type: string}
+        body: {type: string}
+        status: {$ref: "#/components/schemas/Status"}
+        category: {type: [string, "null"]}
+        priority: {type: [string, "null"]}
+        summary: {type: [string, "null"]}
+    Error:
+      type: object
+      required: [detail]
+      properties:
+        detail: {type: string}
