@@ -40,6 +40,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Bi-encoder | Embeds query and document separately; fast, indexable | [10.11](10-rag/11-cross-encoder-rerank/) |
 | Block quantisation | Quantising small groups of weights, each with its own scale | [14.06](14-lora-peft/06-quantization-basics/) |
 | BM25 | A lexical ranking function based on term frequency and rarity | [10.08](10-rag/08-bm25-sparse/) |
+| Bounded context | Boundary inside which a domain model has one consistent meaning | [17.02](17-microservices/02-bounded-contexts/) |
 | BPE | Byte Pair Encoding: building a vocabulary by merging frequent adjacent pairs | [05.02](05-llm-fundamentals/02-tokenization-bpe/) |
 | Branch coverage | Measuring which decision outcomes (if/else paths) tests exercised | [03.06](03-code-quality/06-test-design-coverage/) |
 | Break-even | The volume at which an up-front cost is repaid by savings | [13.01](13-fine-tuning/01-finetune-or-not/) |
@@ -67,6 +68,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Contamination | Test data leaking into a model's training data | [12.01](12-evaluation-observability/01-why-eval-hard/) |
 | Context budget | The tokens available for retrieved text in a prompt | [10.12](10-rag/12-prompt-assembly-citations/) |
 | Context manager | An object used with `with` that guarantees setup and cleanup | [02.07](02-python-for-ai/07-errors-context-managers/) |
+| Context map | Diagram of bounded contexts and their relationships | [17.02](17-microservices/02-bounded-contexts/) |
 | Context window | The maximum number of tokens a model can attend over | [05.12](05-llm-fundamentals/12-kv-cache-context/) |
 | Contextual retrieval | Prepending LLM-written document context to chunks before indexing | [10.13](10-rag/13-contextual-retrieval/) |
 | Contract snapshot | A stored copy of the API description compared on every build | [08.11](08-fastapi/11-api-testing/) |
@@ -110,6 +112,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | ETag | A version identifier for a response, used for conditional requests | [08.01](08-fastapi/01-rest-http-basics/) |
 | Eval harness | Code that runs a system over test cases and scores the results | [12.02](12-evaluation-observability/02-golden-datasets-harness/) |
 | Evaluator-optimiser | A generate-evaluate feedback loop between two calls | [11.08](11-agents/08-workflow-patterns/) |
+| Event storming | Workshop technique built around domain events | [17.02](17-microservices/02-bounded-contexts/) |
 | Exact k-NN | Finding the k closest vectors by comparing against all of them | [09.02](09-embeddings-vectordb/02-similarity-nearest-neighbors/) |
 | Expand and contract | Changing schemas in backward-compatible steps across releases | [08.09](08-fastapi/09-alembic-migrations/) |
 | Exponential backoff | Waiting longer after each failed attempt, e.g. 1 s, 2 s, 4 s | [02.07](02-python-for-ai/07-errors-context-managers/) |
