@@ -1,0 +1,10 @@
+fakeredis
+fastapi
+httpx
+pydantic
+pytest
+pytest-httpx
+pyyaml
+schemathesis
+tenacity
+uvicorn

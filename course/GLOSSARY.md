@@ -100,6 +100,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | DoRA | Weight-decomposed LoRA: separate magnitude and direction | [14.08](14-lora-peft/08-other-peft-methods/) |
 | Double quantisation | Quantising the quantisation scales themselves | [14.07](14-lora-peft/07-qlora/) |
 | DPO | Direct Preference Optimization: tuning on preference pairs without RL | [05.15](05-llm-fundamentals/15-base-to-assistant/) |
+| Driver | A requirement or constraint that shapes an architecture decision | [17.01](17-microservices/01-monolith-vs-microservices/) |
 | Early stopping | Stopping training when validation loss stops improving | [13.07](13-fine-tuning/07-overfitting-forgetting/) |
 | Embedding | A dense vector representing a token, sentence or item so that similar things are close | [05.03](05-llm-fundamentals/03-embeddings-intro/) |
 | Encoder | A transformer that maps text to contextual vectors (BERT-style) | [13.05](13-fine-tuning/05-finetune-encoder-classifier/) |
@@ -190,12 +191,14 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | merge_and_unload | PEFT call that folds adapters into base weights | [14.05](14-lora-peft/05-adapter-merge-serve/) |
 | Merging | Folding the adapter into the base weights for inference | [14.02](14-lora-peft/02-lora-from-scratch/) |
 | Metadata filter | A structured condition applied alongside vector similarity | [09.04](09-embeddings-vectordb/04-chroma-basics/) |
+| Microservice | Independently deployable service owning one business capability and its data | [17.01](17-microservices/01-monolith-vs-microservices/) |
 | Middleware | Code that wraps every request and response | [08.10](08-fastapi/10-errors-middleware/) |
 | Migration | A versioned script that changes a database schema up or down | [08.09](08-fastapi/09-alembic-migrations/) |
 | MMR | Maximal marginal relevance: balances relevance against redundancy | [10.07](10-rag/07-dense-retrieval-mmr/) |
 | Mode collapse | A generator producing only a few kinds of output | [15.01](15-image-generation/01-generative-models-map/) |
 | Model card | Documentation of a model's purpose, data, evaluation and limits | [14.09](14-lora-peft/09-adapter-eval-deploy/) |
 | Model registry | A catalogue of model artefacts with versions and metadata | [14.09](14-lora-peft/09-adapter-eval-deploy/) |
+| Modular monolith | Single deployable with enforced internal module boundaries | [17.01](17-microservices/01-monolith-vs-microservices/) |
 | Module | A group of lessons that share one pinned `requirements.txt` | [00.01](00-orientation/01-course-map/) |
 | Monte Carlo | Estimating outcomes by random sampling many simulated runs | [01.05](01-sdlc-planning/05-estimation/) |
 | MoSCoW | Prioritisation into Must, Should, Could and Won't | [01.06](01-sdlc-planning/06-risks-scope-milestones/) |

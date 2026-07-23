@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **162 of 243 lessons**.
+Progress: **163 of 243 lessons**.
 
 ## Modules
 
@@ -25,7 +25,7 @@ Progress: **162 of 243 lessons**.
 | 14 | [LoRA, QLoRA & PEFT](14-lora-peft/) | 9 / 9 |
 | 15 | [Image Generation](15-image-generation/) | 9 / 9 |
 | 16 | [AuthN/AuthZ: OAuth2, OIDC & JWT](16-auth-oauth-jwt/) | 10 / 10 |
-| 17 | Microservices: Plan, Build, Test, Ship | 0 / 18 |
+| 17 | [Microservices: Plan, Build, Test, Ship](17-microservices/) | 1 / 18 |
 | 18 | Architecture Design for an App Service | 0 / 6 |
 | 19 | System Design for AI Services | 0 / 12 |
 | 20 | Delivery & Project Management | 0 / 5 |
@@ -313,3 +313,11 @@ Identity and access for AI services, with a local mini identity provider so ever
 | 08 | [Protect FastAPI endpoints](16-auth-oauth-jwt/08-protect-fastapi/) | FastAPI security utilities (2019) |
 | 09 | [RBAC, ABAC and multi-tenancy](16-auth-oauth-jwt/09-authorization-models/) | RBAC (2004), ABAC (NIST, 2014), OPA (2016) |
 | 10 | [Service-to-service and tool auth](16-auth-oauth-jwt/10-service-auth/) | RFC 8693 (Jan 2020), RFC 8705 (Feb 2020) |
+
+## 17 · Microservices: Plan, Build, Test, Ship
+
+An AI Support Platform of small services, planned, built, tested and containerised. Containers cannot run on this box, so images are linted and services run natively.
+
+| # | Lesson | Existed since |
+|---|---|---|
+| 01 | [Monolith vs microservices](17-microservices/01-monolith-vs-microservices/) | Microservices article (Fowler and Lewis, Mar 2014) |
