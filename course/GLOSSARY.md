@@ -319,6 +319,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Self-consistency | Sampling several answers and taking a majority vote | [06.03](06-prompt-engineering/03-reasoning-prompts/) |
 | Semantic conventions | Standard attribute names for telemetry | [12.06](12-evaluation-observability/06-tracing-otel/) |
 | Sentence embedding | A fixed-size vector representing the meaning of a whole text | [09.01](09-embeddings-vectordb/01-sentence-embeddings/) |
+| Service catalog | Inventory of services with owners, dependencies and objectives | [17.03](17-microservices/03-platform-planning/) |
 | Session | SQLAlchemy's unit of work and transaction scope | [08.08](08-fastapi/08-sqlalchemy-persistence/) |
 | SFT | Supervised fine-tuning on example input/output pairs | [05.15](05-llm-fundamentals/15-base-to-assistant/) |
 | SFTTrainer | TRL's trainer for supervised fine-tuning of language models | [13.06](13-fine-tuning/06-sft-small-llm/) |

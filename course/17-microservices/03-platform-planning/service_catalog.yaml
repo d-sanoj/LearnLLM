@@ -1,0 +1,47 @@
+teams: [platform, support-eng, ml]
+services:
+  gateway:
+    owner: platform
+    purpose: Edge routing, auth pass-through and aggregation for client apps
+    kind: http
+    contract: contracts/gateway.yaml
+    depends_on: [tickets, triage]
+    data_stores: []
+    slo:
+      availability: 99.9
+      latency_p95_ms: 300
+  tickets:
+    owner: support-eng
+    purpose: Owns tickets and their lifecycle
+    kind: http
+    contract: contracts/tickets.yaml
+    depends_on: [redis]
+    data_stores: [tickets-db]
+    slo:
+      availability: 99.9
+      latency_p95_ms: 150
+  triage:
+    owner: ml
+    purpose: Classifies and summarises tickets through the LLM port
+    kind: http
+    contract: contracts/triage.yaml
+    depends_on: [redis]
+    data_stores: []
+    slo:
+      availability: 99.5
+      latency_p95_ms: 8000
+      quality_min_agreement: 0.85
+  redis:
+    owner: platform
+    purpose: Streams for domain events
+    kind: infra
+    depends_on: []
+    data_stores: [redis]
+    slo:
+      availability: 99.95
+milestones:
+  - {name: contracts, lessons: [4]}
+  - {name: services, lessons: [5, 6, 7]}
+  - {name: communication, lessons: [8, 9, 10, 11, 12]}
+  - {name: testing, lessons: [13, 14, 15]}
+  - {name: ship, lessons: [16, 17, 18]}

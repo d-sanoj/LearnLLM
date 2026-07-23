@@ -19,3 +19,4 @@ pytest -q
 |---|---|---|
 | 01 | [Monolith vs microservices](01-monolith-vs-microservices/) | Microservices article (Fowler and Lewis, Mar 2014) |
 | 02 | [Decomposition and bounded contexts](02-bounded-contexts/) | DDD (2003), Event Storming (2013) |
+| 03 | [Planning the platform](03-platform-planning/) | Service catalog practice |
