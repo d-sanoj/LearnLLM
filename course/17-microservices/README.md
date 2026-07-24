@@ -21,3 +21,4 @@ pytest -q
 | 02 | [Decomposition and bounded contexts](02-bounded-contexts/) | DDD (2003), Event Storming (2013) |
 | 03 | [Planning the platform](03-platform-planning/) | Service catalog practice |
 | 04 | [API-first with OpenAPI](04-api-first-openapi/) | OpenAPI 3.1 (Feb 2021) |
+| 05 | [Service 1: API gateway](05-gateway-service/) | API Gateway pattern (2014) |

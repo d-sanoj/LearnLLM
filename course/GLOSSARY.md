@@ -21,6 +21,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Algorithm confusion | Tricking a verifier into using the wrong algorithm or key | [16.03](16-auth-oauth-jwt/03-jwt-anatomy/) |
 | Ancestral sampling | Running the learned reverse chain step by step with fresh noise | [15.03](15-image-generation/03-tiny-ddpm-train/) |
 | ANN | Approximate nearest-neighbour search: faster, slightly less accurate | [09.03](09-embeddings-vectordb/03-ann-hnsw-faiss/) |
+| API gateway | Single entry point that routes and aggregates calls to services | [17.05](17-microservices/05-gateway-service/) |
 | API-first | Designing and agreeing the API contract before implementation | [17.04](17-microservices/04-api-first-openapi/) |
 | App factory | A function that builds a configured FastAPI app, easing testing | [09.08](09-embeddings-vectordb/08-semantic-search-service/) |
 | Argon2id | Memory-hard password hashing function, RFC 9106 | [16.02](16-auth-oauth-jwt/02-password-hashing/) |
@@ -294,6 +295,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Repair loop | Sending validation errors back to the model to fix its output | [06.04](06-prompt-engineering/04-structured-prompting/) |
 | Replanning | Revising the remaining plan after a failure or surprise | [11.05](11-agents/05-planning-decomposition/) |
 | Repository | An interface that makes persistence look like a collection of domain objects | [04.04](04-architecture-mvc/04-repository-unit-of-work/) |
+| Request id | Identifier propagated across services to correlate logs and traces | [17.05](17-microservices/05-gateway-service/) |
 | Reranking | Reordering first-stage candidates with a stronger model | [10.11](10-rag/11-cross-encoder-rerank/) |
 | Residual connection | Adding a layer's input to its output so the layer learns a correction | [05.09](05-llm-fundamentals/09-transformer-block/) |
 | Resource server | The API that accepts and verifies access tokens | [16.08](16-auth-oauth-jwt/08-protect-fastapi/) |

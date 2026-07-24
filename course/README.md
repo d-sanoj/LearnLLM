@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **166 of 243 lessons**.
+Progress: **167 of 243 lessons**.
 
 ## Modules
 
@@ -25,7 +25,7 @@ Progress: **166 of 243 lessons**.
 | 14 | [LoRA, QLoRA & PEFT](14-lora-peft/) | 9 / 9 |
 | 15 | [Image Generation](15-image-generation/) | 9 / 9 |
 | 16 | [AuthN/AuthZ: OAuth2, OIDC & JWT](16-auth-oauth-jwt/) | 10 / 10 |
-| 17 | [Microservices: Plan, Build, Test, Ship](17-microservices/) | 4 / 18 |
+| 17 | [Microservices: Plan, Build, Test, Ship](17-microservices/) | 5 / 18 |
 | 18 | Architecture Design for an App Service | 0 / 6 |
 | 19 | System Design for AI Services | 0 / 12 |
 | 20 | Delivery & Project Management | 0 / 5 |
@@ -324,3 +324,4 @@ An AI Support Platform of small services, planned, built, tested and containeris
 | 02 | [Decomposition and bounded contexts](17-microservices/02-bounded-contexts/) | DDD (2003), Event Storming (2013) |
 | 03 | [Planning the platform](17-microservices/03-platform-planning/) | Service catalog practice |
 | 04 | [API-first with OpenAPI](17-microservices/04-api-first-openapi/) | OpenAPI 3.1 (Feb 2021) |
+| 05 | [Service 1: API gateway](17-microservices/05-gateway-service/) | API Gateway pattern (2014) |
