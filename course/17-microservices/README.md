@@ -22,3 +22,4 @@ pytest -q
 | 03 | [Planning the platform](03-platform-planning/) | Service catalog practice |
 | 04 | [API-first with OpenAPI](04-api-first-openapi/) | OpenAPI 3.1 (Feb 2021) |
 | 05 | [Service 1: API gateway](05-gateway-service/) | API Gateway pattern (2014) |
+| 06 | [Service 2: Ticket service](06-ticket-service/) | Database per service (2014) |

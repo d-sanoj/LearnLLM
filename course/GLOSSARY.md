@@ -5,6 +5,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Term | Meaning | Introduced in |
 |---|---|---|
 | (IA)³ | Learned rescaling vectors for activations | [14.08](14-lora-peft/08-other-peft-methods/) |
+| 409 Conflict | Status for a request that conflicts with the resource's current state | [17.06](17-microservices/06-ticket-service/) |
 | 502 Bad Gateway | A status meaning the server's upstream dependency failed | [08.05](08-fastapi/05-llm-endpoint/) |
 | A/B test | Comparing variants on randomly split traffic | [12.08](12-evaluation-observability/08-online-feedback-drift/) |
 | ABAC | Attribute-based access control | [16.09](16-auth-oauth-jwt/09-authorization-models/) |
@@ -88,6 +89,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Cursor pagination | Paging with an opaque pointer to the last seen item instead of an offset | [08.12](08-fastapi/12-api-design-standards/) |
 | Data drift | A change in the input distribution over time | [12.08](12-evaluation-observability/08-online-feedback-drift/) |
 | Data leakage | Evaluation data appearing in training data | [13.02](13-fine-tuning/02-sft-dataset-design/) |
+| Database per service | Each service exclusively owns its data store | [17.06](17-microservices/06-ticket-service/) |
 | Dataclass | A class whose boilerplate methods are generated from annotated fields | [02.01](02-python-for-ai/01-modern-python/) |
 | DDIM | Denoising diffusion implicit models: a fast, optionally deterministic sampler | [15.04](15-image-generation/04-ddim-sampling/) |
 | Default deny | Refuse unless a rule explicitly allows | [16.09](16-auth-oauth-jwt/09-authorization-models/) |
