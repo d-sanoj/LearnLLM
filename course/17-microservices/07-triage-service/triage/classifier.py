@@ -58,3 +58,68 @@ def parse(text: str) -> TriageOut | None:
         return TriageOut.model_validate(json.loads(text))
     except (json.JSONDecodeError, ValidationError):
         return None
+
+
+def classify(llm: LLMClient, subject: str, body: str) -> TriageOut:
+    messages = build_messages(subject, body)
+    first = llm.complete(messages, max_tokens=200, temperature=0.0).text
+    if (out := parse(first)) is not None:
+        return out
+    repair = messages + [
+        {"role": "assistant", "content": first},
+        {
+            "role": "user",
+            "content": "That was not valid. Reply with the JSON object only, using the allowed labels.",
+        },
+    ]
+    return parse(llm.complete(repair, max_tokens=200, temperature=0.0).text) or FALLBACK
+
+
+class KeywordFakeLLM:
+    """Deterministic stand-in for a model: good enough for local runs and tests."""
+
+    RULES: tuple[tuple[str, str], ...] = (
+        ("charge", "billing"),
+        ("refund", "billing"),
+        ("invoice", "billing"),
+        ("error", "bug"),
+        ("crash", "bug"),
+        ("broken", "bug"),
+        ("password", "account"),
+        ("login", "account"),
+        ("how do i", "how_to"),
+    )
+
+    def __init__(self) -> None:
+        self.calls: list[list[dict[str, str]]] = []
+
+    def complete(
+        self, messages: list[dict[str, str]], max_tokens: int = 512, temperature: float = 0.2
+    ) -> Completion:
+        self.calls.append(messages)
+        text = messages[-1]["content"].lower()
+        category = next((c for k, c in self.RULES if k in text), "other")
+        priority = (
+            "urgent"
+            if "outage" in text or "down" in text
+            else "high"
+            if category == "billing"
+            else "normal"
+        )
+        subject = messages[-1]["content"].split("\n", 1)[0].removeprefix("Subject: ")
+        return Completion(
+            json.dumps({"category": category, "priority": priority, "summary": subject[:200]})
+        )
+
+
+class ScriptedLLM:
+    def __init__(self, replies: list[str | Exception]) -> None:
+        self.replies = list(replies)
+
+    def complete(
+        self, messages: list[dict[str, str]], max_tokens: int = 512, temperature: float = 0.2
+    ) -> Completion:
+        reply = self.replies.pop(0)
+        if isinstance(reply, Exception):
+            raise reply
+        return Completion(reply)
