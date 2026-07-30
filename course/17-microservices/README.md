@@ -23,3 +23,4 @@ pytest -q
 | 04 | [API-first with OpenAPI](04-api-first-openapi/) | OpenAPI 3.1 (Feb 2021) |
 | 05 | [Service 1: API gateway](05-gateway-service/) | API Gateway pattern (2014) |
 | 06 | [Service 2: Ticket service](06-ticket-service/) | Database per service (2014) |
+| 07 | [Service 3: AI triage service](07-triage-service/) | LLM port (this course) |

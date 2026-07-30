@@ -123,6 +123,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Extraction | Pulling structured fields out of unstructured text | [06.06](06-prompt-engineering/06-enterprise-task-prompts/) |
 | Extractive answer | An answer copied from source text rather than generated freely | [10.17](10-rag/17-policy-qa-service/) |
 | Faithfulness | Share of answer claims supported by the retrieved context | [10.15](10-rag/15-rag-eval-generation/) |
+| Fallback | Safe default used when the model cannot produce a valid answer | [17.07](17-microservices/07-triage-service/) |
 | FastMCP | The Python MCP SDK's decorator-based server API | [11.10](11-agents/10-mcp-server/) |
 | Few-shot prompting | Including solved examples in the prompt to show the task | [06.02](06-prompt-engineering/02-few-shot-instructions/) |
 | Fine-tuning | Further training a pre-trained model on task-specific data | [13.01](13-fine-tuning/01-finetune-or-not/) |
@@ -182,6 +183,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Lesson | A folder with `README.md`, code and tests that teaches one concept | [00.01](00-orientation/01-course-map/) |
 | Lifespan | Startup and shutdown logic wrapped around an application's lifetime | [08.07](08-fastapi/07-lifespan-background/) |
 | Linter | A tool that finds likely bugs and style problems without running the code | [03.03](03-code-quality/03-linting-formatting-ruff/) |
+| LLM port | Interface the application uses to call any language model provider | [17.07](17-microservices/07-triage-service/) |
 | LLM-as-judge | Using a model with a rubric to grade outputs | [10.15](10-rag/15-rag-eval-generation/) |
 | Loader | Code that turns a file into text plus metadata | [10.02](10-rag/02-document-loading/) |
 | Lock file | A fully resolved list of every direct and transitive dependency | [00.02](00-orientation/02-dev-environment/) |
@@ -295,6 +297,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Regression gate | A check that blocks a change if quality gets worse | [06.08](06-prompt-engineering/08-prompt-regression-tests/) |
 | Rehash on login | Upgrading a stored hash after a successful verification | [16.02](16-auth-oauth-jwt/02-password-hashing/) |
 | Repair loop | Sending validation errors back to the model to fix its output | [06.04](06-prompt-engineering/04-structured-prompting/) |
+| Repair retry | Re-asking the model after an invalid structured response | [17.07](17-microservices/07-triage-service/) |
 | Replanning | Revising the remaining plan after a failure or surprise | [11.05](11-agents/05-planning-decomposition/) |
 | Repository | An interface that makes persistence look like a collection of domain objects | [04.04](04-architecture-mvc/04-repository-unit-of-work/) |
 | Request id | Identifier propagated across services to correlate logs and traces | [17.05](17-microservices/05-gateway-service/) |
