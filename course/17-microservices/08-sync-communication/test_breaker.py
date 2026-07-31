@@ -28,3 +28,33 @@ def test_gives_up_after_attempts(httpx_mock: HTTPXMock) -> None:
     with make_client("http://tickets.local") as c, pytest.raises(httpx.ConnectError):
         get_json(c, "/tickets/1", attempts=3, initial=0.001, max_wait=0.01)
     assert len(httpx_mock.get_requests()) == 3
+
+
+class Clock:
+    t = 0.0
+
+    def __call__(self) -> float:
+        return self.t
+
+
+def test_breaker_states() -> None:
+    clock = Clock()
+    cb = CircuitBreaker(failure_threshold=2, reset_timeout=10, clock=clock)
+
+    def fail() -> int:
+        raise ConnectionError("down")
+
+    for _ in range(2):
+        with pytest.raises(ConnectionError):
+            cb.call(fail)
+    assert cb.state == "open"
+    with pytest.raises(CircuitOpen):
+        cb.call(lambda: 1)
+    clock.t = 10
+    assert cb.state == "half_open"
+    with pytest.raises(ConnectionError):
+        cb.call(fail)  # trial fails -> open again
+    assert cb.state == "open"
+    clock.t = 25
+    assert cb.call(lambda: 42) == 42
+    assert cb.state == "closed" and cb.failures == 0
