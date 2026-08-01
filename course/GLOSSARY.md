@@ -29,6 +29,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Artifact | A concrete output of a phase (document, test report, runbook) | [01.01](01-sdlc-planning/01-what-is-sdlc/) |
 | ASGI | Asynchronous Server Gateway Interface: the Python standard between async servers and apps | [08.02](08-fastapi/02-fastapi-hello/) |
 | Async job API | Submit-then-poll interface for long-running work | [15.09](15-image-generation/09-image-gen-service/) |
+| At-least-once delivery | Every message is delivered, possibly more than once | [17.09](17-microservices/09-async-messaging/) |
 | Atomic commit | A commit containing one logical change | [00.03](00-orientation/03-git-workflow/) |
 | Attention | Weighting values by how well queries match keys | [05.07](05-llm-fundamentals/07-attention-from-scratch/) |
 | Authentication | Establishing who the caller is | [16.01](16-auth-oauth-jwt/01-authn-vs-authz/) |
@@ -69,6 +70,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Cohen's kappa | Agreement between raters corrected for chance | [12.04](12-evaluation-observability/04-llm-as-judge/) |
 | Collection | A named set of vectors sharing one distance metric | [09.04](09-embeddings-vectordb/04-chroma-basics/) |
 | Composition root | The single place where the object graph is assembled | [04.05](04-architecture-mvc/05-dependency-injection/) |
+| Consumer group | Set of consumers sharing a stream's messages | [17.09](17-microservices/09-async-messaging/) |
 | Contamination | Test data leaking into a model's training data | [12.01](12-evaluation-observability/01-why-eval-hard/) |
 | Context budget | The tokens available for retrieved text in a prompt | [10.12](10-rag/12-prompt-assembly-citations/) |
 | Context manager | An object used with `with` that guarantees setup and cleanup | [02.07](02-python-for-ai/07-errors-context-managers/) |
@@ -249,6 +251,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | PCA | Linear projection onto directions of maximum variance | [09.07](09-embeddings-vectordb/07-embedding-visualization/) |
 | PEFT | Parameter-efficient fine-tuning: training a small set of parameters | [14.01](14-lora-peft/01-why-peft/) |
 | PeftModel | A base model wrapped with parameter-efficient adapters | [14.03](14-lora-peft/03-lora-with-peft/) |
+| Pending entry | A delivered message not yet acknowledged | [17.09](17-microservices/09-async-messaging/) |
 | Perplexity | exp(average negative log-likelihood per token); lower is better | [05.01](05-llm-fundamentals/01-language-models-ngram/) |
 | pgvector | A PostgreSQL extension that adds vector columns and indexes | [09.05](09-embeddings-vectordb/05-qdrant-pgvector/) |
 | Pin | An exact dependency version (`name==1.2.3`) so results are reproducible | [00.02](00-orientation/02-dev-environment/) |

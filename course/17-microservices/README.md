@@ -25,3 +25,4 @@ pytest -q
 | 06 | [Service 2: Ticket service](06-ticket-service/) | Database per service (2014) |
 | 07 | [Service 3: AI triage service](07-triage-service/) | LLM port (this course) |
 | 08 | [Synchronous calls and circuit breakers](08-sync-communication/) | Circuit Breaker (Nygard, 2007; Fowler, 2014) |
+| 09 | [Asynchronous messaging and events](09-async-messaging/) | RabbitMQ (2007), Kafka (2011), Redis Streams (Oct 2018) |
