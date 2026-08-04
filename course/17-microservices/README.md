@@ -27,3 +27,4 @@ pytest -q
 | 08 | [Synchronous calls and circuit breakers](08-sync-communication/) | Circuit Breaker (Nygard, 2007; Fowler, 2014) |
 | 09 | [Asynchronous messaging and events](09-async-messaging/) | RabbitMQ (2007), Kafka (2011), Redis Streams (Oct 2018) |
 | 10 | [Data ownership, sagas and outbox](10-data-ownership-sagas/) | Sagas (1987), Microservices Patterns (2018) |
+| 11 | [Idempotency and delivery guarantees](11-idempotency-delivery/) | Idempotency keys (Stripe API, 2015) |

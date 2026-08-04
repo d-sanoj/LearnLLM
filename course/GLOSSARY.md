@@ -123,6 +123,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Evaluator-optimiser | A generate-evaluate feedback loop between two calls | [11.08](11-agents/08-workflow-patterns/) |
 | Event storming | Workshop technique built around domain events | [17.02](17-microservices/02-bounded-contexts/) |
 | Exact k-NN | Finding the k closest vectors by comparing against all of them | [09.02](09-embeddings-vectordb/02-similarity-nearest-neighbors/) |
+| Exactly-once processing | Duplicate deliveries have no additional effect | [17.11](17-microservices/11-idempotency-delivery/) |
 | Expand and contract | Changing schemas in backward-compatible steps across releases | [08.09](08-fastapi/09-alembic-migrations/) |
 | Exponential backoff | Waiting longer after each failed attempt, e.g. 1 s, 2 s, 4 s | [02.07](02-python-for-ai/07-errors-context-managers/) |
 | Extraction | Pulling structured fields out of unstructured text | [06.06](06-prompt-engineering/06-enterprise-task-prompts/) |
