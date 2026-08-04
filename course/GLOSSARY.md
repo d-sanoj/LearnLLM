@@ -59,6 +59,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Chat template | The rule for flattening role-tagged messages into one token sequence | [05.15](05-llm-fundamentals/15-base-to-assistant/) |
 | Checkpoint | Saved model weights plus the config needed to reload them | [05.10](05-llm-fundamentals/10-tiny-gpt-training/) |
 | Chinchilla rule | Compute-optimal training uses about 20 tokens per parameter | [05.14](05-llm-fundamentals/14-scaling-laws-memory/) |
+| Choreography | Coordination through events, without a central controller | [17.10](17-microservices/10-data-ownership-sagas/) |
 | Chunk | A piece of a document indexed and retrieved as a unit | [10.01](10-rag/01-rag-overview/) |
 | Circuit breaker | Component that fails fast after repeated downstream failures | [17.08](17-microservices/08-sync-communication/) |
 | Claim | A statement inside a token, such as `sub` or `exp` | [16.03](16-auth-oauth-jwt/03-jwt-anatomy/) |
@@ -69,6 +70,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Code verifier | Secret random string kept by the client | [16.05](16-auth-oauth-jwt/05-auth-code-pkce/) |
 | Cohen's kappa | Agreement between raters corrected for chance | [12.04](12-evaluation-observability/04-llm-as-judge/) |
 | Collection | A named set of vectors sharing one distance metric | [09.04](09-embeddings-vectordb/04-chroma-basics/) |
+| Compensating action | Operation that semantically undoes an earlier step | [17.10](17-microservices/10-data-ownership-sagas/) |
 | Composition root | The single place where the object graph is assembled | [04.05](04-architecture-mvc/05-dependency-injection/) |
 | Consumer group | Set of consumers sharing a stream's messages | [17.09](17-microservices/09-async-messaging/) |
 | Contamination | Test data leaking into a model's training data | [12.01](12-evaluation-observability/01-why-eval-hard/) |
@@ -321,6 +323,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Rubric | Explicit weighted criteria for grading an answer | [12.03](12-evaluation-observability/03-metrics-scorers/) |
 | safetensors | A safe, fast file format for tensors | [14.05](14-lora-peft/05-adapter-merge-serve/) |
 | Safety filter | A check that rejects disallowed prompts or outputs | [15.09](15-image-generation/09-image-gen-service/) |
+| Saga | Sequence of local transactions with compensating actions | [17.10](17-microservices/10-data-ownership-sagas/) |
 | Salt | Random per-password value mixed into the hash | [16.02](16-auth-oauth-jwt/02-password-hashing/) |
 | Scaling law | An empirical power-law relation between model size, data, compute and loss | [05.14](05-llm-fundamentals/14-scaling-laws-memory/) |
 | Scenario test | A scripted end-to-end task with expected outcome for an agent | [11.12](11-agents/12-helpdesk-agent/) |
@@ -377,6 +380,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Trace | A structured log of every step for debugging and evaluation | [11.03](11-agents/03-agent-loop/) |
 | Trainer | Hugging Face's high-level training loop | [13.05](13-fine-tuning/05-finetune-encoder-classifier/) |
 | Training tokens | Tokens processed per epoch; the unit of fine-tuning cost | [13.10](13-fine-tuning/10-managed-finetuning-formats/) |
+| Transactional outbox | Writing events in the same transaction as the data change | [17.10](17-microservices/10-data-ownership-sagas/) |
 | TTFT | Time to first token: delay before the first piece of a streamed answer | [07.03](07-llm-apis/03-streaming-sse/) |
 | Twelve-Factor App | A 2011 methodology for building portable, deployable services | [03.02](03-code-quality/02-enterprise-folder-structure/) |
 | Twelve-Factor config | Keeping per-deployment settings in environment variables | [03.08](03-code-quality/08-configuration-management/) |

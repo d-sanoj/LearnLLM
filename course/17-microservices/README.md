@@ -26,3 +26,4 @@ pytest -q
 | 07 | [Service 3: AI triage service](07-triage-service/) | LLM port (this course) |
 | 08 | [Synchronous calls and circuit breakers](08-sync-communication/) | Circuit Breaker (Nygard, 2007; Fowler, 2014) |
 | 09 | [Asynchronous messaging and events](09-async-messaging/) | RabbitMQ (2007), Kafka (2011), Redis Streams (Oct 2018) |
+| 10 | [Data ownership, sagas and outbox](10-data-ownership-sagas/) | Sagas (1987), Microservices Patterns (2018) |
