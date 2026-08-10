@@ -50,3 +50,15 @@ class Registry:
             raise NoInstance(service)
         counter = self._rr.setdefault(service, itertools.count())
         return urls[next(counter) % len(urls)]
+
+
+def readiness(deps: dict[str, str], client: httpx.Client) -> dict[str, object]:
+    """Probe each dependency's /healthz; ready only if all respond 200."""
+    checks: dict[str, str] = {}
+    for name, url in deps.items():
+        try:
+            r = client.get(f"{url.rstrip('/')}/healthz", timeout=1.0)
+            checks[name] = "ok" if r.status_code == 200 else f"status {r.status_code}"
+        except httpx.HTTPError as exc:
+            checks[name] = f"error {type(exc).__name__}"
+    return {"ready": all(v == "ok" for v in checks.values()), "checks": checks}

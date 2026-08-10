@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **173 of 243 lessons**.
+Progress: **174 of 243 lessons**.
 
 ## Modules
 
@@ -25,7 +25,7 @@ Progress: **173 of 243 lessons**.
 | 14 | [LoRA, QLoRA & PEFT](14-lora-peft/) | 9 / 9 |
 | 15 | [Image Generation](15-image-generation/) | 9 / 9 |
 | 16 | [AuthN/AuthZ: OAuth2, OIDC & JWT](16-auth-oauth-jwt/) | 10 / 10 |
-| 17 | [Microservices: Plan, Build, Test, Ship](17-microservices/) | 11 / 18 |
+| 17 | [Microservices: Plan, Build, Test, Ship](17-microservices/) | 12 / 18 |
 | 18 | Architecture Design for an App Service | 0 / 6 |
 | 19 | System Design for AI Services | 0 / 12 |
 | 20 | Delivery & Project Management | 0 / 5 |
@@ -331,3 +331,4 @@ An AI Support Platform of small services, planned, built, tested and containeris
 | 09 | [Asynchronous messaging and events](17-microservices/09-async-messaging/) | RabbitMQ (2007), Kafka (2011), Redis Streams (Oct 2018) |
 | 10 | [Data ownership, sagas and outbox](17-microservices/10-data-ownership-sagas/) | Sagas (1987), Microservices Patterns (2018) |
 | 11 | [Idempotency and delivery guarantees](17-microservices/11-idempotency-delivery/) | Idempotency keys (Stripe API, 2015) |
+| 12 | [Configuration, discovery and 12-factor](17-microservices/12-config-discovery-12factor/) | Twelve-Factor App (2011) |

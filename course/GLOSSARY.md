@@ -190,6 +190,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Lesson | A folder with `README.md`, code and tests that teaches one concept | [00.01](00-orientation/01-course-map/) |
 | Lifespan | Startup and shutdown logic wrapped around an application's lifetime | [08.07](08-fastapi/07-lifespan-background/) |
 | Linter | A tool that finds likely bugs and style problems without running the code | [03.03](03-code-quality/03-linting-formatting-ruff/) |
+| Liveness / readiness | Health questions: is it running / can it take traffic | [17.12](17-microservices/12-config-discovery-12factor/) |
 | LLM port | Interface the application uses to call any language model provider | [17.07](17-microservices/07-triage-service/) |
 | LLM-as-judge | Using a model with a rubric to grade outputs | [10.15](10-rag/15-rag-eval-generation/) |
 | Loader | Code that turns a file into text plus metadata | [10.02](10-rag/02-document-loading/) |
@@ -338,6 +339,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Semantic conventions | Standard attribute names for telemetry | [12.06](12-evaluation-observability/06-tracing-otel/) |
 | Sentence embedding | A fixed-size vector representing the meaning of a whole text | [09.01](09-embeddings-vectordb/01-sentence-embeddings/) |
 | Service catalog | Inventory of services with owners, dependencies and objectives | [17.03](17-microservices/03-platform-planning/) |
+| Service discovery | Mechanism for locating service instances | [17.12](17-microservices/12-config-discovery-12factor/) |
 | Session | SQLAlchemy's unit of work and transaction scope | [08.08](08-fastapi/08-sqlalchemy-persistence/) |
 | SFT | Supervised fine-tuning on example input/output pairs | [05.15](05-llm-fundamentals/15-base-to-assistant/) |
 | SFTTrainer | TRL's trainer for supervised fine-tuning of language models | [13.06](13-fine-tuning/06-sft-small-llm/) |

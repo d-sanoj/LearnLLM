@@ -28,3 +28,4 @@ pytest -q
 | 09 | [Asynchronous messaging and events](09-async-messaging/) | RabbitMQ (2007), Kafka (2011), Redis Streams (Oct 2018) |
 | 10 | [Data ownership, sagas and outbox](10-data-ownership-sagas/) | Sagas (1987), Microservices Patterns (2018) |
 | 11 | [Idempotency and delivery guarantees](11-idempotency-delivery/) | Idempotency keys (Stripe API, 2015) |
+| 12 | [Configuration, discovery and 12-factor](12-config-discovery-12factor/) | Twelve-Factor App (2011) |
