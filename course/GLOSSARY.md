@@ -28,6 +28,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Argon2id | Memory-hard password hashing function, RFC 9106 | [16.02](16-auth-oauth-jwt/02-password-hashing/) |
 | Artifact | A concrete output of a phase (document, test report, runbook) | [01.01](01-sdlc-planning/01-what-is-sdlc/) |
 | ASGI | Asynchronous Server Gateway Interface: the Python standard between async servers and apps | [08.02](08-fastapi/02-fastapi-hello/) |
+| ASGITransport | httpx transport that calls an ASGI app in-process | [17.13](17-microservices/13-testing-unit-component/) |
 | Async job API | Submit-then-poll interface for long-running work | [15.09](15-image-generation/09-image-gen-service/) |
 | At-least-once delivery | Every message is delivered, possibly more than once | [17.09](17-microservices/09-async-messaging/) |
 | Atomic commit | A commit containing one logical change | [00.03](00-orientation/03-git-workflow/) |
@@ -71,6 +72,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Cohen's kappa | Agreement between raters corrected for chance | [12.04](12-evaluation-observability/04-llm-as-judge/) |
 | Collection | A named set of vectors sharing one distance metric | [09.04](09-embeddings-vectordb/04-chroma-basics/) |
 | Compensating action | Operation that semantically undoes an earlier step | [17.10](17-microservices/10-data-ownership-sagas/) |
+| Component test | Test of one service through its real interface with dependencies faked | [17.13](17-microservices/13-testing-unit-component/) |
 | Composition root | The single place where the object graph is assembled | [04.05](04-architecture-mvc/05-dependency-injection/) |
 | Consumer group | Set of consumers sharing a stream's messages | [17.09](17-microservices/09-async-messaging/) |
 | Contamination | Test data leaking into a model's training data | [12.01](12-evaluation-observability/01-why-eval-hard/) |
@@ -372,6 +374,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Tensor | An n-dimensional array, the core data type of PyTorch | [05.06](05-llm-fundamentals/06-pytorch-essentials/) |
 | Term saturation | Diminishing returns from repeated occurrences of a term | [10.08](10-rag/08-bm25-sparse/) |
 | Test double | A stand-in for a real dependency in a test (stub, spy, mock, fake) | [03.06](03-code-quality/06-test-design-coverage/) |
+| Test pyramid | Guideline to have many unit tests and few end-to-end tests | [17.13](17-microservices/13-testing-unit-component/) |
 | Time embedding | A vector encoding the diffusion step for the network | [15.03](15-image-generation/03-tiny-ddpm-train/) |
 | Token | The unit a model reads: usually a word piece, mapped to an integer | [05.02](05-llm-fundamentals/02-tokenization-bpe/) |
 | Token exchange | RFC 8693: trading one token for another with different audience or scopes | [16.10](16-auth-oauth-jwt/10-service-auth/) |

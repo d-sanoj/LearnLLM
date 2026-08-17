@@ -1,0 +1,30 @@
+{
+  "consumer": "gateway",
+  "provider": "tickets",
+  "interactions": [
+    {
+      "description": "create a ticket",
+      "state": [],
+      "request": {"method": "POST", "path": "/tickets", "json": {"customer": "acme", "subject": "Refund", "body": "charged twice"}},
+      "response": {"status": 201, "json": {"id": "integer", "subject": "string", "body": "string", "status": "string"}}
+    },
+    {
+      "description": "get an existing ticket",
+      "state": [{"method": "POST", "path": "/tickets", "json": {"customer": "acme", "subject": "Refund", "body": "charged twice"}}],
+      "request": {"method": "GET", "path": "/tickets/1"},
+      "response": {"status": 200, "json": {"id": "integer", "subject": "string", "body": "string", "status": "string"}}
+    },
+    {
+      "description": "store triage results",
+      "state": [{"method": "POST", "path": "/tickets", "json": {"customer": "acme", "subject": "Refund", "body": "charged twice"}}],
+      "request": {"method": "PATCH", "path": "/tickets/1", "json": {"status": "triaged", "category": "billing", "priority": "high", "summary": "double charge"}},
+      "response": {"status": 200, "json": {"id": "integer", "status": "string", "category": "string", "priority": "string", "summary": "string"}}
+    },
+    {
+      "description": "missing ticket",
+      "state": [],
+      "request": {"method": "GET", "path": "/tickets/999"},
+      "response": {"status": 404, "json": {"detail": "string"}}
+    }
+  ]
+}
