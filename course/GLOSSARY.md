@@ -75,6 +75,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Component test | Test of one service through its real interface with dependencies faked | [17.13](17-microservices/13-testing-unit-component/) |
 | Composition root | The single place where the object graph is assembled | [04.05](04-architecture-mvc/05-dependency-injection/) |
 | Consumer group | Set of consumers sharing a stream's messages | [17.09](17-microservices/09-async-messaging/) |
+| Consumer-driven contract | Expectations written by a consumer and verified by the provider | [17.14](17-microservices/14-testing-contracts/) |
 | Contamination | Test data leaking into a model's training data | [12.01](12-evaluation-observability/01-why-eval-hard/) |
 | Context budget | The tokens available for retrieved text in a prompt | [10.12](10-rag/12-prompt-assembly-citations/) |
 | Context manager | An object used with `with` that guarantees setup and cleanup | [02.07](02-python-for-ai/07-errors-context-managers/) |
@@ -282,8 +283,10 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Prompt tuning | Learning soft prompt embeddings prepended to the input | [14.08](14-lora-peft/08-other-peft-methods/) |
 | Prompt-completion format | Training rows split into an input prompt and a target completion | [13.06](13-fine-tuning/06-sft-small-llm/) |
 | Property-based test | A test asserting a rule over many generated inputs | [03.07](03-code-quality/07-property-based-testing/) |
+| Property-based testing | Generating many inputs from a specification to test properties | [17.14](17-microservices/14-testing-contracts/) |
 | Protocol | A structural interface: any class with matching methods satisfies it | [02.02](02-python-for-ai/02-typing-protocols/) |
 | Provider abstraction | One internal interface hiding differences between model vendors | [07.08](07-llm-apis/08-provider-abstraction/) |
+| Provider state | Setup that puts the provider in the state an interaction needs | [17.14](17-microservices/14-testing-contracts/) |
 | PSI | Population stability index, a drift measure over categories | [12.08](12-evaluation-observability/08-online-feedback-drift/) |
 | Public client | A client that cannot keep a secret | [16.04](16-auth-oauth-jwt/04-oauth2-framework/) |
 | Pydantic | A library that validates data using Python type hints | [02.03](02-python-for-ai/03-pydantic-validation/) |

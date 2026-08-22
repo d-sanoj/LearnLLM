@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **175 of 243 lessons**.
+Progress: **176 of 243 lessons**.
 
 ## Modules
 
@@ -25,7 +25,7 @@ Progress: **175 of 243 lessons**.
 | 14 | [LoRA, QLoRA & PEFT](14-lora-peft/) | 9 / 9 |
 | 15 | [Image Generation](15-image-generation/) | 9 / 9 |
 | 16 | [AuthN/AuthZ: OAuth2, OIDC & JWT](16-auth-oauth-jwt/) | 10 / 10 |
-| 17 | [Microservices: Plan, Build, Test, Ship](17-microservices/) | 13 / 18 |
+| 17 | [Microservices: Plan, Build, Test, Ship](17-microservices/) | 14 / 18 |
 | 18 | Architecture Design for an App Service | 0 / 6 |
 | 19 | System Design for AI Services | 0 / 12 |
 | 20 | Delivery & Project Management | 0 / 5 |
@@ -333,3 +333,4 @@ An AI Support Platform of small services, planned, built, tested and containeris
 | 11 | [Idempotency and delivery guarantees](17-microservices/11-idempotency-delivery/) | Idempotency keys (Stripe API, 2015) |
 | 12 | [Configuration, discovery and 12-factor](17-microservices/12-config-discovery-12factor/) | Twelve-Factor App (2011) |
 | 13 | [Testing microservices I: unit and component](17-microservices/13-testing-unit-component/) | Test pyramid (2009) |
+| 14 | [Testing II: contract tests](17-microservices/14-testing-contracts/) | Pact (2013), OpenAPI 3.1 (2021) |
