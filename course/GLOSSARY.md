@@ -118,6 +118,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Early stopping | Stopping training when validation loss stops improving | [13.07](13-fine-tuning/07-overfitting-forgetting/) |
 | Embedding | A dense vector representing a token, sentence or item so that similar things are close | [05.03](05-llm-fundamentals/03-embeddings-intro/) |
 | Encoder | A transformer that maps text to contextual vectors (BERT-style) | [13.05](13-fine-tuning/05-finetune-encoder-classifier/) |
+| End-to-end test | Test of a user journey through the deployed system | [17.15](17-microservices/15-testing-integration-e2e/) |
 | Energy distance | A distance between two sample sets used to compare distributions | [15.01](15-image-generation/01-generative-models-map/) |
 | Entity | A domain object with a persistent identity | [04.07](04-architecture-mvc/07-domain-modeling/) |
 | Error budget | The amount of unreliability an SLO allows | [01.03](01-sdlc-planning/03-nfr-slos/) |
@@ -337,6 +338,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Scheduler | The component implementing the sampling algorithm | [15.06](15-image-generation/06-latent-diffusion-sd/) |
 | Scope | A named permission requested by a client | [16.04](16-auth-oauth-jwt/04-oauth2-framework/) |
 | Scratchpad | The running record of steps the agent reasons over | [11.03](11-agents/03-agent-loop/) |
+| Scripted fake | Deterministic stand-in for an external dependency | [17.15](17-microservices/15-testing-integration-e2e/) |
 | SDK | Software development kit: a library wrapping an API with typed helpers | [07.02](07-llm-apis/02-openai-sdk/) |
 | SDLC | The stages software passes through from idea to retirement | [01.01](01-sdlc-planning/01-what-is-sdlc/) |
 | SecretStr | A Pydantic type that hides its value in repr and logs | [03.08](03-code-quality/08-configuration-management/) |

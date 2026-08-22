@@ -31,3 +31,4 @@ pytest -q
 | 12 | [Configuration, discovery and 12-factor](12-config-discovery-12factor/) | Twelve-Factor App (2011) |
 | 13 | [Testing microservices I: unit and component](13-testing-unit-component/) | Test pyramid (2009) |
 | 14 | [Testing II: contract tests](14-testing-contracts/) | Pact (2013), OpenAPI 3.1 (2021) |
+| 15 | [Testing III: integration and end-to-end](15-testing-integration-e2e/) | Practice |
