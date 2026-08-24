@@ -1,0 +1,69 @@
+name: ai-support-platform
+
+x-service: &service
+  restart: unless-stopped
+  deploy:
+    resources:
+      limits: {cpus: "0.50", memory: 512M}
+
+services:
+  redis:
+    <<: *service
+    image: redis:7.4.2-alpine
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes: [redis-data:/data]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 2s
+      retries: 5
+
+  tickets:
+    <<: *service
+    build: {context: .., dockerfile: 16-dockerfile-best-practices/Dockerfile.tickets}
+    environment:
+      TICKETS_DB: /data/tickets.db
+      REDIS_URL: redis://redis:6379/0
+    volumes: [tickets-data:/data]
+    depends_on:
+      redis: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/healthz')"]
+      interval: 10s
+      timeout: 2s
+      retries: 3
+
+  triage:
+    <<: *service
+    build: {context: .., dockerfile: 16-dockerfile-best-practices/Dockerfile.triage}
+    environment:
+      REDIS_URL: redis://redis:6379/0
+      LLM_API_KEY: ${LLM_API_KEY:-}
+    depends_on:
+      redis: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/healthz')"]
+      interval: 10s
+      timeout: 2s
+      retries: 3
+
+  gateway:
+    <<: *service
+    build: {context: .., dockerfile: 16-dockerfile-best-practices/Dockerfile.gateway}
+    ports: ["8080:8000"]
+    environment:
+      TICKETS_URL: http://tickets:8000
+      TRIAGE_URL: http://triage:8000
+      API_TOKEN: ${API_TOKEN:?set API_TOKEN}
+    depends_on:
+      tickets: {condition: service_healthy}
+      triage: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/healthz')"]
+      interval: 10s
+      timeout: 2s
+      retries: 3
+
+volumes:
+  redis-data:
+  tickets-data:
