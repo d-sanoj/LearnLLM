@@ -32,3 +32,4 @@ pytest -q
 | 13 | [Testing microservices I: unit and component](13-testing-unit-component/) | Test pyramid (2009) |
 | 14 | [Testing II: contract tests](14-testing-contracts/) | Pact (2013), OpenAPI 3.1 (2021) |
 | 15 | [Testing III: integration and end-to-end](15-testing-integration-e2e/) | Practice |
+| 16 | [Containerising with Docker](16-dockerfile-best-practices/) | Docker (Mar 2013), multi-stage builds (May 2017) |

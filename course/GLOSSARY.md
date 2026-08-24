@@ -51,6 +51,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Break-even | The volume at which an up-front cost is repaid by savings | [13.01](13-fine-tuning/01-finetune-or-not/) |
 | Broadcasting | NumPy's rule for combining arrays of different shapes | [02.05](02-python-for-ai/05-numpy-vectors/) |
 | Budget guard | A check that blocks calls once a spending limit would be exceeded | [07.07](07-llm-apis/07-token-cost-accounting/) |
+| Build context | Files sent to the Docker daemon for a build | [17.16](17-microservices/16-dockerfile-best-practices/) |
 | C2PA | Standard for signed content-provenance metadata | [15.09](15-image-generation/09-image-gen-service/) |
 | Catastrophic forgetting | Losing earlier abilities after training on a new task | [13.07](13-fine-tuning/07-overfitting-forgetting/) |
 | Causal mask | A mask preventing each position from attending to later positions | [05.08](05-llm-fundamentals/08-multihead-masking-positions/) |
@@ -128,6 +129,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Event storming | Workshop technique built around domain events | [17.02](17-microservices/02-bounded-contexts/) |
 | Exact k-NN | Finding the k closest vectors by comparing against all of them | [09.02](09-embeddings-vectordb/02-similarity-nearest-neighbors/) |
 | Exactly-once processing | Duplicate deliveries have no additional effect | [17.11](17-microservices/11-idempotency-delivery/) |
+| Exec form | JSON-array CMD/ENTRYPOINT that runs without a shell | [17.16](17-microservices/16-dockerfile-best-practices/) |
 | Expand and contract | Changing schemas in backward-compatible steps across releases | [08.09](08-fastapi/09-alembic-migrations/) |
 | Exponential backoff | Waiting longer after each failed attempt, e.g. 1 s, 2 s, 4 s | [02.07](02-python-for-ai/07-errors-context-managers/) |
 | Extraction | Pulling structured fields out of unstructured text | [06.06](06-prompt-engineering/06-enterprise-task-prompts/) |
@@ -227,6 +229,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | MTEB | A public benchmark comparing embedding models across many tasks | [09.06](09-embeddings-vectordb/06-embedding-model-selection/) |
 | Multi-adapter serving | Serving many adapters on one shared base model | [14.05](14-lora-peft/05-adapter-merge-serve/) |
 | Multi-hop retrieval | Chaining retrievals through an intermediate entity | [10.16](10-rag/16-advanced-rag/) |
+| Multi-stage build | Dockerfile with several FROM stages, copying artefacts between them | [17.16](17-microservices/16-dockerfile-best-practices/) |
 | MVC | Model-View-Controller: separating data and rules, presentation and input handling | [04.01](04-architecture-mvc/01-mvc-explained/) |
 | mypy | A static type checker for Python | [03.04](03-code-quality/04-static-typing-mypy/) |
 | nDCG | Normalised discounted cumulative gain, a ranking quality score | [09.06](09-embeddings-vectordb/06-embedding-model-selection/) |
