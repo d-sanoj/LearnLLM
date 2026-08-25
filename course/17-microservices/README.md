@@ -33,3 +33,4 @@ pytest -q
 | 14 | [Testing II: contract tests](14-testing-contracts/) | Pact (2013), OpenAPI 3.1 (2021) |
 | 15 | [Testing III: integration and end-to-end](15-testing-integration-e2e/) | Practice |
 | 16 | [Containerising with Docker](16-dockerfile-best-practices/) | Docker (Mar 2013), multi-stage builds (May 2017) |
+| 17 | [Docker Compose for the platform](17-docker-compose-platform/) | Compose Specification (Apr 2020) |

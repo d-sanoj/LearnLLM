@@ -74,6 +74,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Collection | A named set of vectors sharing one distance metric | [09.04](09-embeddings-vectordb/04-chroma-basics/) |
 | Compensating action | Operation that semantically undoes an earlier step | [17.10](17-microservices/10-data-ownership-sagas/) |
 | Component test | Test of one service through its real interface with dependencies faked | [17.13](17-microservices/13-testing-unit-component/) |
+| Compose file | YAML description of a multi-container application | [17.17](17-microservices/17-docker-compose-platform/) |
 | Composition root | The single place where the object graph is assembled | [04.05](04-architecture-mvc/05-dependency-injection/) |
 | Consumer group | Set of consumers sharing a stream's messages | [17.09](17-microservices/09-async-messaging/) |
 | Consumer-driven contract | Expectations written by a consumer and verified by the provider | [17.14](17-microservices/14-testing-contracts/) |
@@ -232,6 +233,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Multi-stage build | Dockerfile with several FROM stages, copying artefacts between them | [17.16](17-microservices/16-dockerfile-best-practices/) |
 | MVC | Model-View-Controller: separating data and rules, presentation and input handling | [04.01](04-architecture-mvc/01-mvc-explained/) |
 | mypy | A static type checker for Python | [03.04](03-code-quality/04-static-typing-mypy/) |
+| Named volume | Docker-managed persistent storage referenced by name | [17.17](17-microservices/17-docker-compose-platform/) |
 | nDCG | Normalised discounted cumulative gain, a ranking quality score | [09.06](09-embeddings-vectordb/06-embedding-model-selection/) |
 | Negative prompt | A condition to steer away from | [15.05](15-image-generation/05-classifier-free-guidance/) |
 | NF4 | 4-bit NormalFloat: levels at normal-distribution quantiles | [14.07](14-lora-peft/07-qlora/) |
@@ -350,6 +352,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Sentence embedding | A fixed-size vector representing the meaning of a whole text | [09.01](09-embeddings-vectordb/01-sentence-embeddings/) |
 | Service catalog | Inventory of services with owners, dependencies and objectives | [17.03](17-microservices/03-platform-planning/) |
 | Service discovery | Mechanism for locating service instances | [17.12](17-microservices/12-config-discovery-12factor/) |
+| service_healthy | depends_on condition that waits for a dependency's health check | [17.17](17-microservices/17-docker-compose-platform/) |
 | Session | SQLAlchemy's unit of work and transaction scope | [08.08](08-fastapi/08-sqlalchemy-persistence/) |
 | SFT | Supervised fine-tuning on example input/output pairs | [05.15](05-llm-fundamentals/15-base-to-assistant/) |
 | SFTTrainer | TRL's trainer for supervised fine-tuning of language models | [13.06](13-fine-tuning/06-sft-small-llm/) |
