@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **179 of 243 lessons**.
+Progress: **180 of 243 lessons**.
 
 ## Modules
 
@@ -25,7 +25,7 @@ Progress: **179 of 243 lessons**.
 | 14 | [LoRA, QLoRA & PEFT](14-lora-peft/) | 9 / 9 |
 | 15 | [Image Generation](15-image-generation/) | 9 / 9 |
 | 16 | [AuthN/AuthZ: OAuth2, OIDC & JWT](16-auth-oauth-jwt/) | 10 / 10 |
-| 17 | [Microservices: Plan, Build, Test, Ship](17-microservices/) | 17 / 18 |
+| 17 | [Microservices: Plan, Build, Test, Ship](17-microservices/) | 18 / 18 |
 | 18 | Architecture Design for an App Service | 0 / 6 |
 | 19 | System Design for AI Services | 0 / 12 |
 | 20 | Delivery & Project Management | 0 / 5 |
@@ -337,3 +337,4 @@ An AI Support Platform of small services, planned, built, tested and containeris
 | 15 | [Testing III: integration and end-to-end](17-microservices/15-testing-integration-e2e/) | Practice |
 | 16 | [Containerising with Docker](17-microservices/16-dockerfile-best-practices/) | Docker (Mar 2013), multi-stage builds (May 2017) |
 | 17 | [Docker Compose for the platform](17-microservices/17-docker-compose-platform/) | Compose Specification (Apr 2020) |
+| 18 | [CI/CD with GitHub Actions](17-microservices/18-ci-cd-github-actions/) | GitHub Actions (GA Nov 2019) |

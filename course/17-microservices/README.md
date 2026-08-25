@@ -34,3 +34,4 @@ pytest -q
 | 15 | [Testing III: integration and end-to-end](15-testing-integration-e2e/) | Practice |
 | 16 | [Containerising with Docker](16-dockerfile-best-practices/) | Docker (Mar 2013), multi-stage builds (May 2017) |
 | 17 | [Docker Compose for the platform](17-docker-compose-platform/) | Compose Specification (Apr 2020) |
+| 18 | [CI/CD with GitHub Actions](18-ci-cd-github-actions/) | GitHub Actions (GA Nov 2019) |

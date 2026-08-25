@@ -1,0 +1,83 @@
+name: course-ci
+
+on:
+  push:
+    branches: [main]
+    paths: ["course/**", "scripts/**", ".github/workflows/course-ci.yml"]
+  pull_request:
+    paths: ["course/**", "scripts/**", ".github/workflows/course-ci.yml"]
+  workflow_dispatch:
+    inputs:
+      module:
+        description: "Module folder to test, e.g. 17-microservices"
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: course-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - name: Ruff
+        run: uvx ruff@0.14.10 check course scripts --select E,F,B,UP,SIM --ignore E501 --target-version py312
+
+  changed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      modules: ${{ steps.find.outputs.modules }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - id: find
+        env:
+          EVENT: ${{ github.event_name }}
+          INPUT_MODULE: ${{ github.event.inputs.module }}
+          BEFORE: ${{ github.event.before }}
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          if [ "$EVENT" = "workflow_dispatch" ]; then
+            mods="$INPUT_MODULE"
+          else
+            from="${BASE:-$BEFORE}"
+            if git cat-file -e "$from^{commit}" 2>/dev/null; then
+              mods=$(git diff --name-only "$from" HEAD -- course | cut -d/ -f2 | grep -E '^[0-9]{2}-' | grep -v '^23-' | sort -u || true)
+            else
+              mods=""  # unknown base (new branch or rewritten history): lint only
+            fi
+          fi
+          json=$(printf '%s\n' $mods | python3 -c 'import json,sys; print(json.dumps([l.strip() for l in sys.stdin if l.strip()]))')
+          echo "modules=$json" >> "$GITHUB_OUTPUT"
+          echo "changed modules: $json"
+
+  test:
+    needs: changed
+    if: needs.changed.outputs.modules != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        module: ${{ fromJSON(needs.changed.outputs.modules) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - name: Install module requirements
+        run: |
+          uv venv --python 3.12
+          uv pip install -r "course/${{ matrix.module }}/requirements.txt" \
+            --extra-index-url https://download.pytorch.org/whl/cpu --index-strategy unsafe-best-match
+      - name: Verify lessons (twice)
+        env:
+          HF_HUB_OFFLINE: "1"
+        run: .venv/bin/python scripts/verify_lessons.py --module "${{ matrix.module }}"

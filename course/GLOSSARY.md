@@ -209,6 +209,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Lost in the middle | Models' weaker use of information placed mid-context | [10.12](10-rag/12-prompt-assembly-citations/) |
 | Managed fine-tuning | Training a private model variant through a provider's API | [13.10](13-fine-tuning/10-managed-finetuning-formats/) |
 | Manifest | A record of what was indexed, with hashes, for incremental updates | [10.06](10-rag/06-ingestion-pipeline/) |
+| Matrix | Running a job once per combination of values | [17.18](17-microservices/18-ci-cd-github-actions/) |
 | MCP | Model Context Protocol: an open standard connecting AI apps to tools and data | [11.09](11-agents/09-mcp-concepts/) |
 | MCP host | The application that runs MCP clients and talks to the model | [11.09](11-agents/09-mcp-concepts/) |
 | Mean pooling | Averaging token vectors (ignoring padding) into one vector | [09.01](09-embeddings-vectordb/01-sentence-embeddings/) |
@@ -258,6 +259,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Paired comparison | Comparing two systems case by case on the same inputs | [13.08](13-fine-tuning/08-evaluating-finetuned/) |
 | Pairwise comparison | Judging which of two answers is better | [12.04](12-evaluation-observability/04-llm-as-judge/) |
 | Parametrize | Running one test function over several sets of inputs | [03.05](03-code-quality/05-pytest-fundamentals/) |
+| Path filter | Trigger condition limiting a workflow to changes in certain paths | [17.18](17-microservices/18-ci-cd-github-actions/) |
 | Path traversal | Escaping an allowed directory with paths like ../../etc | [11.04](11-agents/04-safe-tool-execution/) |
 | Pattern matching | The `match` statement, selecting code by the shape of a value | [02.01](02-python-for-ai/01-modern-python/) |
 | Payload | JSON metadata attached to a Qdrant point | [09.05](09-embeddings-vectordb/05-qdrant-pgvector/) |
