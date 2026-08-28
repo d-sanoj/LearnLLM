@@ -1,0 +1,23 @@
+flowchart LR
+    customer["Customer<br/>[Person]"]
+    agent["Support agent<br/>[Person]"]
+    llm["LLM provider<br/>[External System]"]
+    idp["Identity provider<br/>[External System]"]
+
+    subgraph platform["AI Support Platform"]
+        gateway["Gateway<br/>[Container: FastAPI]"]
+        tickets["Tickets service<br/>[Container: FastAPI]"]
+        triage["Triage service<br/>[Container: FastAPI]"]
+        ticketsdb[("Tickets DB<br/>[Database: PostgreSQL]")]
+        bus[("Event streams<br/>[Database: Redis Streams]")]
+    end
+
+    customer -->|"HTTPS/JSON"| gateway
+    agent -->|"HTTPS/JSON"| gateway
+    gateway -->|"routes ticket calls (HTTP)"| tickets
+    gateway -->|"requests triage (HTTP)"| triage
+    gateway -->|"fetches JWKS (HTTPS)"| idp
+    tickets -->|"reads/writes (SQL)"| ticketsdb
+    tickets -->|"publishes TicketOpened"| bus
+    triage -->|"consumes TicketOpened"| bus
+    triage -->|"completions (HTTPS)"| llm

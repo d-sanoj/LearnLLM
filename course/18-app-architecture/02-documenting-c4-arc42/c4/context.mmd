@@ -1,0 +1,13 @@
+flowchart LR
+    customer["Customer<br/>[Person]"]
+    agent["Support agent<br/>[Person]"]
+    platform["AI Support Platform<br/>[Software System]"]
+    llm["LLM provider<br/>[External System]"]
+    idp["Identity provider<br/>[External System]"]
+    email["Email service<br/>[External System]"]
+
+    customer -->|"opens tickets via web app (HTTPS)"| platform
+    agent -->|"reviews and resolves tickets (HTTPS)"| platform
+    platform -->|"classifies and summarises (HTTPS/JSON)"| llm
+    platform -->|"verifies tokens (OIDC/JWKS)"| idp
+    platform -->|"sends replies (SMTP API)"| email
