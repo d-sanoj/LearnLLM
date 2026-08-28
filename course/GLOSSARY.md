@@ -31,6 +31,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | ASGITransport | httpx transport that calls an ASGI app in-process | [17.13](17-microservices/13-testing-unit-component/) |
 | Async job API | Submit-then-poll interface for long-running work | [15.09](15-image-generation/09-image-gen-service/) |
 | At-least-once delivery | Every message is delivered, possibly more than once | [17.09](17-microservices/09-async-messaging/) |
+| ATAM | SEI's Architecture Tradeoff Analysis Method | [18.01](18-app-architecture/01-quality-attributes/) |
 | Atomic commit | A commit containing one logical change | [00.03](00-orientation/03-git-workflow/) |
 | Attention | Weighting values by how well queries match keys | [05.07](05-llm-fundamentals/07-attention-from-scratch/) |
 | Authentication | Establishing who the caller is | [16.01](16-auth-oauth-jwt/01-authn-vs-authz/) |
@@ -299,7 +300,9 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Public client | A client that cannot keep a secret | [16.04](16-auth-oauth-jwt/04-oauth2-framework/) |
 | Pydantic | A library that validates data using Python type hints | [02.03](02-python-for-ai/03-pydantic-validation/) |
 | pyproject.toml | The standard file for project metadata and tool configuration | [03.01](03-code-quality/01-src-layout-packaging/) |
+| QA scenario | Six-part, measurable statement of a quality requirement | [18.01](18-app-architecture/01-quality-attributes/) |
 | QLoRA | LoRA training on a 4-bit quantised, frozen base model | [14.07](14-lora-peft/07-qlora/) |
+| Quality attribute | Non-functional property such as availability or latency | [18.01](18-app-architecture/01-quality-attributes/) |
 | Quality gate | One command that runs all checks and must pass before merging | [03.10](03-code-quality/10-quality-gate-precommit/) |
 | Quantisation | Representing values with fewer bits | [14.06](14-lora-peft/06-quantization-basics/) |
 | Query expansion | Generating alternative phrasings to widen retrieval | [10.10](10-rag/10-query-transformation/) |
@@ -407,6 +410,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | U-Net | A convolutional encoder-decoder with skip connections | [15.03](15-image-generation/03-tiny-ddpm-train/) |
 | Unit of Work | A pattern that groups changes into one all-or-nothing transaction | [04.04](04-architecture-mvc/04-repository-unit-of-work/) |
 | User story | A one-sentence statement of who wants what and why | [01.02](01-sdlc-planning/02-requirements-user-stories/) |
+| Utility tree | Hierarchy of quality attributes and ranked scenarios | [18.01](18-app-architecture/01-quality-attributes/) |
 | VAE | Variational autoencoder: latent-variable model trained on a likelihood bound | [15.01](15-image-generation/01-generative-models-map/) |
 | Value object | An immutable domain object defined by its values | [04.07](04-architecture-mvc/07-domain-modeling/) |
 | Warmup | Gradually increasing the learning rate at the start of training | [13.04](13-fine-tuning/04-training-loop-mechanics/) |

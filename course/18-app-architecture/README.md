@@ -1,0 +1,20 @@
+# 18 · Architecture Design for an App Service
+
+Designing and documenting an application service architecture.
+
+## Environment
+
+`requirements.in` lists what the lessons import directly; `requirements.txt` is the full lock with `uv pip compile --exclude-newer 2026-08-14T14:35:19Z`, so every version is one that was published before the module's first lesson.
+
+```bash
+cd course/18-app-architecture
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -r requirements.txt
+pytest -q
+```
+
+## Lessons
+
+| # | Lesson | Existed since |
+|---|---|---|
+| 01 | [Architecture drivers and quality attributes](01-quality-attributes/) | ISO/IEC 25010 (2011), ATAM (SEI, 2000) |
