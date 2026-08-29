@@ -25,6 +25,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | API gateway | Single entry point that routes and aggregates calls to services | [17.05](17-microservices/05-gateway-service/) |
 | API-first | Designing and agreeing the API contract before implementation | [17.04](17-microservices/04-api-first-openapi/) |
 | App factory | A function that builds a configured FastAPI app, easing testing | [09.08](09-embeddings-vectordb/08-semantic-search-service/) |
+| arc42 | Template for architecture documentation | [18.02](18-app-architecture/02-documenting-c4-arc42/) |
 | Argon2id | Memory-hard password hashing function, RFC 9106 | [16.02](16-auth-oauth-jwt/02-password-hashing/) |
 | Artifact | A concrete output of a phase (document, test report, runbook) | [01.01](01-sdlc-planning/01-what-is-sdlc/) |
 | ASGI | Asynchronous Server Gateway Interface: the Python standard between async servers and apps | [08.02](08-fastapi/02-fastapi-hello/) |
@@ -54,6 +55,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Budget guard | A check that blocks calls once a spending limit would be exceeded | [07.07](07-llm-apis/07-token-cost-accounting/) |
 | Build context | Files sent to the Docker daemon for a build | [17.16](17-microservices/16-dockerfile-best-practices/) |
 | C2PA | Standard for signed content-provenance metadata | [15.09](15-image-generation/09-image-gen-service/) |
+| C4 model | Context, Containers, Components, Code: zoom levels for diagrams | [18.02](18-app-architecture/02-documenting-c4-arc42/) |
 | Catastrophic forgetting | Losing earlier abilities after training on a new task | [13.07](13-fine-tuning/07-overfitting-forgetting/) |
 | Causal mask | A mask preventing each position from attending to later positions | [05.08](05-llm-fundamentals/08-multihead-masking-positions/) |
 | Certificate-bound token | A token usable only with a specific client certificate (RFC 8705) | [16.10](16-auth-oauth-jwt/10-service-auth/) |
@@ -216,6 +218,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Mean pooling | Averaging token vectors (ignoring padding) into one vector | [09.01](09-embeddings-vectordb/01-sentence-embeddings/) |
 | merge_and_unload | PEFT call that folds adapters into base weights | [14.05](14-lora-peft/05-adapter-merge-serve/) |
 | Merging | Folding the adapter into the base weights for inference | [14.02](14-lora-peft/02-lora-from-scratch/) |
+| Mermaid | Text-based diagram syntax rendered by GitHub | [18.02](18-app-architecture/02-documenting-c4-arc42/) |
 | Metadata filter | A structured condition applied alongside vector similarity | [09.04](09-embeddings-vectordb/04-chroma-basics/) |
 | Microservice | Independently deployable service owning one business capability and its data | [17.01](17-microservices/01-monolith-vs-microservices/) |
 | Middleware | Code that wraps every request and response | [08.10](08-fastapi/10-errors-middleware/) |

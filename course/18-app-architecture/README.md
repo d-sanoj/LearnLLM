@@ -18,3 +18,4 @@ pytest -q
 | # | Lesson | Existed since |
 |---|---|---|
 | 01 | [Architecture drivers and quality attributes](01-quality-attributes/) | ISO/IEC 25010 (2011), ATAM (SEI, 2000) |
+| 02 | [Documenting with C4 and arc42](02-documenting-c4-arc42/) | C4 model (Brown), arc42 (2005), Mermaid (2014) |
