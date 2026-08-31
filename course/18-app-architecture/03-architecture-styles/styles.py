@@ -79,3 +79,25 @@ def rank(ctx: Context) -> list[tuple[str, float, str | None]]:
         score = sum(w * FIT[d][s] for d, w in ctx.weights.items())
         rows.append((s, round(score, 2), disqualified(s, ctx)))
     return sorted(rows, key=lambda r: (r[2] is None, r[1]), reverse=True)
+
+
+def recommend(ctx: Context) -> str:
+    return next(s for s, _, why in rank(ctx) if why is None)
+
+
+SCENARIOS = {
+    "internal-tool": Context(
+        {"simplicity": 3, "low_ops_cost": 3, "debuggability": 2, "modifiability": 1}
+    ),
+    "ai-support-platform": Context(
+        {
+            "independent_scaling": 3,
+            "team_autonomy": 2,
+            "modifiability": 2,
+            "spiky_load": 1,
+            "simplicity": 0.5,
+        },
+        long_gpu_jobs=True,
+    ),
+    "webhook-processor": Context({"spiky_load": 3, "low_ops_cost": 2, "independent_scaling": 1}),
+}

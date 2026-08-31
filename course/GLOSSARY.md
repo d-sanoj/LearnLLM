@@ -26,6 +26,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | API-first | Designing and agreeing the API contract before implementation | [17.04](17-microservices/04-api-first-openapi/) |
 | App factory | A function that builds a configured FastAPI app, easing testing | [09.08](09-embeddings-vectordb/08-semantic-search-service/) |
 | arc42 | Template for architecture documentation | [18.02](18-app-architecture/02-documenting-c4-arc42/) |
+| Architecture style | Recurring high-level structure such as layered or event-driven | [18.03](18-app-architecture/03-architecture-styles/) |
 | Argon2id | Memory-hard password hashing function, RFC 9106 | [16.02](16-auth-oauth-jwt/02-password-hashing/) |
 | Artifact | A concrete output of a phase (document, test report, runbook) | [01.01](01-sdlc-planning/01-what-is-sdlc/) |
 | ASGI | Asynchronous Server Gateway Interface: the Python standard between async servers and apps | [08.02](08-fastapi/02-fastapi-hello/) |
@@ -113,6 +114,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Dependency rule | Source-code imports must point only in one direction, toward the core | [04.03](04-architecture-mvc/03-layered-architecture/) |
 | Depends | FastAPI's mechanism for injecting per-request dependencies into handlers | [08.04](08-fastapi/04-fastapi-dependencies/) |
 | Discovery document | Provider metadata at /.well-known/openid-configuration | [16.07](16-auth-oauth-jwt/07-oidc-id-tokens/) |
+| Disqualifier | A requirement that rules a style out regardless of score | [18.03](18-app-architecture/03-architecture-styles/) |
 | Distillation | Training a smaller model to imitate a larger one | [13.01](13-fine-tuning/01-finetune-or-not/) |
 | Distilled model | A model trained to imitate a slower one in fewer steps | [15.07](15-image-generation/07-diffusers-pipelines/) |
 | Distributional hypothesis | Words in similar contexts tend to have similar meanings | [05.03](05-llm-fundamentals/03-embeddings-intro/) |

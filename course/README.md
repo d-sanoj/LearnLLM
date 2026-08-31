@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **182 of 243 lessons**.
+Progress: **183 of 243 lessons**.
 
 ## Modules
 
@@ -26,7 +26,7 @@ Progress: **182 of 243 lessons**.
 | 15 | [Image Generation](15-image-generation/) | 9 / 9 |
 | 16 | [AuthN/AuthZ: OAuth2, OIDC & JWT](16-auth-oauth-jwt/) | 10 / 10 |
 | 17 | [Microservices: Plan, Build, Test, Ship](17-microservices/) | 18 / 18 |
-| 18 | [Architecture Design for an App Service](18-app-architecture/) | 2 / 6 |
+| 18 | [Architecture Design for an App Service](18-app-architecture/) | 3 / 6 |
 | 19 | System Design for AI Services | 0 / 12 |
 | 20 | Delivery & Project Management | 0 / 5 |
 | 21 | Deployment, MLOps & LLMOps | 0 / 10 |
@@ -347,3 +347,4 @@ Designing and documenting an application service architecture.
 |---|---|---|
 | 01 | [Architecture drivers and quality attributes](18-app-architecture/01-quality-attributes/) | ISO/IEC 25010 (2011), ATAM (SEI, 2000) |
 | 02 | [Documenting with C4 and arc42](18-app-architecture/02-documenting-c4-arc42/) | C4 model (Brown), arc42 (2005), Mermaid (2014) |
+| 03 | [Architecture styles compared](18-app-architecture/03-architecture-styles/) | Architecture style literature (2000s) |
