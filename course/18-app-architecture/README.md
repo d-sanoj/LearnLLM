@@ -21,3 +21,4 @@ pytest -q
 | 02 | [Documenting with C4 and arc42](02-documenting-c4-arc42/) | C4 model (Brown), arc42 (2005), Mermaid (2014) |
 | 03 | [Architecture styles compared](03-architecture-styles/) | Architecture style literature (2000s) |
 | 04 | [Integration and API styles](04-integration-styles/) | gRPC open source (Feb 2015), GraphQL (Sep 2015) |
+| 05 | [Data architecture](05-data-architecture/) | pgvector (2021) |

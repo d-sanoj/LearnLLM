@@ -256,6 +256,8 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | OCR | Optical character recognition, for text inside images | [10.02](10-rag/02-document-loading/) |
 | Offline eval | Evaluation on curated data before release | [12.01](12-evaluation-observability/01-why-eval-hard/) |
 | OIDC | OpenID Connect: identity layer on top of OAuth 2.0 | [16.07](16-auth-oauth-jwt/07-oidc-id-tokens/) |
+| OLAP | Online analytical processing: large scans and aggregations | [18.05](18-app-architecture/05-data-architecture/) |
+| OLTP | Online transaction processing: many small consistent reads and writes | [18.05](18-app-architecture/05-data-architecture/) |
 | Online eval | Evaluation on live traffic and feedback | [12.01](12-evaluation-observability/01-why-eval-hard/) |
 | OpenAPI | A standard, machine-readable description of an HTTP API | [08.02](08-fastapi/02-fastapi-hello/) |
 | operationId | Unique identifier of an API operation in an OpenAPI document | [17.04](17-microservices/04-api-first-openapi/) |
@@ -282,6 +284,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Pipeline | A diffusers object bundling all components for generation | [15.07](15-image-generation/07-diffusers-pipelines/) |
 | PKCE | Proof Key for Code Exchange, RFC 7636 | [16.05](16-auth-oauth-jwt/05-auth-code-pkce/) |
 | Plan-and-execute | Generating a full plan first, then executing it step by step | [11.05](11-agents/05-planning-decomposition/) |
+| Polyglot persistence | Using different data stores for different needs | [18.05](18-app-architecture/05-data-architecture/) |
 | Port | An interface the application core defines for something it needs | [04.06](04-architecture-mvc/06-ports-adapters-clean/) |
 | Position bias | A judge favouring an answer because of its order | [12.04](12-evaluation-observability/04-llm-as-judge/) |
 | pre-commit | A framework that runs checks on staged files before each Git commit | [03.10](03-code-quality/10-quality-gate-precommit/) |
