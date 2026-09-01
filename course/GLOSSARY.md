@@ -157,9 +157,11 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Gradient clipping | Limiting the gradient norm to stabilise training | [13.04](13-fine-tuning/04-training-loop-mechanics/) |
 | Gradient descent | Updating parameters a small step against the gradient of the loss | [05.04](05-llm-fundamentals/04-neural-net-numpy/) |
 | Grant | A method for a client to obtain an access token | [16.04](16-auth-oauth-jwt/04-oauth2-framework/) |
+| GraphQL | Query language letting clients select the fields they need | [18.04](18-app-architecture/04-integration-styles/) |
 | GraphRAG | RAG over an extracted knowledge graph and community summaries | [10.16](10-rag/16-advanced-rag/) |
 | Grounding | Constraining answers to provided evidence | [10.12](10-rag/12-prompt-assembly-citations/) |
 | Grouped split | Splitting by a group key so related examples stay together | [13.02](13-fine-tuning/02-sft-dataset-design/) |
+| gRPC | RPC framework using Protocol Buffers over HTTP/2 | [18.04](18-app-architecture/04-integration-styles/) |
 | Guardrail | A check that blocks, repairs or escalates unsafe output | [11.07](11-agents/07-reflection-guardrails/) |
 | Guardrail check | A deterministic validation applied to model output before use | [06.06](06-prompt-engineering/06-enterprise-task-prompts/) |
 | Guidance scale (w) | How strongly sampling is pushed towards the condition | [15.05](15-image-generation/05-classifier-free-guidance/) |
@@ -419,6 +421,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | VAE | Variational autoencoder: latent-variable model trained on a likelihood bound | [15.01](15-image-generation/01-generative-models-map/) |
 | Value object | An immutable domain object defined by its values | [04.07](04-architecture-mvc/07-domain-modeling/) |
 | Warmup | Gradually increasing the learning rate at the start of training | [13.04](13-fine-tuning/04-training-loop-mechanics/) |
+| Webhook | HTTP callback a provider sends to a consumer when an event happens | [18.04](18-app-architecture/04-integration-styles/) |
 | Workflow | LLM calls and tools composed along predefined code paths | [11.01](11-agents/01-what-is-an-agent/) |
 | WWW-Authenticate | Header telling the client how to authenticate | [16.08](16-auth-oauth-jwt/08-protect-fastapi/) |
 | Zero convolution | A convolution initialised to zero so it starts as a no-op | [15.08](15-image-generation/08-adapting-image-models/) |
