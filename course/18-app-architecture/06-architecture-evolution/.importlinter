@@ -1,0 +1,21 @@
+[importlinter]
+root_package = supportapp
+include_external_packages = True
+
+[importlinter:contract:layers]
+name = Layered architecture
+type = layers
+layers =
+    supportapp.api
+    supportapp.service
+    supportapp.domain
+
+[importlinter:contract:domain-pure]
+name = Domain does not depend on frameworks or infrastructure
+type = forbidden
+source_modules =
+    supportapp.domain
+forbidden_modules =
+    supportapp.infrastructure
+    fastapi
+    sqlite3
