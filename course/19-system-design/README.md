@@ -21,3 +21,4 @@ pytest -q
 | 02 | [Capacity planning for LLM serving](02-llm-capacity-planning/) | Little's Law (1961) |
 | 03 | [Scalability and load balancing](03-scalability-load-balancing/) | Consistent hashing (Karger, 1997) |
 | 04 | [Caching I: strategies](04-caching-strategies/) | Redis (2009) |
+| 05 | [Caching II: semantic cache](05-semantic-cache/) | GPTCache (Mar 2023) |

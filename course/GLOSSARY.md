@@ -253,6 +253,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | mypy | A static type checker for Python | [03.04](03-code-quality/04-static-typing-mypy/) |
 | Named volume | Docker-managed persistent storage referenced by name | [17.17](17-microservices/17-docker-compose-platform/) |
 | nDCG | Normalised discounted cumulative gain, a ranking quality score | [09.06](09-embeddings-vectordb/06-embedding-model-selection/) |
+| Near miss | Similar-looking query that needs a different answer | [19.05](19-system-design/05-semantic-cache/) |
 | Negative prompt | A condition to steer away from | [15.05](15-image-generation/05-classifier-free-guidance/) |
 | NF4 | 4-bit NormalFloat: levels at normal-distribution quantiles | [14.07](14-lora-peft/07-qlora/) |
 | NFKC | A Unicode normalisation form that folds compatibility characters | [10.03](10-rag/03-cleaning-metadata/) |
@@ -367,12 +368,14 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Scenario test | A scripted end-to-end task with expected outcome for an agent | [11.12](11-agents/12-helpdesk-agent/) |
 | Scheduler | The component implementing the sampling algorithm | [15.06](15-image-generation/06-latent-diffusion-sd/) |
 | Scope | A named permission requested by a client | [16.04](16-auth-oauth-jwt/04-oauth2-framework/) |
+| Scope key | Attributes that must match exactly before similarity is considered | [19.05](19-system-design/05-semantic-cache/) |
 | Scratchpad | The running record of steps the agent reasons over | [11.03](11-agents/03-agent-loop/) |
 | Scripted fake | Deterministic stand-in for an external dependency | [17.15](17-microservices/15-testing-integration-e2e/) |
 | SDK | Software development kit: a library wrapping an API with typed helpers | [07.02](07-llm-apis/02-openai-sdk/) |
 | SDLC | The stages software passes through from idea to retirement | [01.01](01-sdlc-planning/01-what-is-sdlc/) |
 | SecretStr | A Pydantic type that hides its value in repr and logs | [03.08](03-code-quality/08-configuration-management/) |
 | Self-consistency | Sampling several answers and taking a majority vote | [06.03](06-prompt-engineering/03-reasoning-prompts/) |
+| Semantic cache | Cache keyed by meaning (embedding similarity) instead of exact text | [19.05](19-system-design/05-semantic-cache/) |
 | Semantic conventions | Standard attribute names for telemetry | [12.06](12-evaluation-observability/06-tracing-otel/) |
 | Sentence embedding | A fixed-size vector representing the meaning of a whole text | [09.01](09-embeddings-vectordb/01-sentence-embeddings/) |
 | Service catalog | Inventory of services with owners, dependencies and objectives | [17.03](17-microservices/03-platform-planning/) |
