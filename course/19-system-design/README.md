@@ -23,3 +23,4 @@ pytest -q
 | 04 | [Caching I: strategies](04-caching-strategies/) | Redis (2009) |
 | 05 | [Caching II: semantic cache](05-semantic-cache/) | GPTCache (Mar 2023) |
 | 06 | [Rate limiting](06-rate-limiting/) | Token bucket (1980s) |
+| 07 | [Queues and worker pools](07-queues-workers/) | Celery (2009), RQ (2012) |

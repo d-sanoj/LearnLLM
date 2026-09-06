@@ -43,6 +43,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Autograd | Automatic computation of gradients by recording operations | [05.06](05-llm-fundamentals/06-pytorch-essentials/) |
 | Back-of-the-envelope estimate | Quick order-of-magnitude calculation | [19.01](19-system-design/01-design-method-estimation/) |
 | Background task | Work scheduled to run after the response is sent | [08.07](08-fastapi/07-lifespan-background/) |
+| Backpressure | Signalling producers to slow down when consumers are saturated | [19.07](19-system-design/07-queues-workers/) |
 | Backpropagation | Computing gradients layer by layer from the output back with the chain rule | [05.04](05-llm-fundamentals/04-neural-net-numpy/) |
 | Base model | A model trained only to continue text, before instruction tuning | [05.13](05-llm-fundamentals/13-hf-transformers-intro/) |
 | Baseline | Previously accepted results used for comparison | [12.05](12-evaluation-observability/05-eval-ci-gating/) |
@@ -110,6 +111,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Database per service | Each service exclusively owns its data store | [17.06](17-microservices/06-ticket-service/) |
 | Dataclass | A class whose boilerplate methods are generated from annotated fields | [02.01](02-python-for-ai/01-modern-python/) |
 | DDIM | Denoising diffusion implicit models: a fast, optionally deterministic sampler | [15.04](15-image-generation/04-ddim-sampling/) |
+| Dead-letter queue | Holding area for messages that repeatedly fail | [19.07](19-system-design/07-queues-workers/) |
 | Default deny | Refuse unless a rule explicitly allows | [16.09](16-auth-oauth-jwt/09-authorization-models/) |
 | Denoiser | A network predicting the noise added to an input | [15.03](15-image-generation/03-tiny-ddpm-train/) |
 | Deny overrides | An explicit deny wins over any allow | [16.09](16-auth-oauth-jwt/09-authorization-models/) |
@@ -442,6 +444,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | VAE | Variational autoencoder: latent-variable model trained on a likelihood bound | [15.01](15-image-generation/01-generative-models-map/) |
 | Value object | An immutable domain object defined by its values | [04.07](04-architecture-mvc/07-domain-modeling/) |
 | Virtual nodes | Multiple ring positions per node to balance load | [19.03](19-system-design/03-scalability-load-balancing/) |
+| Visibility timeout | Period a taken job is hidden before it becomes available again | [19.07](19-system-design/07-queues-workers/) |
 | Warmup | Gradually increasing the learning rate at the start of training | [13.04](13-fine-tuning/04-training-loop-mechanics/) |
 | Webhook | HTTP callback a provider sends to a consumer when an event happens | [18.04](18-app-architecture/04-integration-styles/) |
 | Workflow | LLM calls and tools composed along predefined code paths | [11.01](11-agents/01-what-is-an-agent/) |
