@@ -1,0 +1,20 @@
+# 19 · System Design for AI Services
+
+Scalability, caching, queues and limits applied to LLM services, with simulations and tests.
+
+## Environment
+
+`requirements.in` lists what the lessons import directly; `requirements.txt` is the full lock with `uv pip compile --exclude-newer 2026-08-27T14:25:20Z`, so every version is one that was published before the module's first lesson.
+
+```bash
+cd course/19-system-design
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -r requirements.txt
+pytest -q
+```
+
+## Lessons
+
+| # | Lesson | Existed since |
+|---|---|---|
+| 01 | [Design method and back-of-envelope maths](01-design-method-estimation/) | Latency numbers (Dean, 2009) |

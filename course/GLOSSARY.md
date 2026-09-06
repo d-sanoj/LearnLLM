@@ -40,6 +40,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Authorization | Deciding what an authenticated caller may do | [16.01](16-auth-oauth-jwt/01-authn-vs-authz/) |
 | Authorization server | Issues tokens after authenticating users or clients | [16.06](16-auth-oauth-jwt/06-mini-auth-server/) |
 | Autograd | Automatic computation of gradients by recording operations | [05.06](05-llm-fundamentals/06-pytorch-essentials/) |
+| Back-of-the-envelope estimate | Quick order-of-magnitude calculation | [19.01](19-system-design/01-design-method-estimation/) |
 | Background task | Work scheduled to run after the response is sent | [08.07](08-fastapi/07-lifespan-background/) |
 | Backpropagation | Computing gradients layer by layer from the output back with the chain rule | [05.04](05-llm-fundamentals/04-neural-net-numpy/) |
 | Base model | A model trained only to continue text, before instruction tuning | [05.13](05-llm-fundamentals/13-hf-transformers-intro/) |
@@ -199,6 +200,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | KV cache | Stored keys and values of past tokens, reused at each generation step | [05.12](05-llm-fundamentals/12-kv-cache-context/) |
 | Label cardinality | The number of distinct label values, which drives storage cost | [12.07](12-evaluation-observability/07-metrics-prometheus/) |
 | Language model | A model that assigns probabilities to sequences of tokens | [05.01](05-llm-fundamentals/01-language-models-ngram/) |
+| Latency budget | Allocation of an end-to-end latency target across components | [19.01](19-system-design/01-design-method-estimation/) |
 | Latent diffusion | Running diffusion in a learned compressed space | [15.06](15-image-generation/06-latent-diffusion-sd/) |
 | Layered architecture | Organising code in layers that only depend on lower layers | [04.03](04-architecture-mvc/03-layered-architecture/) |
 | LayerNorm | Normalising each token's features to zero mean and unit variance, then scaling | [05.09](05-llm-fundamentals/09-transformer-block/) |
@@ -276,6 +278,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Pattern matching | The `match` statement, selecting code by the shape of a value | [02.01](02-python-for-ai/01-modern-python/) |
 | Payload | JSON metadata attached to a Qdrant point | [09.05](09-embeddings-vectordb/05-qdrant-pgvector/) |
 | PCA | Linear projection onto directions of maximum variance | [09.07](09-embeddings-vectordb/07-embedding-visualization/) |
+| Peak factor | Ratio of peak to average traffic | [19.01](19-system-design/01-design-method-estimation/) |
 | PEFT | Parameter-efficient fine-tuning: training a small set of parameters | [14.01](14-lora-peft/01-why-peft/) |
 | PeftModel | A base model wrapped with parameter-efficient adapters | [14.03](14-lora-peft/03-lora-with-peft/) |
 | Pending entry | A delivered message not yet acknowledged | [17.09](17-microservices/09-async-messaging/) |
