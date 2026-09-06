@@ -58,6 +58,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Build context | Files sent to the Docker daemon for a build | [17.16](17-microservices/16-dockerfile-best-practices/) |
 | C2PA | Standard for signed content-provenance metadata | [15.09](15-image-generation/09-image-gen-service/) |
 | C4 model | Context, Containers, Components, Code: zoom levels for diagrams | [18.02](18-app-architecture/02-documenting-c4-arc42/) |
+| Cache-aside | Application loads the cache on a miss and invalidates it on write | [19.04](19-system-design/04-caching-strategies/) |
 | Catastrophic forgetting | Losing earlier abilities after training on a new task | [13.07](13-fine-tuning/07-overfitting-forgetting/) |
 | Causal mask | A mask preventing each position from attending to later positions | [05.08](05-llm-fundamentals/08-multihead-masking-positions/) |
 | Certificate-bound token | A token usable only with a specific client certificate (RFC 8705) | [16.10](16-auth-oauth-jwt/10-service-auth/) |
@@ -221,6 +222,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | LoRA | Low-rank adaptation: learning a weight update as a product of thin matrices | [14.02](14-lora-peft/02-lora-from-scratch/) |
 | Loss masking | Excluding some tokens (labels = -100) from the training loss | [13.03](13-fine-tuning/03-chat-templates-masking/) |
 | Lost in the middle | Models' weaker use of information placed mid-context | [10.12](10-rag/12-prompt-assembly-citations/) |
+| LRU | Evict the least recently used entry | [19.04](19-system-design/04-caching-strategies/) |
 | Managed fine-tuning | Training a private model variant through a provider's API | [13.10](13-fine-tuning/10-managed-finetuning-formats/) |
 | Manifest | A record of what was indexed, with hashes, for incremental updates | [10.06](10-rag/06-ingestion-pipeline/) |
 | Matrix | Running a job once per combination of values | [17.18](17-microservices/18-ci-cd-github-actions/) |
@@ -437,7 +439,9 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Warmup | Gradually increasing the learning rate at the start of training | [13.04](13-fine-tuning/04-training-loop-mechanics/) |
 | Webhook | HTTP callback a provider sends to a consumer when an event happens | [18.04](18-app-architecture/04-integration-styles/) |
 | Workflow | LLM calls and tools composed along predefined code paths | [11.01](11-agents/01-what-is-an-agent/) |
+| Write-through | Writes go to cache and store together | [19.04](19-system-design/04-caching-strategies/) |
 | WWW-Authenticate | Header telling the client how to authenticate | [16.08](16-auth-oauth-jwt/08-protect-fastapi/) |
 | Zero convolution | A convolution initialised to zero so it starts as a no-op | [15.08](15-image-generation/08-adapting-image-models/) |
+| Zipf distribution | Skewed popularity where few items get most requests | [19.04](19-system-design/04-caching-strategies/) |
 | η (eta) | DDIM parameter controlling how much fresh noise is added | [15.04](15-image-generation/04-ddim-sampling/) |
 | ᾱ_t (alpha-bar) | The cumulative product of 1 − β, i.e. remaining signal | [15.02](15-image-generation/02-diffusion-intuition/) |
