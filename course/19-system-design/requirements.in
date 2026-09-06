@@ -1,0 +1,7 @@
+fakeredis
+fastapi
+httpx
+hypothesis
+locust
+numpy
+pytest
