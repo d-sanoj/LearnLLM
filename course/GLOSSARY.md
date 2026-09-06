@@ -208,6 +208,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Lesson | A folder with `README.md`, code and tests that teaches one concept | [00.01](00-orientation/01-course-map/) |
 | Lifespan | Startup and shutdown logic wrapped around an application's lifetime | [08.07](08-fastapi/07-lifespan-background/) |
 | Linter | A tool that finds likely bugs and style problems without running the code | [03.03](03-code-quality/03-linting-formatting-ruff/) |
+| Little's Law | L = λW: items in system equal arrival rate times time in system | [19.02](19-system-design/02-llm-capacity-planning/) |
 | Liveness / readiness | Health questions: is it running / can it take traffic | [17.12](17-microservices/12-config-discovery-12factor/) |
 | LLM port | Interface the application uses to call any language model provider | [17.07](17-microservices/07-triage-service/) |
 | LLM-as-judge | Using a model with a rubric to grade outputs | [10.15](10-rag/15-rag-eval-generation/) |
@@ -426,6 +427,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | U-Net | A convolutional encoder-decoder with skip connections | [15.03](15-image-generation/03-tiny-ddpm-train/) |
 | Unit of Work | A pattern that groups changes into one all-or-nothing transaction | [04.04](04-architecture-mvc/04-repository-unit-of-work/) |
 | User story | A one-sentence statement of who wants what and why | [01.02](01-sdlc-planning/02-requirements-user-stories/) |
+| Utilisation | Share of capacity actually used | [19.02](19-system-design/02-llm-capacity-planning/) |
 | Utility tree | Hierarchy of quality attributes and ranked scenarios | [18.01](18-app-architecture/01-quality-attributes/) |
 | VAE | Variational autoencoder: latent-variable model trained on a likelihood bound | [15.01](15-image-generation/01-generative-models-map/) |
 | Value object | An immutable domain object defined by its values | [04.07](04-architecture-mvc/07-domain-modeling/) |
