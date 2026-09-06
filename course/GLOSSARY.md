@@ -6,6 +6,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 |---|---|---|
 | (IA)³ | Learned rescaling vectors for activations | [14.08](14-lora-peft/08-other-peft-methods/) |
 | 409 Conflict | Status for a request that conflicts with the resource's current state | [17.06](17-microservices/06-ticket-service/) |
+| 429 Too Many Requests | HTTP status for rate-limited requests | [19.06](19-system-design/06-rate-limiting/) |
 | 502 Bad Gateway | A status meaning the server's upstream dependency failed | [08.05](08-fastapi/05-llm-endpoint/) |
 | A/B test | Comparing variants on randomly split traffic | [12.08](12-evaluation-observability/08-online-feedback-drift/) |
 | ABAC | Attribute-based access control | [16.09](16-auth-oauth-jwt/09-authorization-models/) |
@@ -390,6 +391,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Silhouette score | A cluster quality measure from −1 to 1 | [09.07](09-embeddings-vectordb/07-embedding-visualization/) |
 | Similarity threshold | A minimum score below which results are dropped | [10.07](10-rag/07-dense-retrieval-mmr/) |
 | Slice | A subset of results grouped by a tag or attribute | [12.02](12-evaluation-observability/02-golden-datasets-harness/) |
+| Sliding window | Limiter counting events in the trailing time window | [19.06](19-system-design/06-rate-limiting/) |
 | SLO | A target for a service level indicator over a time window | [01.03](01-sdlc-planning/03-nfr-slos/) |
 | SNR | Signal-to-noise ratio | [15.02](15-image-generation/02-diffusion-intuition/) |
 | Span | A timed record of one operation within a trace | [12.06](12-evaluation-observability/06-tracing-otel/) |
@@ -417,6 +419,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Test pyramid | Guideline to have many unit tests and few end-to-end tests | [17.13](17-microservices/13-testing-unit-component/) |
 | Time embedding | A vector encoding the diffusion step for the network | [15.03](15-image-generation/03-tiny-ddpm-train/) |
 | Token | The unit a model reads: usually a word piece, mapped to an integer | [05.02](05-llm-fundamentals/02-tokenization-bpe/) |
+| Token bucket | Limiter allowing bursts up to a capacity with a steady refill rate | [19.06](19-system-design/06-rate-limiting/) |
 | Token exchange | RFC 8693: trading one token for another with different audience or scopes | [16.10](16-auth-oauth-jwt/10-service-auth/) |
 | Token F1 | Harmonic mean of token precision and recall against a reference | [12.03](12-evaluation-observability/03-metrics-scorers/) |
 | Token usage | Counts of input and output tokens reported for a model call | [07.07](07-llm-apis/07-token-cost-accounting/) |
