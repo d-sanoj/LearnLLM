@@ -93,6 +93,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Context map | Diagram of bounded contexts and their relationships | [17.02](17-microservices/02-bounded-contexts/) |
 | Context window | The maximum number of tokens a model can attend over | [05.12](05-llm-fundamentals/12-kv-cache-context/) |
 | Contextual retrieval | Prepending LLM-written document context to chunks before indexing | [10.13](10-rag/13-contextual-retrieval/) |
+| Continuous batching | Adding and removing sequences at every decoding step | [19.08](19-system-design/08-batching-inference/) |
 | Contract snapshot | A stored copy of the API description compared on every build | [08.11](08-fastapi/11-api-testing/) |
 | ControlNet | A trainable conditioning branch attached through zero convolutions | [15.08](15-image-generation/08-adapting-image-models/) |
 | Conventional Commits | A message convention: `type(scope): summary` | [00.03](00-orientation/03-git-workflow/) |
@@ -279,6 +280,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | ORM | Object-relational mapper: maps classes to database tables | [08.08](08-fastapi/08-sqlalchemy-persistence/) |
 | Overfitting | Fitting training data so closely that performance on new data gets worse | [05.10](05-llm-fundamentals/10-tiny-gpt-training/) |
 | Overlap | Text shared between neighbouring chunks | [10.04](10-rag/04-chunking-fixed/) |
+| PagedAttention | KV cache stored in fixed-size blocks to avoid fragmentation | [19.08](19-system-design/08-batching-inference/) |
 | Paired comparison | Comparing two systems case by case on the same inputs | [13.08](13-fine-tuning/08-evaluating-finetuned/) |
 | Pairwise comparison | Judging which of two answers is better | [12.04](12-evaluation-observability/04-llm-as-judge/) |
 | Parametrize | Running one test function over several sets of inputs | [03.05](03-code-quality/05-pytest-fundamentals/) |
@@ -401,6 +403,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | SSE | Server-Sent Events: a one-way stream of text events over HTTP | [07.03](07-llm-apis/03-streaming-sse/) |
 | State | Random value that ties the redirect to the request (CSRF defence) | [16.05](16-auth-oauth-jwt/05-auth-code-pkce/) |
 | State graph | A workflow of nodes and edges operating on shared state | [11.11](11-agents/11-graph-orchestration/) |
+| Static batching | Running a fixed batch until all its sequences finish | [19.08](19-system-design/08-batching-inference/) |
 | stdio transport | Talking to a local server over its standard input and output | [11.10](11-agents/10-mcp-server/) |
 | Stop condition | A rule that ends the agent loop | [11.03](11-agents/03-agent-loop/) |
 | Story point | A relative unit of size for a story, not an hour count | [01.05](01-sdlc-planning/05-estimation/) |

@@ -24,3 +24,4 @@ pytest -q
 | 05 | [Caching II: semantic cache](05-semantic-cache/) | GPTCache (Mar 2023) |
 | 06 | [Rate limiting](06-rate-limiting/) | Token bucket (1980s) |
 | 07 | [Queues and worker pools](07-queues-workers/) | Celery (2009), RQ (2012) |
+| 08 | [Batching and continuous batching](08-batching-inference/) | Orca (Jul 2022), vLLM and PagedAttention (2023) |
