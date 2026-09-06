@@ -146,6 +146,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Few-shot prompting | Including solved examples in the prompt to show the task | [06.02](06-prompt-engineering/02-few-shot-instructions/) |
 | Fine-tuning | Further training a pre-trained model on task-specific data | [13.01](13-fine-tuning/01-finetune-or-not/) |
 | finish_reason | Why the model stopped: end of answer, length limit, tool call, filter | [07.01](07-llm-apis/01-api-anatomy/) |
+| Fitness function | Automated check that an architectural characteristic holds | [18.06](18-app-architecture/06-architecture-evolution/) |
 | Fix rate | Share of failing outputs repaired by revision | [11.07](11-agents/07-reflection-guardrails/) |
 | Fixture | A function that provides setup (and teardown) to tests by name | [03.05](03-code-quality/05-pytest-fundamentals/) |
 | Forward process | The fixed procedure that gradually adds noise to data | [15.02](15-image-generation/02-diffusion-intuition/) |
@@ -181,6 +182,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Idempotent | Repeating the request has the same effect as sending it once | [08.01](08-fastapi/01-rest-http-basics/) |
 | IDF | Inverse document frequency: rarer terms count more | [10.08](10-rag/08-bm25-sparse/) |
 | img2img | Generating from a partially noised input image | [15.08](15-image-generation/08-adapting-image-models/) |
+| import-linter | Tool that enforces import rules between Python packages | [18.06](18-app-architecture/06-architecture-evolution/) |
 | In-context learning | A model performing a task from instructions and examples in its prompt | [06.02](06-prompt-engineering/02-few-shot-instructions/) |
 | Indirect prompt injection | Injected instructions arriving in fetched or retrieved content | [06.07](06-prompt-engineering/07-prompt-injection/) |
 | Inpainting | Regenerating a masked region of an image | [15.08](15-image-generation/08-adapting-image-models/) |
@@ -396,6 +398,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | t-SNE | Non-linear projection that preserves local neighbourhoods | [09.07](09-embeddings-vectordb/07-embedding-visualization/) |
 | Target modules | The layers that receive LoRA adapters | [14.03](14-lora-peft/03-lora-with-peft/) |
 | Task success rate | Share of scenarios an agent completes correctly | [11.12](11-agents/12-helpdesk-agent/) |
+| Technical debt | Future cost created by expedient design or code choices | [18.06](18-app-architecture/06-architecture-evolution/) |
 | Temperature | A divisor applied to logits that controls randomness when sampling | [05.11](05-llm-fundamentals/11-sampling-decoding/) |
 | Tensor | An n-dimensional array, the core data type of PyTorch | [05.06](05-llm-fundamentals/06-pytorch-essentials/) |
 | Term saturation | Diminishing returns from repeated occurrences of a term | [10.08](10-rag/08-bm25-sparse/) |

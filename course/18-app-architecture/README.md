@@ -22,3 +22,4 @@ pytest -q
 | 03 | [Architecture styles compared](03-architecture-styles/) | Architecture style literature (2000s) |
 | 04 | [Integration and API styles](04-integration-styles/) | gRPC open source (Feb 2015), GraphQL (Sep 2015) |
 | 05 | [Data architecture](05-data-architecture/) | pgvector (2021) |
+| 06 | [Review, fitness functions and evolution](06-architecture-evolution/) | Building Evolutionary Architectures (2017) |

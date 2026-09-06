@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **185 of 243 lessons**.
+Progress: **186 of 243 lessons**.
 
 ## Modules
 
@@ -26,7 +26,7 @@ Progress: **185 of 243 lessons**.
 | 15 | [Image Generation](15-image-generation/) | 9 / 9 |
 | 16 | [AuthN/AuthZ: OAuth2, OIDC & JWT](16-auth-oauth-jwt/) | 10 / 10 |
 | 17 | [Microservices: Plan, Build, Test, Ship](17-microservices/) | 18 / 18 |
-| 18 | [Architecture Design for an App Service](18-app-architecture/) | 5 / 6 |
+| 18 | [Architecture Design for an App Service](18-app-architecture/) | 6 / 6 |
 | 19 | System Design for AI Services | 0 / 12 |
 | 20 | Delivery & Project Management | 0 / 5 |
 | 21 | Deployment, MLOps & LLMOps | 0 / 10 |
@@ -350,3 +350,4 @@ Designing and documenting an application service architecture.
 | 03 | [Architecture styles compared](18-app-architecture/03-architecture-styles/) | Architecture style literature (2000s) |
 | 04 | [Integration and API styles](18-app-architecture/04-integration-styles/) | gRPC open source (Feb 2015), GraphQL (Sep 2015) |
 | 05 | [Data architecture](18-app-architecture/05-data-architecture/) | pgvector (2021) |
+| 06 | [Review, fitness functions and evolution](18-app-architecture/06-architecture-evolution/) | Building Evolutionary Architectures (2017) |
