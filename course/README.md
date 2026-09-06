@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **188 of 243 lessons**.
+Progress: **189 of 243 lessons**.
 
 ## Modules
 
@@ -27,7 +27,7 @@ Progress: **188 of 243 lessons**.
 | 16 | [AuthN/AuthZ: OAuth2, OIDC & JWT](16-auth-oauth-jwt/) | 10 / 10 |
 | 17 | [Microservices: Plan, Build, Test, Ship](17-microservices/) | 18 / 18 |
 | 18 | [Architecture Design for an App Service](18-app-architecture/) | 6 / 6 |
-| 19 | [System Design for AI Services](19-system-design/) | 2 / 12 |
+| 19 | [System Design for AI Services](19-system-design/) | 3 / 12 |
 | 20 | Delivery & Project Management | 0 / 5 |
 | 21 | Deployment, MLOps & LLMOps | 0 / 10 |
 | 22 | Security & Responsible AI | 0 / 8 |
@@ -360,3 +360,4 @@ Scalability, caching, queues and limits applied to LLM services, with simulation
 |---|---|---|
 | 01 | [Design method and back-of-envelope maths](19-system-design/01-design-method-estimation/) | Latency numbers (Dean, 2009) |
 | 02 | [Capacity planning for LLM serving](19-system-design/02-llm-capacity-planning/) | Little's Law (1961) |
+| 03 | [Scalability and load balancing](19-system-design/03-scalability-load-balancing/) | Consistent hashing (Karger, 1997) |

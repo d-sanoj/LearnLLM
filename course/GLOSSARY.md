@@ -81,6 +81,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Component test | Test of one service through its real interface with dependencies faked | [17.13](17-microservices/13-testing-unit-component/) |
 | Compose file | YAML description of a multi-container application | [17.17](17-microservices/17-docker-compose-platform/) |
 | Composition root | The single place where the object graph is assembled | [04.05](04-architecture-mvc/05-dependency-injection/) |
+| Consistent hashing | Key-to-node mapping that moves few keys when nodes change | [19.03](19-system-design/03-scalability-load-balancing/) |
 | Consumer group | Set of consumers sharing a stream's messages | [17.09](17-microservices/09-async-messaging/) |
 | Consumer-driven contract | Expectations written by a consumer and verified by the provider | [17.14](17-microservices/14-testing-contracts/) |
 | Contamination | Test data leaking into a model's training data | [12.01](12-evaluation-observability/01-why-eval-hard/) |
@@ -204,6 +205,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Latent diffusion | Running diffusion in a learned compressed space | [15.06](15-image-generation/06-latent-diffusion-sd/) |
 | Layered architecture | Organising code in layers that only depend on lower layers | [04.03](04-architecture-mvc/03-layered-architecture/) |
 | LayerNorm | Normalising each token's features to zero mean and unit variance, then scaling | [05.09](05-llm-fundamentals/09-transformer-block/) |
+| Least connections | Routing to the backend with the fewest in-flight requests | [19.03](19-system-design/03-scalability-load-balancing/) |
 | Least privilege | Granting only the permissions a task strictly needs | [11.04](11-agents/04-safe-tool-execution/) |
 | Lesson | A folder with `README.md`, code and tests that teaches one concept | [00.01](00-orientation/01-course-map/) |
 | Lifespan | Startup and shutdown logic wrapped around an application's lifetime | [08.07](08-fastapi/07-lifespan-background/) |
@@ -431,6 +433,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Utility tree | Hierarchy of quality attributes and ranked scenarios | [18.01](18-app-architecture/01-quality-attributes/) |
 | VAE | Variational autoencoder: latent-variable model trained on a likelihood bound | [15.01](15-image-generation/01-generative-models-map/) |
 | Value object | An immutable domain object defined by its values | [04.07](04-architecture-mvc/07-domain-modeling/) |
+| Virtual nodes | Multiple ring positions per node to balance load | [19.03](19-system-design/03-scalability-load-balancing/) |
 | Warmup | Gradually increasing the learning rate at the start of training | [13.04](13-fine-tuning/04-training-loop-mechanics/) |
 | Webhook | HTTP callback a provider sends to a consumer when an event happens | [18.04](18-app-architecture/04-integration-styles/) |
 | Workflow | LLM calls and tools composed along predefined code paths | [11.01](11-agents/01-what-is-an-agent/) |

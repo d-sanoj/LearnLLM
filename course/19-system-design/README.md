@@ -19,3 +19,4 @@ pytest -q
 |---|---|---|
 | 01 | [Design method and back-of-envelope maths](01-design-method-estimation/) | Latency numbers (Dean, 2009) |
 | 02 | [Capacity planning for LLM serving](02-llm-capacity-planning/) | Little's Law (1961) |
+| 03 | [Scalability and load balancing](03-scalability-load-balancing/) | Consistent hashing (Karger, 1997) |
