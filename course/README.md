@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **194 of 243 lessons**.
+Progress: **195 of 243 lessons**.
 
 ## Modules
 
@@ -27,7 +27,7 @@ Progress: **194 of 243 lessons**.
 | 16 | [AuthN/AuthZ: OAuth2, OIDC & JWT](16-auth-oauth-jwt/) | 10 / 10 |
 | 17 | [Microservices: Plan, Build, Test, Ship](17-microservices/) | 18 / 18 |
 | 18 | [Architecture Design for an App Service](18-app-architecture/) | 6 / 6 |
-| 19 | [System Design for AI Services](19-system-design/) | 8 / 12 |
+| 19 | [System Design for AI Services](19-system-design/) | 9 / 12 |
 | 20 | Delivery & Project Management | 0 / 5 |
 | 21 | Deployment, MLOps & LLMOps | 0 / 10 |
 | 22 | Security & Responsible AI | 0 / 8 |
@@ -366,3 +366,4 @@ Scalability, caching, queues and limits applied to LLM services, with simulation
 | 06 | [Rate limiting](19-system-design/06-rate-limiting/) | Token bucket (1980s) |
 | 07 | [Queues and worker pools](19-system-design/07-queues-workers/) | Celery (2009), RQ (2012) |
 | 08 | [Batching and continuous batching](19-system-design/08-batching-inference/) | Orca (Jul 2022), vLLM and PagedAttention (2023) |
+| 09 | [Streaming at scale](19-system-design/09-streaming-at-scale/) | WebSocket RFC 6455 (Dec 2011) |

@@ -188,6 +188,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Idempotency key | A client-supplied key that makes retried POST requests safe | [08.12](08-fastapi/12-api-design-standards/) |
 | Idempotent | Repeating the request has the same effect as sending it once | [08.01](08-fastapi/01-rest-http-basics/) |
 | IDF | Inverse document frequency: rarer terms count more | [10.08](10-rag/08-bm25-sparse/) |
+| Idle timeout | Closing a stream when no data arrives for a set time | [19.09](19-system-design/09-streaming-at-scale/) |
 | img2img | Generating from a partially noised input image | [15.08](15-image-generation/08-adapting-image-models/) |
 | import-linter | Tool that enforces import rules between Python packages | [18.06](18-app-architecture/06-architecture-evolution/) |
 | In-context learning | A model performing a task from instructions and examples in its prompt | [06.02](06-prompt-engineering/02-few-shot-instructions/) |
@@ -450,6 +451,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Visibility timeout | Period a taken job is hidden before it becomes available again | [19.07](19-system-design/07-queues-workers/) |
 | Warmup | Gradually increasing the learning rate at the start of training | [13.04](13-fine-tuning/04-training-loop-mechanics/) |
 | Webhook | HTTP callback a provider sends to a consumer when an event happens | [18.04](18-app-architecture/04-integration-styles/) |
+| WebSocket | Full-duplex protocol over an upgraded HTTP connection | [19.09](19-system-design/09-streaming-at-scale/) |
 | Workflow | LLM calls and tools composed along predefined code paths | [11.01](11-agents/01-what-is-an-agent/) |
 | Write-through | Writes go to cache and store together | [19.04](19-system-design/04-caching-strategies/) |
 | WWW-Authenticate | Header telling the client how to authenticate | [16.08](16-auth-oauth-jwt/08-protect-fastapi/) |
