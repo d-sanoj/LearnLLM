@@ -66,3 +66,13 @@ class FallbackChain:
             except (TimeoutError, ConnectionError, BulkheadFull):
                 continue
         return "canned", self.canned
+
+
+def degrade(load: float) -> dict[str, bool]:
+    """Feature flags by load (0..1+): shed the expensive extras first."""
+    return {
+        "rerank": load < 0.6,
+        "long_context": load < 0.75,
+        "streaming_summary": load < 0.85,
+        "accept_low_priority": load < 0.95,
+    }
