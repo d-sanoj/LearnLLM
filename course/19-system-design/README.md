@@ -26,3 +26,4 @@ pytest -q
 | 07 | [Queues and worker pools](07-queues-workers/) | Celery (2009), RQ (2012) |
 | 08 | [Batching and continuous batching](08-batching-inference/) | Orca (Jul 2022), vLLM and PagedAttention (2023) |
 | 09 | [Streaming at scale](09-streaming-at-scale/) | WebSocket RFC 6455 (Dec 2011) |
+| 10 | [Reliability patterns](10-reliability-patterns/) | SRE practices (2016) |

@@ -58,6 +58,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Broadcasting | NumPy's rule for combining arrays of different shapes | [02.05](02-python-for-ai/05-numpy-vectors/) |
 | Budget guard | A check that blocks calls once a spending limit would be exceeded | [07.07](07-llm-apis/07-token-cost-accounting/) |
 | Build context | Files sent to the Docker daemon for a build | [17.16](17-microservices/16-dockerfile-best-practices/) |
+| Bulkhead | Isolated resource pool that limits the blast radius of a slow dependency | [19.10](19-system-design/10-reliability-patterns/) |
 | C2PA | Standard for signed content-provenance metadata | [15.09](15-image-generation/09-image-gen-service/) |
 | C4 model | Context, Containers, Components, Code: zoom levels for diagrams | [18.02](18-app-architecture/02-documenting-c4-arc42/) |
 | Cache-aside | Application loads the cache on a miss and invalidates it on write | [19.04](19-system-design/04-caching-strategies/) |
@@ -149,6 +150,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Extractive answer | An answer copied from source text rather than generated freely | [10.17](10-rag/17-policy-qa-service/) |
 | Faithfulness | Share of answer claims supported by the retrieved context | [10.15](10-rag/15-rag-eval-generation/) |
 | Fallback | Safe default used when the model cannot produce a valid answer | [17.07](17-microservices/07-triage-service/) |
+| Fallback chain | Ordered alternatives tried when the primary fails | [19.10](19-system-design/10-reliability-patterns/) |
 | FastMCP | The Python MCP SDK's decorator-based server API | [11.10](11-agents/10-mcp-server/) |
 | Few-shot prompting | Including solved examples in the prompt to show the task | [06.02](06-prompt-engineering/02-few-shot-instructions/) |
 | Fine-tuning | Further training a pre-trained model on task-specific data | [13.01](13-fine-tuning/01-finetune-or-not/) |
@@ -161,6 +163,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Generator | A function that yields values lazily, one at a time | [02.06](02-python-for-ai/06-data-streaming/) |
 | GGUF | llama.cpp's file format for quantised models | [14.06](14-lora-peft/06-quantization-basics/) |
 | Golden set | A curated list of inputs with expected outputs used for evaluation | [06.08](06-prompt-engineering/08-prompt-regression-tests/) |
+| Graceful degradation | Disabling non-essential features under stress | [19.10](19-system-design/10-reliability-patterns/) |
 | Gradient accumulation | Summing gradients over micro-batches before an optimiser step | [13.04](13-fine-tuning/04-training-loop-mechanics/) |
 | Gradient clipping | Limiting the gradient norm to stabilise training | [13.04](13-fine-tuning/04-training-loop-mechanics/) |
 | Gradient descent | Updating parameters a small step against the gradient of the loss | [05.04](05-llm-fundamentals/04-neural-net-numpy/) |
@@ -220,6 +223,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Liveness / readiness | Health questions: is it running / can it take traffic | [17.12](17-microservices/12-config-discovery-12factor/) |
 | LLM port | Interface the application uses to call any language model provider | [17.07](17-microservices/07-triage-service/) |
 | LLM-as-judge | Using a model with a rubric to grade outputs | [10.15](10-rag/15-rag-eval-generation/) |
+| Load shedding | Rejecting some requests early to protect the rest | [19.10](19-system-design/10-reliability-patterns/) |
 | Loader | Code that turns a file into text plus metadata | [10.02](10-rag/02-document-loading/) |
 | Lock file | A fully resolved list of every direct and transitive dependency | [00.02](00-orientation/02-dev-environment/) |
 | Logit | A raw, unnormalised score output by a model before softmax | [05.05](05-llm-fundamentals/05-softmax-crossentropy/) |
