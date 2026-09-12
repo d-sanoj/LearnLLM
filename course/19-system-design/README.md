@@ -27,3 +27,4 @@ pytest -q
 | 08 | [Batching and continuous batching](08-batching-inference/) | Orca (Jul 2022), vLLM and PagedAttention (2023) |
 | 09 | [Streaming at scale](09-streaming-at-scale/) | WebSocket RFC 6455 (Dec 2011) |
 | 10 | [Reliability patterns](10-reliability-patterns/) | SRE practices (2016) |
+| 11 | [Partitioning, replication and consistency](11-partitioning-consistency/) | CAP (2000/2002), PACELC (2012) |

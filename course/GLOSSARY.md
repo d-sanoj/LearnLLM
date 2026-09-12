@@ -62,6 +62,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | C2PA | Standard for signed content-provenance metadata | [15.09](15-image-generation/09-image-gen-service/) |
 | C4 model | Context, Containers, Components, Code: zoom levels for diagrams | [18.02](18-app-architecture/02-documenting-c4-arc42/) |
 | Cache-aside | Application loads the cache on a miss and invalidates it on write | [19.04](19-system-design/04-caching-strategies/) |
+| CAP | Consistency vs availability during a network partition | [19.11](19-system-design/11-partitioning-consistency/) |
 | Catastrophic forgetting | Losing earlier abilities after training on a new task | [13.07](13-fine-tuning/07-overfitting-forgetting/) |
 | Causal mask | A mask preventing each position from attending to later positions | [05.08](05-llm-fundamentals/08-multihead-masking-positions/) |
 | Certificate-bound token | A token usable only with a specific client certificate (RFC 8705) | [16.10](16-auth-oauth-jwt/10-service-auth/) |
@@ -285,6 +286,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | ORM | Object-relational mapper: maps classes to database tables | [08.08](08-fastapi/08-sqlalchemy-persistence/) |
 | Overfitting | Fitting training data so closely that performance on new data gets worse | [05.10](05-llm-fundamentals/10-tiny-gpt-training/) |
 | Overlap | Text shared between neighbouring chunks | [10.04](10-rag/04-chunking-fixed/) |
+| PACELC | CAP plus the latency/consistency trade-off in normal operation | [19.11](19-system-design/11-partitioning-consistency/) |
 | PagedAttention | KV cache stored in fixed-size blocks to avoid fragmentation | [19.08](19-system-design/08-batching-inference/) |
 | Paired comparison | Comparing two systems case by case on the same inputs | [13.08](13-fine-tuning/08-evaluating-finetuned/) |
 | Pairwise comparison | Judging which of two answers is better | [12.04](12-evaluation-observability/04-llm-as-judge/) |
@@ -338,6 +340,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Quantisation | Representing values with fewer bits | [14.06](14-lora-peft/06-quantization-basics/) |
 | Query expansion | Generating alternative phrasings to widen retrieval | [10.10](10-rag/10-query-transformation/) |
 | Query, key, value | The three projections each token makes for attention | [05.07](05-llm-fundamentals/07-attention-from-scratch/) |
+| Quorum | Read/write sets sized so that W + R > N | [19.11](19-system-design/11-partitioning-consistency/) |
 | RAG | Retrieval-augmented generation: answering from retrieved documents | [10.01](10-rag/01-rag-overview/) |
 | Rank (r) | The inner dimension of the LoRA matrices | [14.02](14-lora-peft/02-lora-from-scratch/) |
 | RBAC | Role-based access control: permissions granted through roles | [16.01](16-auth-oauth-jwt/01-authn-vs-authz/) |
@@ -394,6 +397,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Session | SQLAlchemy's unit of work and transaction scope | [08.08](08-fastapi/08-sqlalchemy-persistence/) |
 | SFT | Supervised fine-tuning on example input/output pairs | [05.15](05-llm-fundamentals/15-base-to-assistant/) |
 | SFTTrainer | TRL's trainer for supervised fine-tuning of language models | [13.06](13-fine-tuning/06-sft-small-llm/) |
+| Sharding | Splitting data across nodes by key | [19.11](19-system-design/11-partitioning-consistency/) |
 | Ship rule | A pre-agreed criterion for releasing a model | [13.08](13-fine-tuning/08-evaluating-finetuned/) |
 | Shrinking | Reducing a failing generated input to the smallest example | [03.07](03-code-quality/07-property-based-testing/) |
 | Sign test | A non-parametric test on the counts of wins and losses | [13.08](13-fine-tuning/08-evaluating-finetuned/) |
