@@ -22,3 +22,19 @@ It reuses everything from this module: Little's Law for concurrency, semantic ca
 ## Code
 
 `capacity_model.py` encodes the assistant's workload assumptions and computes peak QPS, concurrency, tokens per second, the effect of the semantic-cache hit rate on model load, API cost per month, self-hosted replica count, index size in GB and the latency budget. Tests check the numbers quoted in the design doc so that the doc and the model cannot drift apart.
+
+## Exercises
+
+1. Double the employee count and add a second region; update the doc's numbers.
+2. Write the ADR choosing between API and self-hosted serving at your estimated volume.
+
+## Run it
+
+```bash
+cd course/19-system-design
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -r requirements.txt   # once per module
+cd 12-design-enterprise-assistant
+python capacity_model.py
+pytest -q
+```
