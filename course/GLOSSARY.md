@@ -211,6 +211,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | JSON-RPC 2.0 | A lightweight remote-procedure-call format in JSON | [11.09](11-agents/09-mcp-concepts/) |
 | JWKS | JSON Web Key Set: published public keys | [16.06](16-auth-oauth-jwt/06-mini-auth-server/) |
 | JWT | JSON Web Token: signed, base64url-encoded claims | [16.03](16-auth-oauth-jwt/03-jwt-anatomy/) |
+| Key result | Measurable outcome that shows progress on an objective | [20.02](20-delivery-management/02-roadmaps-okrs/) |
 | KV cache | Stored keys and values of past tokens, reused at each generation step | [05.12](05-llm-fundamentals/12-kv-cache-context/) |
 | Label cardinality | The number of distinct label values, which drives storage cost | [12.07](12-evaluation-observability/07-metrics-prometheus/) |
 | Language model | A model that assigns probabilities to sequences of tokens | [05.01](05-llm-fundamentals/01-language-models-ngram/) |
@@ -279,6 +280,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | OCR | Optical character recognition, for text inside images | [10.02](10-rag/02-document-loading/) |
 | Offline eval | Evaluation on curated data before release | [12.01](12-evaluation-observability/01-why-eval-hard/) |
 | OIDC | OpenID Connect: identity layer on top of OAuth 2.0 | [16.07](16-auth-oauth-jwt/07-oidc-id-tokens/) |
+| OKR | Objective with measurable key results | [20.02](20-delivery-management/02-roadmaps-okrs/) |
 | OLAP | Online analytical processing: large scans and aggregations | [18.05](18-app-architecture/05-data-architecture/) |
 | OLTP | Online transaction processing: many small consistent reads and writes | [18.05](18-app-architecture/05-data-architecture/) |
 | Online eval | Evaluation on live traffic and feedback | [12.01](12-evaluation-observability/01-why-eval-hard/) |
@@ -370,6 +372,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Response cache | Stored model answers reused for identical requests | [07.09](07-llm-apis/09-llm-caching/) |
 | response_model | The schema FastAPI uses to validate and filter what an endpoint returns | [08.03](08-fastapi/03-request-response-models/) |
 | Retry-After | An HTTP header telling clients how long to wait before retrying | [07.06](07-llm-apis/06-retries-timeouts/) |
+| RICE | Reach × Impact × Confidence / Effort prioritisation score | [20.02](20-delivery-management/02-roadmaps-okrs/) |
 | Risk register | A scored list of what might go wrong with owners and mitigations | [01.06](01-sdlc-planning/06-risks-scope-milestones/) |
 | RLHF | Reinforcement learning from human feedback | [05.15](05-llm-fundamentals/15-base-to-assistant/) |
 | RoPE | Rotary Position Embedding: encoding position by rotating query and key vectors | [05.08](05-llm-fundamentals/08-multihead-masking-positions/) |

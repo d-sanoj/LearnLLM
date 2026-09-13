@@ -18,3 +18,4 @@ pytest -q
 | # | Lesson | Existed since |
 |---|---|---|
 | 01 | [Agile in practice: Scrum and Kanban](01-agile-scrum-kanban/) | Scrum Guide (2010), Kanban (Anderson, 2010) |
+| 02 | [Roadmaps, OKRs and prioritisation](02-roadmaps-okrs/) | RICE (Intercom, 2016), OKR book (2018) |

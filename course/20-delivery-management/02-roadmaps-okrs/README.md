@@ -36,3 +36,9 @@ uv pip install -r requirements.txt   # once per module
 cd 02-roadmaps-okrs
 pytest -q
 ```
+
+## Existed since
+
+Everything used in this lesson was publicly available before the commit date:
+
+- RICE (Intercom, 2016), OKR book (2018)
