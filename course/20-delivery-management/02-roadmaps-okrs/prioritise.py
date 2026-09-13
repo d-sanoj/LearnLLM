@@ -22,3 +22,37 @@ class Feature:
         if self.impact not in IMPACT_SCALE or not 0 < self.confidence <= 1 or self.effort <= 0:
             raise ValueError(f"{self.name}: invalid RICE inputs")
         return round(self.reach * self.impact * self.confidence / self.effort, 1)
+
+
+def weighted(
+    scores: dict[str, dict[str, float]], weights: dict[str, float]
+) -> list[tuple[str, float]]:
+    if not math.isclose(sum(weights.values()), 1.0):
+        raise ValueError("weights must sum to 1")
+    out = []
+    for item, s in scores.items():
+        if set(s) != set(weights):
+            raise ValueError(f"{item}: score every criterion")
+        out.append((item, round(sum(weights[c] * s[c] for c in weights), 2)))
+    return sorted(out, key=lambda x: -x[1])
+
+
+@dataclass(frozen=True)
+class KeyResult:
+    text: str
+    start: float
+    target: float
+    current: float
+
+    @property
+    def progress(self) -> float:
+        span = self.target - self.start
+        if span == 0:
+            return 1.0
+        return round(
+            min(1.0, max(0.0, (self.current - self.start) / span)), 2
+        )  # works for decreasing targets
+
+
+def okr_score(krs: list[KeyResult]) -> float:
+    return round(sum(k.progress for k in krs) / len(krs), 2)
