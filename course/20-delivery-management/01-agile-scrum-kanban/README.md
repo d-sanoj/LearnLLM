@@ -20,3 +20,28 @@ Module 20 · Delivery & Project Management · lesson 1 of 5
 AI teams often mix them: sprints for product features, a Kanban lane for evaluation runs, data labelling and incidents. Machine-learning work is uncertain, so time-box experiments ("spikes") and make "done" include an evaluation result, not just merged code.
 
 `backlog.yaml` turns the capstone charter from module 01 (lesson 6) into epics and stories with estimates, acceptance criteria and MoSCoW priority.
+
+## Code
+
+`board.py` is a Kanban board with WIP limits (moves that exceed a limit are refused), cycle-time and throughput metrics from move timestamps, and sprint planning that fills a sprint from the prioritised backlog up to the team's velocity. Tests cover WIP enforcement, metrics, planning, and that every Must item in the backlog has acceptance criteria.
+
+## Exercises
+
+1. Add a "blocked" flag and report how long items spent blocked.
+2. Plan three sprints from `backlog.yaml` at velocity 13 and check which milestone each completes.
+
+## Run it
+
+```bash
+cd course/20-delivery-management
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -r requirements.txt   # once per module
+cd 01-agile-scrum-kanban
+pytest -q
+```
+
+## Existed since
+
+Everything used in this lesson was publicly available before the commit date:
+
+- Scrum Guide (2010), Kanban (Anderson, 2010)

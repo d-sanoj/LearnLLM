@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **198 of 243 lessons**.
+Progress: **199 of 243 lessons**.
 
 ## Modules
 
@@ -28,7 +28,7 @@ Progress: **198 of 243 lessons**.
 | 17 | [Microservices: Plan, Build, Test, Ship](17-microservices/) | 18 / 18 |
 | 18 | [Architecture Design for an App Service](18-app-architecture/) | 6 / 6 |
 | 19 | [System Design for AI Services](19-system-design/) | 12 / 12 |
-| 20 | Delivery & Project Management | 0 / 5 |
+| 20 | [Delivery & Project Management](20-delivery-management/) | 1 / 5 |
 | 21 | Deployment, MLOps & LLMOps | 0 / 10 |
 | 22 | Security & Responsible AI | 0 / 8 |
 | 23 | Capstone: AI Support Platform | 0 / 22 |
@@ -370,3 +370,11 @@ Scalability, caching, queues and limits applied to LLM services, with simulation
 | 10 | [Reliability patterns](19-system-design/10-reliability-patterns/) | SRE practices (2016) |
 | 11 | [Partitioning, replication and consistency](19-system-design/11-partitioning-consistency/) | CAP (2000/2002), PACELC (2012) |
 | 12 | [Design walkthrough: enterprise assistant](19-system-design/12-design-enterprise-assistant/) | Combines the module |
+
+## 20 · Delivery & Project Management
+
+Running the work: agile practice, roadmaps, branching, releases and metrics.
+
+| # | Lesson | Existed since |
+|---|---|---|
+| 01 | [Agile in practice: Scrum and Kanban](20-delivery-management/01-agile-scrum-kanban/) | Scrum Guide (2010), Kanban (Anderson, 2010) |

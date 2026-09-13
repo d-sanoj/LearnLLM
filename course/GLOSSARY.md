@@ -109,6 +109,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Cross-encoder | Scores a query-document pair jointly; slower, more accurate | [10.11](10-rag/11-cross-encoder-rerank/) |
 | Cross-entropy | The negative log-probability assigned to the correct answer, averaged | [05.05](05-llm-fundamentals/05-softmax-crossentropy/) |
 | Cursor pagination | Paging with an opaque pointer to the last seen item instead of an offset | [08.12](08-fastapi/12-api-design-standards/) |
+| Cycle time | Time from starting work on an item to finishing it | [20.01](20-delivery-management/01-agile-scrum-kanban/) |
 | Data drift | A change in the input distribution over time | [12.08](12-evaluation-observability/08-online-feedback-drift/) |
 | Data leakage | Evaluation data appearing in training data | [13.02](13-fine-tuning/02-sft-dataset-design/) |
 | Database per service | Each service exclusively owns its data store | [17.06](17-microservices/06-ticket-service/) |
@@ -116,6 +117,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | DDIM | Denoising diffusion implicit models: a fast, optionally deterministic sampler | [15.04](15-image-generation/04-ddim-sampling/) |
 | Dead-letter queue | Holding area for messages that repeatedly fail | [19.07](19-system-design/07-queues-workers/) |
 | Default deny | Refuse unless a rule explicitly allows | [16.09](16-auth-oauth-jwt/09-authorization-models/) |
+| Definition of Done | Shared criteria an increment must meet | [20.01](20-delivery-management/01-agile-scrum-kanban/) |
 | Denoiser | A network predicting the noise added to an input | [15.03](15-image-generation/03-tiny-ddpm-train/) |
 | Deny overrides | An explicit deny wins over any allow | [16.09](16-auth-oauth-jwt/09-authorization-models/) |
 | Dependency injection | Giving a class its collaborators instead of letting it create them | [04.05](04-architecture-mvc/05-dependency-injection/) |
@@ -410,6 +412,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | SLO | A target for a service level indicator over a time window | [01.03](01-sdlc-planning/03-nfr-slos/) |
 | SNR | Signal-to-noise ratio | [15.02](15-image-generation/02-diffusion-intuition/) |
 | Span | A timed record of one operation within a trace | [12.06](12-evaluation-observability/06-tracing-otel/) |
+| Sprint | Fixed time-box in which a usable increment is produced | [20.01](20-delivery-management/01-agile-scrum-kanban/) |
 | src layout | Keeping the package under `src/` so tests must import the installed copy | [03.01](03-code-quality/01-src-layout-packaging/) |
 | SSE | Server-Sent Events: a one-way stream of text events over HTTP | [07.03](07-llm-apis/03-streaming-sse/) |
 | State | Random value that ties the redirect to the request (CSRF defence) | [16.05](16-auth-oauth-jwt/05-auth-code-pkce/) |
@@ -457,11 +460,13 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Utility tree | Hierarchy of quality attributes and ranked scenarios | [18.01](18-app-architecture/01-quality-attributes/) |
 | VAE | Variational autoencoder: latent-variable model trained on a likelihood bound | [15.01](15-image-generation/01-generative-models-map/) |
 | Value object | An immutable domain object defined by its values | [04.07](04-architecture-mvc/07-domain-modeling/) |
+| Velocity | Story points a team completes per sprint, used for planning | [20.01](20-delivery-management/01-agile-scrum-kanban/) |
 | Virtual nodes | Multiple ring positions per node to balance load | [19.03](19-system-design/03-scalability-load-balancing/) |
 | Visibility timeout | Period a taken job is hidden before it becomes available again | [19.07](19-system-design/07-queues-workers/) |
 | Warmup | Gradually increasing the learning rate at the start of training | [13.04](13-fine-tuning/04-training-loop-mechanics/) |
 | Webhook | HTTP callback a provider sends to a consumer when an event happens | [18.04](18-app-architecture/04-integration-styles/) |
 | WebSocket | Full-duplex protocol over an upgraded HTTP connection | [19.09](19-system-design/09-streaming-at-scale/) |
+| WIP limit | Maximum number of items allowed in a workflow stage | [20.01](20-delivery-management/01-agile-scrum-kanban/) |
 | Workflow | LLM calls and tools composed along predefined code paths | [11.01](11-agents/01-what-is-an-agent/) |
 | Write-through | Writes go to cache and store together | [19.04](19-system-design/04-caching-strategies/) |
 | WWW-Authenticate | Header telling the client how to authenticate | [16.08](16-auth-oauth-jwt/08-protect-fastapi/) |
