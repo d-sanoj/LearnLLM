@@ -55,3 +55,9 @@ flowchart LR
 - Rate limits: 30 questions/user/hour and a department token budget per day.
 - Degradation order under load: skip reranking → shorter context → refuse low-priority bulk use.
 - Bottleneck at 10× (75 QPS peak): provider rate limits and spend first, then vector search latency; mitigations are a second provider contract, a larger cache hit rate through FAQ pre-generation, and index sharding by department.
+
+## 6. Decisions and open questions
+
+- ADR-001: API provider first, self-hosting re-evaluated at 500 k questions/day.
+- ADR-002: one vector index with mandatory ACL filter plus a namespace per business unit.
+- Open: legal review of 30-day retention; whether Slack integration needs separate consent.
