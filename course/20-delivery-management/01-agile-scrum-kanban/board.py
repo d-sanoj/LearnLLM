@@ -51,3 +51,27 @@ class Board:
     def throughput(self, days: float, end: str = "done") -> float:
         done = sum(1 for moves in self.history.values() if any(c == end for c, _ in moves))
         return done / days * 7  # per week
+
+
+def load_backlog(path: str | Path) -> list[dict[str, Any]]:
+    data = yaml.safe_load(Path(path).read_text())
+    stories = []
+    for epic in data["epics"]:
+        for s in epic["stories"]:
+            stories.append({**s, "epic": epic["id"], "milestone": epic["milestone"]})
+    return sorted(stories, key=lambda s: (PRIORITY[s["priority"]], s["milestone"]))
+
+
+def plan_sprint(backlog: list[dict[str, Any]], velocity: int) -> tuple[list[str], int]:
+    """Take items in priority order; skip ones that don't fit but keep looking for smaller ones."""
+    chosen, used = [], 0
+    for s in backlog:
+        if used + s["points"] <= velocity:
+            chosen.append(s["id"])
+            used += s["points"]
+    return chosen, used
+
+
+def mean_cycle_time(board: Board) -> float:
+    times = board.cycle_times()
+    return mean(times.values()) if times else 0.0
