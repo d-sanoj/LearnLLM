@@ -1,0 +1,6 @@
+# Owners are requested for review automatically on pull requests touching these paths.
+# The last matching pattern wins.
+*                   @d-sanoj
+/course/            @d-sanoj
+/scripts/           @d-sanoj
+/.github/           @d-sanoj
