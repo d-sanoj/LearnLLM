@@ -28,3 +28,4 @@ pytest -q
 | 09 | [Streaming at scale](09-streaming-at-scale/) | WebSocket RFC 6455 (Dec 2011) |
 | 10 | [Reliability patterns](10-reliability-patterns/) | SRE practices (2016) |
 | 11 | [Partitioning, replication and consistency](11-partitioning-consistency/) | CAP (2000/2002), PACELC (2012) |
+| 12 | [Design walkthrough: enterprise assistant](12-design-enterprise-assistant/) | Combines the module |

@@ -122,6 +122,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Dependency override | Replacing a dependency in tests through app.dependency_overrides | [08.04](08-fastapi/04-fastapi-dependencies/) |
 | Dependency rule | Source-code imports must point only in one direction, toward the core | [04.03](04-architecture-mvc/03-layered-architecture/) |
 | Depends | FastAPI's mechanism for injecting per-request dependencies into handlers | [08.04](08-fastapi/04-fastapi-dependencies/) |
+| Design document | Written proposal describing requirements, design and trade-offs | [19.12](19-system-design/12-design-enterprise-assistant/) |
 | Discovery document | Provider metadata at /.well-known/openid-configuration | [16.07](16-auth-oauth-jwt/07-oidc-id-tokens/) |
 | Disqualifier | A requirement that rules a style out regardless of score | [18.03](18-app-architecture/03-architecture-styles/) |
 | Distillation | Training a smaller model to imitate a larger one | [13.01](13-fine-tuning/01-finetune-or-not/) |
@@ -300,6 +301,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | PEFT | Parameter-efficient fine-tuning: training a small set of parameters | [14.01](14-lora-peft/01-why-peft/) |
 | PeftModel | A base model wrapped with parameter-efficient adapters | [14.03](14-lora-peft/03-lora-with-peft/) |
 | Pending entry | A delivered message not yet acknowledged | [17.09](17-microservices/09-async-messaging/) |
+| Permission-aware retrieval | Retrieval that only returns documents the user may read | [19.12](19-system-design/12-design-enterprise-assistant/) |
 | Perplexity | exp(average negative log-likelihood per token); lower is better | [05.01](05-llm-fundamentals/01-language-models-ngram/) |
 | pgvector | A PostgreSQL extension that adds vector columns and indexes | [09.05](09-embeddings-vectordb/05-qdrant-pgvector/) |
 | Pin | An exact dependency version (`name==1.2.3`) so results are reproducible | [00.02](00-orientation/02-dev-environment/) |

@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **197 of 243 lessons**.
+Progress: **198 of 243 lessons**.
 
 ## Modules
 
@@ -27,7 +27,7 @@ Progress: **197 of 243 lessons**.
 | 16 | [AuthN/AuthZ: OAuth2, OIDC & JWT](16-auth-oauth-jwt/) | 10 / 10 |
 | 17 | [Microservices: Plan, Build, Test, Ship](17-microservices/) | 18 / 18 |
 | 18 | [Architecture Design for an App Service](18-app-architecture/) | 6 / 6 |
-| 19 | [System Design for AI Services](19-system-design/) | 11 / 12 |
+| 19 | [System Design for AI Services](19-system-design/) | 12 / 12 |
 | 20 | Delivery & Project Management | 0 / 5 |
 | 21 | Deployment, MLOps & LLMOps | 0 / 10 |
 | 22 | Security & Responsible AI | 0 / 8 |
@@ -369,3 +369,4 @@ Scalability, caching, queues and limits applied to LLM services, with simulation
 | 09 | [Streaming at scale](19-system-design/09-streaming-at-scale/) | WebSocket RFC 6455 (Dec 2011) |
 | 10 | [Reliability patterns](19-system-design/10-reliability-patterns/) | SRE practices (2016) |
 | 11 | [Partitioning, replication and consistency](19-system-design/11-partitioning-consistency/) | CAP (2000/2002), PACELC (2012) |
+| 12 | [Design walkthrough: enterprise assistant](19-system-design/12-design-enterprise-assistant/) | Combines the module |
