@@ -26,3 +26,13 @@ For AI features, put **quality and cost measures** in the key results alongside 
 
 1. Score the capstone backlog from lesson 1 with RICE and compare the order with MoSCoW.
 2. Write one OKR for the evaluation work in module 12 and score it from your results.
+
+## Run it
+
+```bash
+cd course/20-delivery-management
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -r requirements.txt   # once per module
+cd 02-roadmaps-okrs
+pytest -q
+```
