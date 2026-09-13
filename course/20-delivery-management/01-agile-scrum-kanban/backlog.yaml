@@ -1,0 +1,43 @@
+product_goal: Support agents answer tickets faster with grounded, cited drafts
+source: course/01-sdlc-planning/06-risks-scope-milestones/capstone_charter.md
+epics:
+  - id: E1
+    name: Ticket triage
+    milestone: 1
+    stories:
+      - {id: S1, title: Classify ticket category and priority via LLM port, points: 5, priority: must,
+         acceptance: ["returns one of five categories", "falls back safely on invalid model output", "p95 < 3 s with fake model"]}
+      - {id: S2, title: Store triage results on the ticket, points: 3, priority: must,
+         acceptance: ["status becomes triaged", "triage fields visible in GET /tickets/{id}"]}
+  - id: E2
+    name: Ingestion and retrieval
+    milestone: 2
+    stories:
+      - {id: S3, title: Ingest policy documents into chunks with metadata, points: 5, priority: must,
+         acceptance: ["markdown and PDF supported", "re-ingesting a changed file replaces its chunks"]}
+      - {id: S4, title: Hybrid retrieval with tenant filter, points: 8, priority: must,
+         acceptance: ["recall@5 >= 0.8 on golden queries", "no cross-tenant results"]}
+  - id: E3
+    name: Cited answers
+    milestone: 3
+    stories:
+      - {id: S5, title: Draft answers with citations, points: 8, priority: must,
+         acceptance: ["every claim cites a chunk id", "refuses when no relevant context"]}
+      - {id: S6, title: Evaluation gate in CI, points: 5, priority: must,
+         acceptance: ["groundedness >= 85% on eval set", "CI fails below threshold"]}
+      - {id: S7, title: Stream answers to the UI, points: 3, priority: should, acceptance: ["first token < 2 s"]}
+  - id: E4
+    name: Access and limits
+    milestone: 4
+    stories:
+      - {id: S8, title: JWT authentication with scopes, points: 5, priority: must,
+         acceptance: ["401 without token", "403 without scope"]}
+      - {id: S9, title: Per-tenant rate limits, points: 3, priority: should, acceptance: ["429 with Retry-After"]}
+  - id: E5
+    name: Ship
+    milestone: 5
+    stories:
+      - {id: S10, title: Containers and CI pipeline, points: 5, priority: should,
+         acceptance: ["images lint clean", "CI runs tests on every PR"]}
+      - {id: S11, title: Runbook and on-call notes, points: 2, priority: should, acceptance: ["covers provider outage"]}
+      - {id: S12, title: Admin web page, points: 5, priority: could, acceptance: ["lists recent tickets"]}
