@@ -56,3 +56,16 @@ class KeyResult:
 
 def okr_score(krs: list[KeyResult]) -> float:
     return round(sum(k.progress for k in krs) / len(krs), 2)
+
+
+def looks_like_task(text: str) -> bool:
+    """A key result should contain a measurable number."""
+    return not re.search(r"\d", text)
+
+
+CANDIDATES = [
+    Feature("streaming answers", reach=800, impact=1, confidence=0.8, effort=1),
+    Feature("evaluation gate", reach=1200, impact=2, confidence=0.9, effort=2),
+    Feature("admin page", reach=50, impact=0.5, confidence=1.0, effort=1),
+    Feature("fine-tuned classifier", reach=1200, impact=1, confidence=0.5, effort=4),
+]
