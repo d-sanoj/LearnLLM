@@ -26,3 +26,7 @@ For services with CI/CD (modules 17 and 21), trunk-based development with featur
 - AI-specific: prompt and model changes need evaluation results in the PR, like performance-sensitive code needs benchmarks.
 
 This lesson adds two repository files that GitHub uses automatically: **`.github/pull_request_template.md`**, pre-filled into every new pull request, and **`.github/CODEOWNERS`** (a GitHub feature since July 2017), which requests reviews from owners of the paths a PR touches. `review_checklist.md` is the reviewer's side.
+
+## Code
+
+No Python this time: the deliverables are the template, the CODEOWNERS file and the checklist. Read them, then open a small PR against your own fork to see the template in action.
