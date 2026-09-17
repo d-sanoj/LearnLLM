@@ -24,3 +24,5 @@ For services with CI/CD (modules 17 and 21), trunk-based development with featur
 - Comments are about the code, phrased as questions or suggestions; mark nits as nits; approve when it is better than before, not when it is perfect.
 - Automate style (ruff, mypy, pre-commit) so humans discuss design and correctness.
 - AI-specific: prompt and model changes need evaluation results in the PR, like performance-sensitive code needs benchmarks.
+
+This lesson adds two repository files that GitHub uses automatically: **`.github/pull_request_template.md`**, pre-filled into every new pull request, and **`.github/CODEOWNERS`** (a GitHub feature since July 2017), which requests reviews from owners of the paths a PR touches. `review_checklist.md` is the reviewer's side.
