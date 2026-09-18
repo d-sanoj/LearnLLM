@@ -35,3 +35,13 @@ No Python this time: the deliverables are the template, the CODEOWNERS file and 
 
 1. Add a CODEOWNERS rule that sends changes under `course/22-security-responsible-ai/` to a security reviewer team.
 2. Write a short ADR on whether this course repository should use trunk-based development or GitFlow.
+
+## Run it
+
+```bash
+cd course/20-delivery-management
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -r requirements.txt   # once per module
+cd 03-branching-code-review
+pytest -q
+```
