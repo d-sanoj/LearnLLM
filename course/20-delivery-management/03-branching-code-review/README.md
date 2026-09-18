@@ -30,3 +30,8 @@ This lesson adds two repository files that GitHub uses automatically: **`.github
 ## Code
 
 No Python this time: the deliverables are the template, the CODEOWNERS file and the checklist. Read them, then open a small PR against your own fork to see the template in action.
+
+## Exercises
+
+1. Add a CODEOWNERS rule that sends changes under `course/22-security-responsible-ai/` to a security reviewer team.
+2. Write a short ADR on whether this course repository should use trunk-based development or GitFlow.
