@@ -80,6 +80,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Client credentials | OAuth grant where a service authenticates as itself | [16.10](16-auth-oauth-jwt/10-service-auth/) |
 | Code challenge | Hash of the verifier sent at the start of the flow | [16.05](16-auth-oauth-jwt/05-auth-code-pkce/) |
 | Code verifier | Secret random string kept by the client | [16.05](16-auth-oauth-jwt/05-auth-code-pkce/) |
+| CODEOWNERS | GitHub file mapping paths to required reviewers | [20.03](20-delivery-management/03-branching-code-review/) |
 | Cohen's kappa | Agreement between raters corrected for chance | [12.04](12-evaluation-observability/04-llm-as-judge/) |
 | Collection | A named set of vectors sharing one distance metric | [09.04](09-embeddings-vectordb/04-chroma-basics/) |
 | Compensating action | Operation that semantically undoes an earlier step | [17.10](17-microservices/10-data-ownership-sagas/) |
@@ -156,6 +157,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Fallback | Safe default used when the model cannot produce a valid answer | [17.07](17-microservices/07-triage-service/) |
 | Fallback chain | Ordered alternatives tried when the primary fails | [19.10](19-system-design/10-reliability-patterns/) |
 | FastMCP | The Python MCP SDK's decorator-based server API | [11.10](11-agents/10-mcp-server/) |
+| Feature flag | Runtime switch that hides incomplete features | [20.03](20-delivery-management/03-branching-code-review/) |
 | Few-shot prompting | Including solved examples in the prompt to show the task | [06.02](06-prompt-engineering/02-few-shot-instructions/) |
 | Fine-tuning | Further training a pre-trained model on task-specific data | [13.01](13-fine-tuning/01-finetune-or-not/) |
 | finish_reason | Why the model stopped: end of answer, length limit, tool call, filter | [07.01](07-llm-apis/01-api-anatomy/) |
@@ -166,6 +168,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | GAN | Generative adversarial network: generator vs discriminator | [15.01](15-image-generation/01-generative-models-map/) |
 | Generator | A function that yields values lazily, one at a time | [02.06](02-python-for-ai/06-data-streaming/) |
 | GGUF | llama.cpp's file format for quantised models | [14.06](14-lora-peft/06-quantization-basics/) |
+| GitFlow | Branching model with develop, release and hotfix branches | [20.03](20-delivery-management/03-branching-code-review/) |
 | Golden set | A curated list of inputs with expected outputs used for evaluation | [06.08](06-prompt-engineering/08-prompt-regression-tests/) |
 | Graceful degradation | Disabling non-essential features under stress | [19.10](19-system-design/10-reliability-patterns/) |
 | Gradient accumulation | Summing gradients over micro-batches before an optimiser step | [13.04](13-fine-tuning/04-training-loop-mechanics/) |
@@ -452,6 +455,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Trainer | Hugging Face's high-level training loop | [13.05](13-fine-tuning/05-finetune-encoder-classifier/) |
 | Training tokens | Tokens processed per epoch; the unit of fine-tuning cost | [13.10](13-fine-tuning/10-managed-finetuning-formats/) |
 | Transactional outbox | Writing events in the same transaction as the data change | [17.10](17-microservices/10-data-ownership-sagas/) |
+| Trunk-based development | Integrating small changes into main continuously | [20.03](20-delivery-management/03-branching-code-review/) |
 | TTFT | Time to first token: delay before the first piece of a streamed answer | [07.03](07-llm-apis/03-streaming-sse/) |
 | Twelve-Factor App | A 2011 methodology for building portable, deployable services | [03.02](03-code-quality/02-enterprise-folder-structure/) |
 | Twelve-Factor config | Keeping per-deployment settings in environment variables | [03.08](03-code-quality/08-configuration-management/) |

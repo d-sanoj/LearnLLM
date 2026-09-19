@@ -49,3 +49,5 @@ pytest -q
 ## Existed since
 
 Everything used in this lesson was publicly available before the commit date:
+
+- GitFlow (Jan 2010), CODEOWNERS (2017)
