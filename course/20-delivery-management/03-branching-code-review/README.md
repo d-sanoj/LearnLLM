@@ -45,3 +45,7 @@ uv pip install -r requirements.txt   # once per module
 cd 03-branching-code-review
 pytest -q
 ```
+
+## Existed since
+
+Everything used in this lesson was publicly available before the commit date:
