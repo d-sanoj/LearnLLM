@@ -1,0 +1,23 @@
+base:
+  services:
+    triage:
+      image: ghcr.io/example/triage
+      version: 1.3.0-rc.2
+      replicas: 1
+      model: small-model-2026-08
+      prompt_version: 7
+      llm_api_key: secret://dev/llm/api_key
+    tickets:
+      image: ghcr.io/example/tickets
+      version: 1.3.0-rc.2
+      replicas: 1
+  flags:
+    streaming: true
+    debug_logging: true
+  budget_usd_per_day: 20
+overlay:
+  services:
+    triage:
+      replicas: 1
+  flags:
+    debug_logging: true

@@ -1,0 +1,12 @@
+fastapi
+httpx
+mlflow
+numpy
+onnx
+onnxruntime
+prometheus-client
+pytest
+pyyaml
+torch
+transformers
+uvicorn

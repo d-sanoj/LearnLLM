@@ -1,0 +1,44 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: triage
+  labels: {app: triage}
+spec:
+  replicas: 2
+  strategy:
+    type: RollingUpdate
+    rollingUpdate: {maxSurge: 1, maxUnavailable: 0}
+  selector:
+    matchLabels: {app: triage}
+  template:
+    metadata:
+      labels: {app: triage, tier: backend}
+    spec:
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+      containers:
+        - name: triage
+          image: ghcr.io/example/triage:1.2.0
+          ports:
+            - {name: http, containerPort: 8000}
+          env:
+            - {name: REDIS_URL, valueFrom: {configMapKeyRef: {name: triage-config, key: redis_url}}}
+            - {name: LLM_API_KEY, valueFrom: {secretKeyRef: {name: llm-credentials, key: api_key}}}
+          resources:
+            requests: {cpu: 250m, memory: 256Mi}
+            limits: {cpu: "1", memory: 512Mi}
+          readinessProbe:
+            httpGet: {path: /healthz, port: http}
+            periodSeconds: 5
+          livenessProbe:
+            httpGet: {path: /healthz, port: http}
+            periodSeconds: 10
+            failureThreshold: 3
+          startupProbe:
+            httpGet: {path: /healthz, port: http}
+            periodSeconds: 5
+            failureThreshold: 24
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true

@@ -1,0 +1,46 @@
+groups:
+  - name: triage-slo
+    rules:
+      - alert: TriageErrorBudgetFastBurn
+        expr: |
+          (sum(rate(triage_requests_total{status=~"5.."}[1h])) / sum(rate(triage_requests_total[1h]))) > (14.4 * 0.001)
+          and
+          (sum(rate(triage_requests_total{status=~"5.."}[5m])) / sum(rate(triage_requests_total[5m]))) > (14.4 * 0.001)
+        for: 2m
+        labels: {severity: page, slo: "99.9", service: triage}
+        annotations:
+          summary: Triage is burning its error budget 14x too fast
+          runbook_url: https://github.com/d-sanoj/LearnLLM/blob/main/course/20-delivery-management/05-delivery-metrics-postmortems/postmortem_template.md
+      - alert: TriageErrorBudgetSlowBurn
+        expr: |
+          (sum(rate(triage_requests_total{status=~"5.."}[6h])) / sum(rate(triage_requests_total[6h]))) > (6 * 0.001)
+          and
+          (sum(rate(triage_requests_total{status=~"5.."}[30m])) / sum(rate(triage_requests_total[30m]))) > (6 * 0.001)
+        for: 15m
+        labels: {severity: ticket, slo: "99.9", service: triage}
+        annotations:
+          summary: Triage error budget burning steadily
+          runbook_url: https://github.com/d-sanoj/LearnLLM/blob/main/course/20-delivery-management/05-delivery-metrics-postmortems/postmortem_template.md
+  - name: triage-llm
+    rules:
+      - alert: TriageTTFTHigh
+        expr: histogram_quantile(0.95, sum(rate(triage_ttft_seconds_bucket[10m])) by (le)) > 2
+        for: 10m
+        labels: {severity: ticket, service: triage}
+        annotations:
+          summary: p95 time to first token above 2 s
+          runbook_url: https://github.com/d-sanoj/LearnLLM/blob/main/course/20-delivery-management/05-delivery-metrics-postmortems/postmortem_template.md
+      - alert: TriageFallbackRateHigh
+        expr: sum(rate(triage_fallback_total[15m])) / sum(rate(triage_requests_total[15m])) > 0.2
+        for: 15m
+        labels: {severity: ticket, service: triage}
+        annotations:
+          summary: More than 20 % of requests use a fallback model
+          runbook_url: https://github.com/d-sanoj/LearnLLM/blob/main/course/20-delivery-management/05-delivery-metrics-postmortems/postmortem_template.md
+      - alert: TriageSchemaFailures
+        expr: sum(rate(triage_invalid_output_total[30m])) / sum(rate(triage_requests_total[30m])) > 0.05
+        for: 30m
+        labels: {severity: ticket, service: triage}
+        annotations:
+          summary: Over 5 % of model outputs fail schema validation
+          runbook_url: https://github.com/d-sanoj/LearnLLM/blob/main/course/20-delivery-management/05-delivery-metrics-postmortems/postmortem_template.md

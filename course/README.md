@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **201 of 243 lessons**.
+Progress: **212 of 243 lessons**.
 
 ## Modules
 
@@ -28,8 +28,8 @@ Progress: **201 of 243 lessons**.
 | 17 | [Microservices: Plan, Build, Test, Ship](17-microservices/) | 18 / 18 |
 | 18 | [Architecture Design for an App Service](18-app-architecture/) | 6 / 6 |
 | 19 | [System Design for AI Services](19-system-design/) | 12 / 12 |
-| 20 | [Delivery & Project Management](20-delivery-management/) | 3 / 5 |
-| 21 | Deployment, MLOps & LLMOps | 0 / 10 |
+| 20 | [Delivery & Project Management](20-delivery-management/) | 5 / 5 |
+| 21 | [Deployment, MLOps & LLMOps](21-mlops-llmops/) | 9 / 10 |
 | 22 | Security & Responsible AI | 0 / 8 |
 | 23 | Capstone: AI Support Platform | 0 / 22 |
 
@@ -380,3 +380,21 @@ Running the work: agile practice, roadmaps, branching, releases and metrics.
 | 01 | [Agile in practice: Scrum and Kanban](20-delivery-management/01-agile-scrum-kanban/) | Scrum Guide (2010), Kanban (Anderson, 2010) |
 | 02 | [Roadmaps, OKRs and prioritisation](20-delivery-management/02-roadmaps-okrs/) | RICE (Intercom, 2016), OKR book (2018) |
 | 03 | [Branching, code review and CODEOWNERS](20-delivery-management/03-branching-code-review/) | GitFlow (Jan 2010), CODEOWNERS (2017) |
+| 04 | [Release management and SemVer](20-delivery-management/04-release-management/) | SemVer 2.0.0 (2013) |
+| 05 | [Delivery metrics and postmortems](20-delivery-management/05-delivery-metrics-postmortems/) | Accelerate / DORA (Mar 2018), blameless postmortems (2012) |
+
+## 21 · Deployment, MLOps & LLMOps
+
+Packaging, serving, releasing and monitoring models and prompts.
+
+| # | Lesson | Existed since |
+|---|---|---|
+| 01 | [The ML and LLM lifecycle](21-mlops-llmops/01-mlops-lifecycle/) | Hidden Technical Debt in ML Systems (Dec 2015) |
+| 02 | [Experiment tracking with MLflow](21-mlops-llmops/02-mlflow-tracking/) | MLflow (Jun 2018) |
+| 03 | [Model and prompt registry](21-mlops-llmops/03-model-prompt-registry/) | MLflow Model Registry (2019) |
+| 04 | [Export and serve with ONNX](21-mlops-llmops/04-onnx-export-serve/) | ONNX (Sep 2017) |
+| 05 | [Serving LLMs](21-mlops-llmops/05-serving-llms/) | llama.cpp (Mar 2023), vLLM (2023), Ollama (2023) |
+| 06 | [Deployment strategies](21-mlops-llmops/06-deployment-strategies/) | Continuous Delivery (2010) |
+| 07 | [Kubernetes essentials](21-mlops-llmops/07-kubernetes-essentials/) | Kubernetes (Jun 2014) |
+| 08 | [Environments, IaC and secrets](21-mlops-llmops/08-iac-environments/) | Terraform (2014), Kustomize (2018) |
+| 09 | [Build an LLM gateway](21-mlops-llmops/09-llm-gateway/) | LiteLLM (2023) |

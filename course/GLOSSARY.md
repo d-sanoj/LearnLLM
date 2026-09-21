@@ -21,11 +21,13 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Agent | A system where the model chooses its next actions in a loop | [11.01](11-agents/01-what-is-an-agent/) |
 | Aggregate | A cluster of objects changed only through one root | [04.07](04-architecture-mvc/07-domain-modeling/) |
 | Algorithm confusion | Tricking a verifier into using the wrong algorithm or key | [16.03](16-auth-oauth-jwt/03-jwt-anatomy/) |
+| Alias | Movable name such as champion pointing to one version | [21.03](21-mlops-llmops/03-model-prompt-registry/) |
 | Ancestral sampling | Running the learned reverse chain step by step with fresh noise | [15.03](15-image-generation/03-tiny-ddpm-train/) |
 | ANN | Approximate nearest-neighbour search: faster, slightly less accurate | [09.03](09-embeddings-vectordb/03-ann-hnsw-faiss/) |
 | API gateway | Single entry point that routes and aggregates calls to services | [17.05](17-microservices/05-gateway-service/) |
 | API-first | Designing and agreeing the API contract before implementation | [17.04](17-microservices/04-api-first-openapi/) |
 | App factory | A function that builds a configured FastAPI app, easing testing | [09.08](09-embeddings-vectordb/08-semantic-search-service/) |
+| Approval gate | Condition that must hold before promotion | [21.03](21-mlops-llmops/03-model-prompt-registry/) |
 | arc42 | Template for architecture documentation | [18.02](18-app-architecture/02-documenting-c4-arc42/) |
 | Architecture style | Recurring high-level structure such as layered or event-driven | [18.03](18-app-architecture/03-architecture-styles/) |
 | Argon2id | Memory-hard password hashing function, RFC 9106 | [16.02](16-auth-oauth-jwt/02-password-hashing/) |
@@ -49,7 +51,9 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Baseline | Previously accepted results used for comparison | [12.05](12-evaluation-observability/05-eval-ci-gating/) |
 | Bearer token | A token whose possession alone grants access | [16.04](16-auth-oauth-jwt/04-oauth2-framework/) |
 | Bi-encoder | Embeds query and document separately; fast, indexable | [10.11](10-rag/11-cross-encoder-rerank/) |
+| Blameless postmortem | Incident review focused on systems and learning, not blame | [20.05](20-delivery-management/05-delivery-metrics-postmortems/) |
 | Block quantisation | Quantising small groups of weights, each with its own scale | [14.06](14-lora-peft/06-quantization-basics/) |
+| Blue/green deployment | Switching all traffic between two complete environments | [21.06](21-mlops-llmops/06-deployment-strategies/) |
 | BM25 | A lexical ranking function based on term frequency and rarity | [10.08](10-rag/08-bm25-sparse/) |
 | Bounded context | Boundary inside which a domain model has one consistent meaning | [17.02](17-microservices/02-bounded-contexts/) |
 | BPE | Byte Pair Encoding: building a vocabulary by merging frequent adjacent pairs | [05.02](05-llm-fundamentals/02-tokenization-bpe/) |
@@ -57,11 +61,13 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Break-even | The volume at which an up-front cost is repaid by savings | [13.01](13-fine-tuning/01-finetune-or-not/) |
 | Broadcasting | NumPy's rule for combining arrays of different shapes | [02.05](02-python-for-ai/05-numpy-vectors/) |
 | Budget guard | A check that blocks calls once a spending limit would be exceeded | [07.07](07-llm-apis/07-token-cost-accounting/) |
+| Budget ledger | Record of spend per tenant used to enforce limits | [21.09](21-mlops-llmops/09-llm-gateway/) |
 | Build context | Files sent to the Docker daemon for a build | [17.16](17-microservices/16-dockerfile-best-practices/) |
 | Bulkhead | Isolated resource pool that limits the blast radius of a slow dependency | [19.10](19-system-design/10-reliability-patterns/) |
 | C2PA | Standard for signed content-provenance metadata | [15.09](15-image-generation/09-image-gen-service/) |
 | C4 model | Context, Containers, Components, Code: zoom levels for diagrams | [18.02](18-app-architecture/02-documenting-c4-arc42/) |
 | Cache-aside | Application loads the cache on a miss and invalidates it on write | [19.04](19-system-design/04-caching-strategies/) |
+| Canary release | Gradually shifting a share of traffic to a new version | [21.06](21-mlops-llmops/06-deployment-strategies/) |
 | CAP | Consistency vs availability during a network partition | [19.11](19-system-design/11-partitioning-consistency/) |
 | Catastrophic forgetting | Losing earlier abilities after training on a new task | [13.07](13-fine-tuning/07-overfitting-forgetting/) |
 | Causal mask | A mask preventing each position from attending to later positions | [05.08](05-llm-fundamentals/08-multihead-masking-positions/) |
@@ -125,6 +131,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Dependency override | Replacing a dependency in tests through app.dependency_overrides | [08.04](08-fastapi/04-fastapi-dependencies/) |
 | Dependency rule | Source-code imports must point only in one direction, toward the core | [04.03](04-architecture-mvc/03-layered-architecture/) |
 | Depends | FastAPI's mechanism for injecting per-request dependencies into handlers | [08.04](08-fastapi/04-fastapi-dependencies/) |
+| Deployment | Kubernetes object managing replicated pods and rolling updates | [21.07](21-mlops-llmops/07-kubernetes-essentials/) |
 | Design document | Written proposal describing requirements, design and trade-offs | [19.12](19-system-design/12-design-enterprise-assistant/) |
 | Discovery document | Provider metadata at /.well-known/openid-configuration | [16.07](16-auth-oauth-jwt/07-oidc-id-tokens/) |
 | Disqualifier | A requirement that rules a style out regardless of score | [18.03](18-app-architecture/03-architecture-styles/) |
@@ -132,14 +139,18 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Distilled model | A model trained to imitate a slower one in fewer steps | [15.07](15-image-generation/07-diffusers-pipelines/) |
 | Distributional hypothesis | Words in similar contexts tend to have similar meanings | [05.03](05-llm-fundamentals/03-embeddings-intro/) |
 | DoRA | Weight-decomposed LoRA: separate magnitude and direction | [14.08](14-lora-peft/08-other-peft-methods/) |
+| DORA metrics | Deployment frequency, lead time, change failure rate, time to restore | [20.05](20-delivery-management/05-delivery-metrics-postmortems/) |
 | Double quantisation | Quantising the quantisation scales themselves | [14.07](14-lora-peft/07-qlora/) |
 | DPO | Direct Preference Optimization: tuning on preference pairs without RL | [05.15](05-llm-fundamentals/15-base-to-assistant/) |
+| Drift | Unintended differences between environments or between code and reality | [21.08](21-mlops-llmops/08-iac-environments/) |
 | Driver | A requirement or constraint that shapes an architecture decision | [17.01](17-microservices/01-monolith-vs-microservices/) |
+| Dynamic axis | Input dimension allowed to vary, such as batch size | [21.04](21-mlops-llmops/04-onnx-export-serve/) |
 | Early stopping | Stopping training when validation loss stops improving | [13.07](13-fine-tuning/07-overfitting-forgetting/) |
 | Embedding | A dense vector representing a token, sentence or item so that similar things are close | [05.03](05-llm-fundamentals/03-embeddings-intro/) |
 | Encoder | A transformer that maps text to contextual vectors (BERT-style) | [13.05](13-fine-tuning/05-finetune-encoder-classifier/) |
 | End-to-end test | Test of a user journey through the deployed system | [17.15](17-microservices/15-testing-integration-e2e/) |
 | Energy distance | A distance between two sample sets used to compare distributions | [15.01](15-image-generation/01-generative-models-map/) |
+| Entanglement | ML debt where changing one input changes everything | [21.01](21-mlops-llmops/01-mlops-lifecycle/) |
 | Entity | A domain object with a persistent identity | [04.07](04-architecture-mvc/07-domain-modeling/) |
 | Error budget | The amount of unreliability an SLO allows | [01.03](01-sdlc-planning/03-nfr-slos/) |
 | ETag | A version identifier for a response, used for conditional requests | [08.01](08-fastapi/01-rest-http-basics/) |
@@ -150,6 +161,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Exactly-once processing | Duplicate deliveries have no additional effect | [17.11](17-microservices/11-idempotency-delivery/) |
 | Exec form | JSON-array CMD/ENTRYPOINT that runs without a shell | [17.16](17-microservices/16-dockerfile-best-practices/) |
 | Expand and contract | Changing schemas in backward-compatible steps across releases | [08.09](08-fastapi/09-alembic-migrations/) |
+| Experiment | Named group of runs | [21.02](21-mlops-llmops/02-mlflow-tracking/) |
 | Exponential backoff | Waiting longer after each failed attempt, e.g. 1 s, 2 s, 4 s | [02.07](02-python-for-ai/07-errors-context-managers/) |
 | Extraction | Pulling structured fields out of unstructured text | [06.06](06-prompt-engineering/06-enterprise-task-prompts/) |
 | Extractive answer | An answer copied from source text rather than generated freely | [10.17](10-rag/17-policy-qa-service/) |
@@ -190,6 +202,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Histogram | Bucketed observations used to estimate percentiles | [12.07](12-evaluation-observability/07-metrics-prometheus/) |
 | Hit rate | Fraction of questions with at least one relevant result in the top k | [10.14](10-rag/14-rag-eval-retrieval/) |
 | HNSW | A layered proximity graph used for fast approximate search | [09.03](09-embeddings-vectordb/03-ann-hnsw-faiss/) |
+| HPA | HorizontalPodAutoscaler: scales replicas on metrics | [21.07](21-mlops-llmops/07-kubernetes-essentials/) |
 | Hugging Face Hub | A public registry of models, datasets and demos | [05.13](05-llm-fundamentals/13-hf-transformers-intro/) |
 | Human in the loop | Requiring a person to approve certain actions | [11.04](11-agents/04-safe-tool-execution/) |
 | Hybrid search | Combining lexical and semantic retrieval | [10.09](10-rag/09-hybrid-rrf/) |
@@ -203,6 +216,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | import-linter | Tool that enforces import rules between Python packages | [18.06](18-app-architecture/06-architecture-evolution/) |
 | In-context learning | A model performing a task from instructions and examples in its prompt | [06.02](06-prompt-engineering/02-few-shot-instructions/) |
 | Indirect prompt injection | Injected instructions arriving in fetched or retrieved content | [06.07](06-prompt-engineering/07-prompt-injection/) |
+| Infrastructure as code | Defining infrastructure in versioned, reviewable files | [21.08](21-mlops-llmops/08-iac-environments/) |
 | Inpainting | Regenerating a masked region of an image | [15.08](15-image-generation/08-adapting-image-models/) |
 | insufficient_scope | RFC 6750 error for a valid token lacking a scope | [16.08](16-auth-oauth-jwt/08-protect-fastapi/) |
 | Interrupt | Pausing a graph run, often for human approval | [11.11](11-agents/11-graph-orchestration/) |
@@ -222,6 +236,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Latent diffusion | Running diffusion in a learned compressed space | [15.06](15-image-generation/06-latent-diffusion-sd/) |
 | Layered architecture | Organising code in layers that only depend on lower layers | [04.03](04-architecture-mvc/03-layered-architecture/) |
 | LayerNorm | Normalising each token's features to zero mean and unit variance, then scaling | [05.09](05-llm-fundamentals/09-transformer-block/) |
+| Lead time for changes | Time from commit to running in production | [20.05](20-delivery-management/05-delivery-metrics-postmortems/) |
 | Least connections | Routing to the backend with the fewest in-flight requests | [19.03](19-system-design/03-scalability-load-balancing/) |
 | Least privilege | Granting only the permissions a task strictly needs | [11.04](11-agents/04-safe-tool-execution/) |
 | Lesson | A folder with `README.md`, code and tests that teaches one concept | [00.01](00-orientation/01-course-map/) |
@@ -229,11 +244,14 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Linter | A tool that finds likely bugs and style problems without running the code | [03.03](03-code-quality/03-linting-formatting-ruff/) |
 | Little's Law | L = λW: items in system equal arrival rate times time in system | [19.02](19-system-design/02-llm-capacity-planning/) |
 | Liveness / readiness | Health questions: is it running / can it take traffic | [17.12](17-microservices/12-config-discovery-12factor/) |
+| LLM gateway | Shared service routing requests to model providers with policies | [21.09](21-mlops-llmops/09-llm-gateway/) |
 | LLM port | Interface the application uses to call any language model provider | [17.07](17-microservices/07-triage-service/) |
 | LLM-as-judge | Using a model with a rubric to grade outputs | [10.15](10-rag/15-rag-eval-generation/) |
+| LLMOps | MLOps applied to LLM applications: prompts, providers, evaluations | [21.01](21-mlops-llmops/01-mlops-lifecycle/) |
 | Load shedding | Rejecting some requests early to protect the rest | [19.10](19-system-design/10-reliability-patterns/) |
 | Loader | Code that turns a file into text plus metadata | [10.02](10-rag/02-document-loading/) |
 | Lock file | A fully resolved list of every direct and transitive dependency | [00.02](00-orientation/02-dev-environment/) |
+| Logical model name | Application-facing alias mapped to concrete deployments | [21.09](21-mlops-llmops/09-llm-gateway/) |
 | Logit | A raw, unnormalised score output by a model before softmax | [05.05](05-llm-fundamentals/05-softmax-crossentropy/) |
 | Long-term memory | Facts stored outside the prompt and retrieved when relevant | [11.06](11-agents/06-agent-memory/) |
 | LoRA | Low-rank adaptation: learning a weight update as a product of thin matrices | [14.02](14-lora-peft/02-lora-from-scratch/) |
@@ -243,6 +261,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Managed fine-tuning | Training a private model variant through a provider's API | [13.10](13-fine-tuning/10-managed-finetuning-formats/) |
 | Manifest | A record of what was indexed, with hashes, for incremental updates | [10.06](10-rag/06-ingestion-pipeline/) |
 | Matrix | Running a job once per combination of values | [17.18](17-microservices/18-ci-cd-github-actions/) |
+| Maturity level | Degree of automation in the ML lifecycle | [21.01](21-mlops-llmops/01-mlops-lifecycle/) |
 | MCP | Model Context Protocol: an open standard connecting AI apps to tools and data | [11.09](11-agents/09-mcp-concepts/) |
 | MCP host | The application that runs MCP clients and talks to the model | [11.09](11-agents/09-mcp-concepts/) |
 | Mean pooling | Averaging token vectors (ignoring padding) into one vector | [09.01](09-embeddings-vectordb/01-sentence-embeddings/) |
@@ -253,6 +272,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Microservice | Independently deployable service owning one business capability and its data | [17.01](17-microservices/01-monolith-vs-microservices/) |
 | Middleware | Code that wraps every request and response | [08.10](08-fastapi/10-errors-middleware/) |
 | Migration | A versioned script that changes a database schema up or down | [08.09](08-fastapi/09-alembic-migrations/) |
+| MLOps | Practices for reliably building, deploying and operating ML systems | [21.01](21-mlops-llmops/01-mlops-lifecycle/) |
 | MMR | Maximal marginal relevance: balances relevance against redundancy | [10.07](10-rag/07-dense-retrieval-mmr/) |
 | Mode collapse | A generator producing only a few kinds of output | [15.01](15-image-generation/01-generative-models-map/) |
 | Model card | Documentation of a model's purpose, data, evaluation and limits | [14.09](14-lora-peft/09-adapter-eval-deploy/) |
@@ -287,6 +307,9 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | OLAP | Online analytical processing: large scans and aggregations | [18.05](18-app-architecture/05-data-architecture/) |
 | OLTP | Online transaction processing: many small consistent reads and writes | [18.05](18-app-architecture/05-data-architecture/) |
 | Online eval | Evaluation on live traffic and feedback | [12.01](12-evaluation-observability/01-why-eval-hard/) |
+| ONNX | Open format for machine learning model graphs | [21.04](21-mlops-llmops/04-onnx-export-serve/) |
+| ONNX Runtime | Inference engine for ONNX models | [21.04](21-mlops-llmops/04-onnx-export-serve/) |
+| OpenAI-compatible API | De facto HTTP interface for chat completions used by many servers | [21.05](21-mlops-llmops/05-serving-llms/) |
 | OpenAPI | A standard, machine-readable description of an HTTP API | [08.02](08-fastapi/02-fastapi-hello/) |
 | operationId | Unique identifier of an API operation in an OpenAPI document | [17.04](17-microservices/04-api-first-openapi/) |
 | Optimiser state | Extra per-parameter values an optimiser keeps (Adam keeps two) | [14.01](14-lora-peft/01-why-peft/) |
@@ -294,6 +317,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | ORM | Object-relational mapper: maps classes to database tables | [08.08](08-fastapi/08-sqlalchemy-persistence/) |
 | Overfitting | Fitting training data so closely that performance on new data gets worse | [05.10](05-llm-fundamentals/10-tiny-gpt-training/) |
 | Overlap | Text shared between neighbouring chunks | [10.04](10-rag/04-chunking-fixed/) |
+| Overlay | Environment-specific changes applied on top of a shared base | [21.08](21-mlops-llmops/08-iac-environments/) |
 | PACELC | CAP plus the latency/consistency trade-off in normal operation | [19.11](19-system-design/11-partitioning-consistency/) |
 | PagedAttention | KV cache stored in fixed-size blocks to avoid fragmentation | [19.08](19-system-design/08-batching-inference/) |
 | Paired comparison | Comparing two systems case by case on the same inputs | [13.08](13-fine-tuning/08-evaluating-finetuned/) |
@@ -320,6 +344,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Port | An interface the application core defines for something it needs | [04.06](04-architecture-mvc/06-ports-adapters-clean/) |
 | Position bias | A judge favouring an answer because of its order | [12.04](12-evaluation-observability/04-llm-as-judge/) |
 | pre-commit | A framework that runs checks on staged files before each Git commit | [03.10](03-code-quality/10-quality-gate-precommit/) |
+| Pre-release | Version with a hyphen suffix that sorts before the release | [20.04](20-delivery-management/04-release-management/) |
 | Precision@k | Fraction of the top k results that are relevant | [10.14](10-rag/14-rag-eval-retrieval/) |
 | Preference data | Prompts with a chosen and a rejected response | [13.09](13-fine-tuning/09-preference-dpo/) |
 | Prefix tuning | Learning per-layer key/value prefixes | [14.08](14-lora-peft/08-other-peft-methods/) |
@@ -354,6 +379,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Rank (r) | The inner dimension of the LoRA matrices | [14.02](14-lora-peft/02-lora-from-scratch/) |
 | RBAC | Role-based access control: permissions granted through roles | [16.01](16-auth-oauth-jwt/01-authn-vs-authz/) |
 | ReAct | Prompting pattern interleaving reasoning, actions and observations | [11.01](11-agents/01-what-is-an-agent/) |
+| Readiness probe | Check deciding whether a pod receives traffic | [21.07](21-mlops-llmops/07-kubernetes-essentials/) |
 | ReBAC | Relationship-based access control | [16.09](16-auth-oauth-jwt/09-authorization-models/) |
 | Recall@k | Fraction of the true top-k neighbours an approximate search returns | [09.02](09-embeddings-vectordb/02-similarity-nearest-neighbors/) |
 | Recency decay | Down-weighting older memories over time | [11.06](11-agents/06-agent-memory/) |
@@ -378,11 +404,14 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | RICE | Reach × Impact × Confidence / Effort prioritisation score | [20.02](20-delivery-management/02-roadmaps-okrs/) |
 | Risk register | A scored list of what might go wrong with owners and mitigations | [01.06](01-sdlc-planning/06-risks-scope-milestones/) |
 | RLHF | Reinforcement learning from human feedback | [05.15](05-llm-fundamentals/15-base-to-assistant/) |
+| Rollback | Returning to the previous known-good version | [21.03](21-mlops-llmops/03-model-prompt-registry/) |
 | RoPE | Rotary Position Embedding: encoding position by rotating query and key vectors | [05.08](05-llm-fundamentals/08-multihead-masking-positions/) |
 | Router | A component that sends a question to the right source or tool | [10.16](10-rag/16-advanced-rag/) |
 | Routing | Choosing which handler serves a given method and path | [04.02](04-architecture-mvc/02-mvc-web-frameworks/) |
 | RRF | Reciprocal Rank Fusion: merging rankings by summing 1/(k + rank) | [10.09](10-rag/09-hybrid-rrf/) |
 | Rubric | Explicit weighted criteria for grading an answer | [12.03](12-evaluation-observability/03-metrics-scorers/) |
+| Run | One execution recorded with params, metrics and artifacts | [21.02](21-mlops-llmops/02-mlflow-tracking/) |
+| Runbook | Step-by-step operational instructions for a known situation | [20.05](20-delivery-management/05-delivery-metrics-postmortems/) |
 | safetensors | A safe, fast file format for tensors | [14.05](14-lora-peft/05-adapter-merge-serve/) |
 | Safety filter | A check that rejects disallowed prompts or outputs | [15.09](15-image-generation/09-image-gen-service/) |
 | Saga | Sequence of local transactions with compensating actions | [17.10](17-microservices/10-data-ownership-sagas/) |
@@ -400,13 +429,16 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Self-consistency | Sampling several answers and taking a majority vote | [06.03](06-prompt-engineering/03-reasoning-prompts/) |
 | Semantic cache | Cache keyed by meaning (embedding similarity) instead of exact text | [19.05](19-system-design/05-semantic-cache/) |
 | Semantic conventions | Standard attribute names for telemetry | [12.06](12-evaluation-observability/06-tracing-otel/) |
+| Semantic Versioning | MAJOR.MINOR.PATCH scheme signalling compatibility | [20.04](20-delivery-management/04-release-management/) |
 | Sentence embedding | A fixed-size vector representing the meaning of a whole text | [09.01](09-embeddings-vectordb/01-sentence-embeddings/) |
+| Service | Stable network endpoint selecting pods by label | [21.07](21-mlops-llmops/07-kubernetes-essentials/) |
 | Service catalog | Inventory of services with owners, dependencies and objectives | [17.03](17-microservices/03-platform-planning/) |
 | Service discovery | Mechanism for locating service instances | [17.12](17-microservices/12-config-discovery-12factor/) |
 | service_healthy | depends_on condition that waits for a dependency's health check | [17.17](17-microservices/17-docker-compose-platform/) |
 | Session | SQLAlchemy's unit of work and transaction scope | [08.08](08-fastapi/08-sqlalchemy-persistence/) |
 | SFT | Supervised fine-tuning on example input/output pairs | [05.15](05-llm-fundamentals/15-base-to-assistant/) |
 | SFTTrainer | TRL's trainer for supervised fine-tuning of language models | [13.06](13-fine-tuning/06-sft-small-llm/) |
+| Shadow traffic | Copying requests to a new version without using its responses | [21.06](21-mlops-llmops/06-deployment-strategies/) |
 | Sharding | Splitting data across nodes by key | [19.11](19-system-design/11-partitioning-consistency/) |
 | Ship rule | A pre-agreed criterion for releasing a model | [13.08](13-fine-tuning/08-evaluating-finetuned/) |
 | Shrinking | Reducing a failing generated input to the smallest example | [03.07](03-code-quality/07-property-based-testing/) |
@@ -425,6 +457,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | State graph | A workflow of nodes and edges operating on shared state | [11.11](11-agents/11-graph-orchestration/) |
 | Static batching | Running a fixed batch until all its sequences finish | [19.08](19-system-design/08-batching-inference/) |
 | stdio transport | Talking to a local server over its standard input and output | [11.10](11-agents/10-mcp-server/) |
+| Sticky routing | Keeping each user on the same version | [21.06](21-mlops-llmops/06-deployment-strategies/) |
 | Stop condition | A rule that ends the agent loop | [11.03](11-agents/03-agent-loop/) |
 | Story point | A relative unit of size for a story, not an hour count | [01.05](01-sdlc-planning/05-estimation/) |
 | StreamingResponse | A response whose body is produced incrementally by a generator | [08.06](08-fastapi/06-streaming-endpoints/) |
