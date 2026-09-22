@@ -16,3 +16,7 @@ SEVERITIES = {"page", "ticket"}
 def load(path: Path) -> dict[str, Any]:
     doc: dict[str, Any] = yaml.safe_load(path.read_text())
     return doc
+
+
+def burn_rate(error_ratio: float, slo_percent: float) -> float:
+    return round(error_ratio / (1 - slo_percent / 100), 2)
