@@ -20,3 +20,8 @@ def load(path: Path) -> dict[str, Any]:
 
 def burn_rate(error_ratio: float, slo_percent: float) -> float:
     return round(error_ratio / (1 - slo_percent / 100), 2)
+
+
+def budget_consumed(rate: float, window_hours: float, period_days: int = 30) -> float:
+    """Share of the period's error budget consumed by burning at `rate` for `window_hours`."""
+    return round(rate * window_hours / (period_days * 24), 4)
