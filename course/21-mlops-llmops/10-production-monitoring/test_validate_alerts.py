@@ -38,3 +38,10 @@ def test_burn_rate_math() -> None:
     assert burn_rate(0.0144, 99.9) == 14.4
     assert budget_consumed(14.4, 1) == 0.02
     assert budget_consumed(6, 6) == pytest.approx(0.05)
+
+
+def test_instrumentation_export() -> None:
+    text = instrumented_metrics([200, 200, 500], [0.3, 1.5, 3.0])
+    assert 'triage_requests_total{status="200"} 2.0' in text
+    assert 'triage_ttft_seconds_bucket{le="2.0"} 2.0' in text
+    assert "triage_ttft_seconds_count 3.0" in text
