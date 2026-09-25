@@ -12,3 +12,23 @@ def test_real_rules_valid() -> None:
     assert validate(DOC) == []
     names = [r["alert"] for g in DOC["groups"] for r in g["rules"]]
     assert "TriageErrorBudgetFastBurn" in names and len(names) == 5
+
+
+def test_broken_rules() -> None:
+    bad = copy.deepcopy(DOC)
+    r = bad["groups"][0]["rules"][0]
+    r["for"] = "two minutes"
+    r["labels"]["severity"] = "critical"
+    r["annotations"]["runbook_url"] = ""
+    r["expr"] = r["expr"].replace("[5m]", "[1h]").replace("0.001", "0.01")
+    bad["groups"][1]["rules"].append(copy.deepcopy(bad["groups"][1]["rules"][0]))
+    errors = "\n".join(validate(bad))
+    for expected in (
+        "duration",
+        "severity",
+        "runbook_url",
+        "long and a short window",
+        "SLO budget 0.001",
+        "duplicate",
+    ):
+        assert expected in errors
