@@ -32,3 +32,9 @@ def test_broken_rules() -> None:
         "duplicate",
     ):
         assert expected in errors
+
+
+def test_burn_rate_math() -> None:
+    assert burn_rate(0.0144, 99.9) == 14.4
+    assert budget_consumed(14.4, 1) == 0.02
+    assert budget_consumed(6, 6) == pytest.approx(0.05)
