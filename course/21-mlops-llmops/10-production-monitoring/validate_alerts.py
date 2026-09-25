@@ -60,3 +60,19 @@ def validate(doc: dict[str, Any]) -> list[str]:
                 if factors != {budget}:
                     errors.append(f"{name}: thresholds must use the SLO budget {budget}")
     return errors
+
+
+def instrumented_metrics(statuses: list[int], latencies: list[float]) -> str:
+    registry = CollectorRegistry()
+    requests = Counter("triage_requests", "Triage requests", ["status"], registry=registry)
+    ttft = Histogram(
+        "triage_ttft_seconds",
+        "Time to first token",
+        buckets=(0.25, 0.5, 1, 2, 4),
+        registry=registry,
+    )
+    for s in statuses:
+        requests.labels(status=str(s)).inc()
+    for v in latencies:
+        ttft.observe(v)
+    return generate_latest(registry).decode()
