@@ -11,3 +11,9 @@ Module 21 · Deployment, MLOps & LLMOps · lesson 10 of 10
 **SLO burn-rate alerts** (from the Google SRE workbook): instead of alerting when the error rate crosses a fixed line, alert when the **error budget is being consumed too fast**. With a 99.9 % SLO (0.1 % budget), a burn rate of 14.4 sustained for 1 hour consumes 2 % of a 30-day budget; pairing a long window (1 h) with a short window (5 min) makes alerts both significant and quick to reset.
 
 LLM-specific signals to monitor and alert on:
+
+- Provider error and rate-limit share, fallback activation rate.
+- Latency: time to first token and total, per model.
+- **Cost per hour** against budget.
+- **Quality proxies:** share of responses failing schema validation, refusal rate, thumbs-down rate, groundedness on a live sample scored offline.
+- Safety: guardrail block rate spikes (could be an attack, or a broken guardrail).
