@@ -17,3 +17,7 @@ LLM-specific signals to monitor and alert on:
 - **Cost per hour** against budget.
 - **Quality proxies:** share of responses failing schema validation, refusal rate, thumbs-down rate, groundedness on a live sample scored offline.
 - Safety: guardrail block rate spikes (could be an attack, or a broken guardrail).
+
+**Dashboards as code** keep panels in the repository next to the alerts. Every alert should link a **runbook** (module 20) with the first steps.
+
+`alerts.yaml` is a Prometheus rules file for the triage service. Services expose metrics with `prometheus-client` (counters, histograms).
