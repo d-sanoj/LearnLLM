@@ -21,3 +21,7 @@ LLM-specific signals to monitor and alert on:
 **Dashboards as code** keep panels in the repository next to the alerts. Every alert should link a **runbook** (module 20) with the first steps.
 
 `alerts.yaml` is a Prometheus rules file for the triage service. Services expose metrics with `prometheus-client` (counters, histograms).
+
+## Code
+
+`validate_alerts.py` validates the rules file offline (required fields, durations, severity labels, runbook links, burn-rate pairs with matching SLO) and computes burn rates and budget consumption. It also shows instrumentation with `prometheus-client`: a request counter and latency histogram exported in the text format Prometheus scrapes. Tests check the real rules, broken rules, the burn-rate arithmetic and the exported metrics.
