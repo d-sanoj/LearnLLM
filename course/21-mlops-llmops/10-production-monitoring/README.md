@@ -25,3 +25,8 @@ LLM-specific signals to monitor and alert on:
 ## Code
 
 `validate_alerts.py` validates the rules file offline (required fields, durations, severity labels, runbook links, burn-rate pairs with matching SLO) and computes burn rates and budget consumption. It also shows instrumentation with `prometheus-client`: a request counter and latency histogram exported in the text format Prometheus scrapes. Tests check the real rules, broken rules, the burn-rate arithmetic and the exported metrics.
+
+## Exercises
+
+1. Add an alert for cost per hour above 150 % of the daily budget's hourly share.
+2. Write a Grafana dashboard JSON with panels for TTFT p95, fallback rate and cost per hour.
