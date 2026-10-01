@@ -30,3 +30,13 @@ LLM-specific signals to monitor and alert on:
 
 1. Add an alert for cost per hour above 150 % of the daily budget's hourly share.
 2. Write a Grafana dashboard JSON with panels for TTFT p95, fallback rate and cost per hour.
+
+## Run it
+
+```bash
+cd course/21-mlops-llmops
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -r requirements.txt   # once per module
+cd 10-production-monitoring
+pytest -q
+```
