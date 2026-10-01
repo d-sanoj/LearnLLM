@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **212 of 243 lessons**.
+Progress: **213 of 243 lessons**.
 
 ## Modules
 
@@ -29,7 +29,7 @@ Progress: **212 of 243 lessons**.
 | 18 | [Architecture Design for an App Service](18-app-architecture/) | 6 / 6 |
 | 19 | [System Design for AI Services](19-system-design/) | 12 / 12 |
 | 20 | [Delivery & Project Management](20-delivery-management/) | 5 / 5 |
-| 21 | [Deployment, MLOps & LLMOps](21-mlops-llmops/) | 9 / 10 |
+| 21 | [Deployment, MLOps & LLMOps](21-mlops-llmops/) | 10 / 10 |
 | 22 | Security & Responsible AI | 0 / 8 |
 | 23 | Capstone: AI Support Platform | 0 / 22 |
 
@@ -398,3 +398,4 @@ Packaging, serving, releasing and monitoring models and prompts.
 | 07 | [Kubernetes essentials](21-mlops-llmops/07-kubernetes-essentials/) | Kubernetes (Jun 2014) |
 | 08 | [Environments, IaC and secrets](21-mlops-llmops/08-iac-environments/) | Terraform (2014), Kustomize (2018) |
 | 09 | [Build an LLM gateway](21-mlops-llmops/09-llm-gateway/) | LiteLLM (2023) |
+| 10 | [Production monitoring and alerts](21-mlops-llmops/10-production-monitoring/) | Prometheus alerting (2015) |

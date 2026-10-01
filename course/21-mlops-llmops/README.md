@@ -26,3 +26,4 @@ pytest -q
 | 07 | [Kubernetes essentials](07-kubernetes-essentials/) | Kubernetes (Jun 2014) |
 | 08 | [Environments, IaC and secrets](08-iac-environments/) | Terraform (2014), Kustomize (2018) |
 | 09 | [Build an LLM gateway](09-llm-gateway/) | LiteLLM (2023) |
+| 10 | [Production monitoring and alerts](10-production-monitoring/) | Prometheus alerting (2015) |

@@ -20,6 +20,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | ADR | Architecture Decision Record: a short document capturing one decision and its context | [01.04](01-sdlc-planning/04-design-docs-adrs/) |
 | Agent | A system where the model chooses its next actions in a loop | [11.01](11-agents/01-what-is-an-agent/) |
 | Aggregate | A cluster of objects changed only through one root | [04.07](04-architecture-mvc/07-domain-modeling/) |
+| Alert rule | Condition evaluated over metrics that fires a notification | [21.10](21-mlops-llmops/10-production-monitoring/) |
 | Algorithm confusion | Tricking a verifier into using the wrong algorithm or key | [16.03](16-auth-oauth-jwt/03-jwt-anatomy/) |
 | Alias | Movable name such as champion pointing to one version | [21.03](21-mlops-llmops/03-model-prompt-registry/) |
 | Ancestral sampling | Running the learned reverse chain step by step with fresh noise | [15.03](15-image-generation/03-tiny-ddpm-train/) |
@@ -64,6 +65,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Budget ledger | Record of spend per tenant used to enforce limits | [21.09](21-mlops-llmops/09-llm-gateway/) |
 | Build context | Files sent to the Docker daemon for a build | [17.16](17-microservices/16-dockerfile-best-practices/) |
 | Bulkhead | Isolated resource pool that limits the blast radius of a slow dependency | [19.10](19-system-design/10-reliability-patterns/) |
+| Burn rate | Speed at which an SLO error budget is being consumed | [21.10](21-mlops-llmops/10-production-monitoring/) |
 | C2PA | Standard for signed content-provenance metadata | [15.09](15-image-generation/09-image-gen-service/) |
 | C4 model | Context, Containers, Components, Code: zoom levels for diagrams | [18.02](18-app-architecture/02-documenting-c4-arc42/) |
 | Cache-aside | Application loads the cache on a miss and invalidates it on write | [19.04](19-system-design/04-caching-strategies/) |
@@ -358,6 +360,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Prompt registry | A store that loads prompts by name and version | [06.05](06-prompt-engineering/05-prompt-templates/) |
 | Prompt tuning | Learning soft prompt embeddings prepended to the input | [14.08](14-lora-peft/08-other-peft-methods/) |
 | Prompt-completion format | Training rows split into an input prompt and a target completion | [13.06](13-fine-tuning/06-sft-small-llm/) |
+| PromQL | Prometheus query language | [21.10](21-mlops-llmops/10-production-monitoring/) |
 | Property-based test | A test asserting a rule over many generated inputs | [03.07](03-code-quality/07-property-based-testing/) |
 | Property-based testing | Generating many inputs from a specification to test properties | [17.14](17-microservices/14-testing-contracts/) |
 | Protocol | A structural interface: any class with matching methods satisfies it | [02.02](02-python-for-ai/02-typing-protocols/) |
@@ -412,6 +415,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Rubric | Explicit weighted criteria for grading an answer | [12.03](12-evaluation-observability/03-metrics-scorers/) |
 | Run | One execution recorded with params, metrics and artifacts | [21.02](21-mlops-llmops/02-mlflow-tracking/) |
 | Runbook | Step-by-step operational instructions for a known situation | [20.05](20-delivery-management/05-delivery-metrics-postmortems/) |
+| Runbook link | URL in an alert pointing to response steps | [21.10](21-mlops-llmops/10-production-monitoring/) |
 | safetensors | A safe, fast file format for tensors | [14.05](14-lora-peft/05-adapter-merge-serve/) |
 | Safety filter | A check that rejects disallowed prompts or outputs | [15.09](15-image-generation/09-image-gen-service/) |
 | Saga | Sequence of local transactions with compensating actions | [17.10](17-microservices/10-data-ownership-sagas/) |
