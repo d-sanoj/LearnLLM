@@ -126,6 +126,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | DDIM | Denoising diffusion implicit models: a fast, optionally deterministic sampler | [15.04](15-image-generation/04-ddim-sampling/) |
 | Dead-letter queue | Holding area for messages that repeatedly fail | [19.07](19-system-design/07-queues-workers/) |
 | Default deny | Refuse unless a rule explicitly allows | [16.09](16-auth-oauth-jwt/09-authorization-models/) |
+| Defence in depth | Several independent security layers so one failure is not fatal | [22.02](22-security-responsible-ai/02-injection-defence-in-depth/) |
 | Definition of Done | Shared criteria an increment must meet | [20.01](20-delivery-management/01-agile-scrum-kanban/) |
 | Denoiser | A network predicting the noise added to an input | [15.03](15-image-generation/03-tiny-ddpm-train/) |
 | Deny overrides | An explicit deny wins over any allow | [16.09](16-auth-oauth-jwt/09-authorization-models/) |
@@ -162,6 +163,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Exact k-NN | Finding the k closest vectors by comparing against all of them | [09.02](09-embeddings-vectordb/02-similarity-nearest-neighbors/) |
 | Exactly-once processing | Duplicate deliveries have no additional effect | [17.11](17-microservices/11-idempotency-delivery/) |
 | Exec form | JSON-array CMD/ENTRYPOINT that runs without a shell | [17.16](17-microservices/16-dockerfile-best-practices/) |
+| Exfiltration | Smuggling data out, e.g. through a URL the client fetches | [22.02](22-security-responsible-ai/02-injection-defence-in-depth/) |
 | Expand and contract | Changing schemas in backward-compatible steps across releases | [08.09](08-fastapi/09-alembic-migrations/) |
 | Experiment | Named group of runs | [21.02](21-mlops-llmops/02-mlflow-tracking/) |
 | Exponential backoff | Waiting longer after each failed attempt, e.g. 1 s, 2 s, 4 s | [02.07](02-python-for-ai/07-errors-context-managers/) |
@@ -170,6 +172,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Faithfulness | Share of answer claims supported by the retrieved context | [10.15](10-rag/15-rag-eval-generation/) |
 | Fallback | Safe default used when the model cannot produce a valid answer | [17.07](17-microservices/07-triage-service/) |
 | Fallback chain | Ordered alternatives tried when the primary fails | [19.10](19-system-design/10-reliability-patterns/) |
+| False-positive rate | Share of benign inputs wrongly blocked | [22.02](22-security-responsible-ai/02-injection-defence-in-depth/) |
 | FastMCP | The Python MCP SDK's decorator-based server API | [11.10](11-agents/10-mcp-server/) |
 | Feature flag | Runtime switch that hides incomplete features | [20.03](20-delivery-management/03-branching-code-review/) |
 | Few-shot prompting | Including solved examples in the prompt to show the task | [06.02](06-prompt-engineering/02-few-shot-instructions/) |
@@ -320,6 +323,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Overfitting | Fitting training data so closely that performance on new data gets worse | [05.10](05-llm-fundamentals/10-tiny-gpt-training/) |
 | Overlap | Text shared between neighbouring chunks | [10.04](10-rag/04-chunking-fixed/) |
 | Overlay | Environment-specific changes applied on top of a shared base | [21.08](21-mlops-llmops/08-iac-environments/) |
+| OWASP LLM Top 10 | OWASP's list of the main security risks for LLM applications | [22.01](22-security-responsible-ai/01-threat-modeling/) |
 | PACELC | CAP plus the latency/consistency trade-off in normal operation | [19.11](19-system-design/11-partitioning-consistency/) |
 | PagedAttention | KV cache stored in fixed-size blocks to avoid fragmentation | [19.08](19-system-design/08-batching-inference/) |
 | Paired comparison | Comparing two systems case by case on the same inputs | [13.08](13-fine-tuning/08-evaluating-finetuned/) |
@@ -479,6 +483,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Term saturation | Diminishing returns from repeated occurrences of a term | [10.08](10-rag/08-bm25-sparse/) |
 | Test double | A stand-in for a real dependency in a test (stub, spy, mock, fake) | [03.06](03-code-quality/06-test-design-coverage/) |
 | Test pyramid | Guideline to have many unit tests and few end-to-end tests | [17.13](17-microservices/13-testing-unit-component/) |
+| Threat model | Structured analysis of what can go wrong in a system and the responses | [22.01](22-security-responsible-ai/01-threat-modeling/) |
 | Time embedding | A vector encoding the diffusion step for the network | [15.03](15-image-generation/03-tiny-ddpm-train/) |
 | Token | The unit a model reads: usually a word piece, mapped to an integer | [05.02](05-llm-fundamentals/02-tokenization-bpe/) |
 | Token bucket | Limiter allowing bursts up to a capacity with a steady refill rate | [19.06](19-system-design/06-rate-limiting/) |
@@ -493,6 +498,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Training tokens | Tokens processed per epoch; the unit of fine-tuning cost | [13.10](13-fine-tuning/10-managed-finetuning-formats/) |
 | Transactional outbox | Writing events in the same transaction as the data change | [17.10](17-microservices/10-data-ownership-sagas/) |
 | Trunk-based development | Integrating small changes into main continuously | [20.03](20-delivery-management/03-branching-code-review/) |
+| Trust boundary | Point where data moves between components with different trust levels | [22.01](22-security-responsible-ai/01-threat-modeling/) |
 | TTFT | Time to first token: delay before the first piece of a streamed answer | [07.03](07-llm-apis/03-streaming-sse/) |
 | Twelve-Factor App | A 2011 methodology for building portable, deployable services | [03.02](03-code-quality/02-enterprise-folder-structure/) |
 | Twelve-Factor config | Keeping per-deployment settings in environment variables | [03.08](03-code-quality/08-configuration-management/) |

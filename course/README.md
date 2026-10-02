@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **213 of 243 lessons**.
+Progress: **215 of 243 lessons**.
 
 ## Modules
 
@@ -30,7 +30,7 @@ Progress: **213 of 243 lessons**.
 | 19 | [System Design for AI Services](19-system-design/) | 12 / 12 |
 | 20 | [Delivery & Project Management](20-delivery-management/) | 5 / 5 |
 | 21 | [Deployment, MLOps & LLMOps](21-mlops-llmops/) | 10 / 10 |
-| 22 | Security & Responsible AI | 0 / 8 |
+| 22 | [Security & Responsible AI](22-security-responsible-ai/) | 2 / 8 |
 | 23 | Capstone: AI Support Platform | 0 / 22 |
 
 ## 00 · Orientation & Dev Environment
@@ -399,3 +399,12 @@ Packaging, serving, releasing and monitoring models and prompts.
 | 08 | [Environments, IaC and secrets](21-mlops-llmops/08-iac-environments/) | Terraform (2014), Kustomize (2018) |
 | 09 | [Build an LLM gateway](21-mlops-llmops/09-llm-gateway/) | LiteLLM (2023) |
 | 10 | [Production monitoring and alerts](21-mlops-llmops/10-production-monitoring/) | Prometheus alerting (2015) |
+
+## 22 · Security & Responsible AI
+
+Threat modelling, abuse defences and responsible AI practice.
+
+| # | Lesson | Existed since |
+|---|---|---|
+| 01 | [Threat modelling AI applications](22-security-responsible-ai/01-threat-modeling/) | STRIDE (1999), OWASP LLM Top 10 v1.0 (Aug 2023), 2025 edition (Nov 18 2024) |
+| 02 | [Prompt injection: defence in depth](22-security-responsible-ai/02-injection-defence-in-depth/) | Indirect prompt injection (Feb 2023) |

@@ -1,0 +1,8 @@
+bandit
+fastapi
+httpx
+numpy
+pip-audit
+presidio-analyzer
+pydantic
+pytest
