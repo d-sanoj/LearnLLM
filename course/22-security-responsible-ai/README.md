@@ -23,3 +23,5 @@ pytest -q
 | 04 | [Secrets and supply chain](04-secrets-supply-chain/) | pip-audit (Sep 2021), CycloneDX (2017) |
 | 05 | [Output safety and guardrails](05-output-safety-guardrails/) | Moderation APIs (2022-23) |
 | 06 | [Bias and hallucination evaluation](06-bias-hallucination/) | Gender Shades (Feb 2018), TruthfulQA (Sep 2021) |
+| 07 | [Responsible AI documentation](07-responsible-ai-docs/) | Model Cards (Oct 2018), Datasheets (Mar 2018), NIST AI RMF 1.0 (Jan 2023), EU AI Act in force (Aug 1 2024) |
+| 08 | [Red teaming and security testing](08-red-teaming/) | MITRE ATLAS (2021) |

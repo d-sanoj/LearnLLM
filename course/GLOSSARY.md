@@ -124,6 +124,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Data minimisation | Collecting and processing only the data needed for a purpose | [22.03](22-security-responsible-ai/03-pii-privacy/) |
 | Database per service | Each service exclusively owns its data store | [17.06](17-microservices/06-ticket-service/) |
 | Dataclass | A class whose boilerplate methods are generated from annotated fields | [02.01](02-python-for-ai/01-modern-python/) |
+| Datasheet | Document describing a dataset's origin, composition and intended uses | [22.07](22-security-responsible-ai/07-responsible-ai-docs/) |
 | DDIM | Denoising diffusion implicit models: a fast, optionally deterministic sampler | [15.04](15-image-generation/04-ddim-sampling/) |
 | Dead-letter queue | Holding area for messages that repeatedly fail | [19.07](19-system-design/07-queues-workers/) |
 | Default deny | Refuse unless a rule explicitly allows | [16.09](16-auth-oauth-jwt/09-authorization-models/) |
@@ -161,6 +162,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Equal opportunity | Equal true-positive rates across groups | [22.06](22-security-responsible-ai/06-bias-hallucination/) |
 | Error budget | The amount of unreliability an SLO allows | [01.03](01-sdlc-planning/03-nfr-slos/) |
 | ETag | A version identifier for a response, used for conditional requests | [08.01](08-fastapi/01-rest-http-basics/) |
+| EU AI Act | EU regulation on AI systems, in force since 1 August 2024 | [22.07](22-security-responsible-ai/07-responsible-ai-docs/) |
 | Eval harness | Code that runs a system over test cases and scores the results | [12.02](12-evaluation-observability/02-golden-datasets-harness/) |
 | Evaluator-optimiser | A generate-evaluate feedback loop between two calls | [11.08](11-agents/08-workflow-patterns/) |
 | Event storming | Workshop technique built around domain events | [17.02](17-microservices/02-bounded-contexts/) |
@@ -180,6 +182,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | FastMCP | The Python MCP SDK's decorator-based server API | [11.10](11-agents/10-mcp-server/) |
 | Feature flag | Runtime switch that hides incomplete features | [20.03](20-delivery-management/03-branching-code-review/) |
 | Few-shot prompting | Including solved examples in the prompt to show the task | [06.02](06-prompt-engineering/02-few-shot-instructions/) |
+| Finding | Documented weakness with severity, reproduction and owner | [22.08](22-security-responsible-ai/08-red-teaming/) |
 | Fine-tuning | Further training a pre-trained model on task-specific data | [13.01](13-fine-tuning/01-finetune-or-not/) |
 | finish_reason | Why the model stopped: end of answer, length limit, tool call, filter | [07.01](07-llm-apis/01-api-anatomy/) |
 | Fitness function | Automated check that an architectural characteristic holds | [18.06](18-app-architecture/06-architecture-evolution/) |
@@ -282,6 +285,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Microservice | Independently deployable service owning one business capability and its data | [17.01](17-microservices/01-monolith-vs-microservices/) |
 | Middleware | Code that wraps every request and response | [08.10](08-fastapi/10-errors-middleware/) |
 | Migration | A versioned script that changes a database schema up or down | [08.09](08-fastapi/09-alembic-migrations/) |
+| MITRE ATLAS | Knowledge base of adversary tactics and techniques against AI systems | [22.08](22-security-responsible-ai/08-red-teaming/) |
 | MLOps | Practices for reliably building, deploying and operating ML systems | [21.01](21-mlops-llmops/01-mlops-lifecycle/) |
 | MMR | Maximal marginal relevance: balances relevance against redundancy | [10.07](10-rag/07-dense-retrieval-mmr/) |
 | Mode collapse | A generator producing only a few kinds of output | [15.01](15-image-generation/01-generative-models-map/) |
@@ -305,6 +309,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Negative prompt | A condition to steer away from | [15.05](15-image-generation/05-classifier-free-guidance/) |
 | NF4 | 4-bit NormalFloat: levels at normal-distribution quantiles | [14.07](14-lora-peft/07-qlora/) |
 | NFKC | A Unicode normalisation form that folds compatibility characters | [10.03](10-rag/03-cleaning-metadata/) |
+| NIST AI RMF | US framework for managing AI risks: Govern, Map, Measure, Manage | [22.07](22-security-responsible-ai/07-responsible-ai-docs/) |
 | Noise schedule | The sequence of noise levels β_t over diffusion steps | [15.02](15-image-generation/02-diffusion-intuition/) |
 | Nonce | Client-chosen value echoed in the ID token to prevent replay | [16.07](16-auth-oauth-jwt/07-oidc-id-tokens/) |
 | Normalisation | Canonicalising text before comparison | [12.03](12-evaluation-observability/03-metrics-scorers/) |
@@ -402,11 +407,13 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Recall@k | Fraction of the true top-k neighbours an approximate search returns | [09.02](09-embeddings-vectordb/02-similarity-nearest-neighbors/) |
 | Recency decay | Down-weighting older memories over time | [11.06](11-agents/06-agent-memory/) |
 | Recursive splitter | Splits with progressively finer separators until pieces fit | [10.05](10-rag/05-chunking-structure/) |
+| Red teaming | Adversarial testing that simulates real attackers | [22.08](22-security-responsible-ai/08-red-teaming/) |
 | Reference model | A frozen copy the policy is regularised against | [13.09](13-fine-tuning/09-preference-dpo/) |
 | Reflection | A critique-and-revise step on the model's own output | [11.07](11-agents/07-reflection-guardrails/) |
 | Refresh token rotation | Issuing a new refresh token on each use and invalidating the old one | [16.06](16-auth-oauth-jwt/06-mini-auth-server/) |
 | Refusal | A model declining to answer, reported separately from content | [07.05](07-llm-apis/05-structured-outputs-api/) |
 | Regression gate | A check that blocks a change if quality gets worse | [06.08](06-prompt-engineering/08-prompt-regression-tests/) |
+| Regression test | Test that keeps a fixed problem from returning | [22.08](22-security-responsible-ai/08-red-teaming/) |
 | Rehash on login | Upgrading a stored hash after a successful verification | [16.02](16-auth-oauth-jwt/02-password-hashing/) |
 | Repair loop | Sending validation errors back to the model to fix its output | [06.04](06-prompt-engineering/04-structured-prompting/) |
 | Repair retry | Re-asking the model after an invalid structured response | [17.07](17-microservices/07-triage-service/) |
