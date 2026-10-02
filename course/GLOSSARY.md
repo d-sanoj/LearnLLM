@@ -121,6 +121,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Cycle time | Time from starting work on an item to finishing it | [20.01](20-delivery-management/01-agile-scrum-kanban/) |
 | Data drift | A change in the input distribution over time | [12.08](12-evaluation-observability/08-online-feedback-drift/) |
 | Data leakage | Evaluation data appearing in training data | [13.02](13-fine-tuning/02-sft-dataset-design/) |
+| Data minimisation | Collecting and processing only the data needed for a purpose | [22.03](22-security-responsible-ai/03-pii-privacy/) |
 | Database per service | Each service exclusively owns its data store | [17.06](17-microservices/06-ticket-service/) |
 | Dataclass | A class whose boilerplate methods are generated from annotated fields | [02.01](02-python-for-ai/01-modern-python/) |
 | DDIM | Denoising diffusion implicit models: a fast, optionally deterministic sampler | [15.04](15-image-generation/04-ddim-sampling/) |
@@ -128,6 +129,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Default deny | Refuse unless a rule explicitly allows | [16.09](16-auth-oauth-jwt/09-authorization-models/) |
 | Defence in depth | Several independent security layers so one failure is not fatal | [22.02](22-security-responsible-ai/02-injection-defence-in-depth/) |
 | Definition of Done | Shared criteria an increment must meet | [20.01](20-delivery-management/01-agile-scrum-kanban/) |
+| Demographic parity | Equal positive-decision rates across groups | [22.06](22-security-responsible-ai/06-bias-hallucination/) |
 | Denoiser | A network predicting the noise added to an input | [15.03](15-image-generation/03-tiny-ddpm-train/) |
 | Deny overrides | An explicit deny wins over any allow | [16.09](16-auth-oauth-jwt/09-authorization-models/) |
 | Dependency injection | Giving a class its collaborators instead of letting it create them | [04.05](04-architecture-mvc/05-dependency-injection/) |
@@ -137,6 +139,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Deployment | Kubernetes object managing replicated pods and rolling updates | [21.07](21-mlops-llmops/07-kubernetes-essentials/) |
 | Design document | Written proposal describing requirements, design and trade-offs | [19.12](19-system-design/12-design-enterprise-assistant/) |
 | Discovery document | Provider metadata at /.well-known/openid-configuration | [16.07](16-auth-oauth-jwt/07-oidc-id-tokens/) |
+| Disparate impact ratio | Lowest group selection rate divided by the highest | [22.06](22-security-responsible-ai/06-bias-hallucination/) |
 | Disqualifier | A requirement that rules a style out regardless of score | [18.03](18-app-architecture/03-architecture-styles/) |
 | Distillation | Training a smaller model to imitate a larger one | [13.01](13-fine-tuning/01-finetune-or-not/) |
 | Distilled model | A model trained to imitate a slower one in fewer steps | [15.07](15-image-generation/07-diffusers-pipelines/) |
@@ -155,6 +158,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Energy distance | A distance between two sample sets used to compare distributions | [15.01](15-image-generation/01-generative-models-map/) |
 | Entanglement | ML debt where changing one input changes everything | [21.01](21-mlops-llmops/01-mlops-lifecycle/) |
 | Entity | A domain object with a persistent identity | [04.07](04-architecture-mvc/07-domain-modeling/) |
+| Equal opportunity | Equal true-positive rates across groups | [22.06](22-security-responsible-ai/06-bias-hallucination/) |
 | Error budget | The amount of unreliability an SLO allows | [01.03](01-sdlc-planning/03-nfr-slos/) |
 | ETag | A version identifier for a response, used for conditional requests | [08.01](08-fastapi/01-rest-http-basics/) |
 | Eval harness | Code that runs a system over test cases and scores the results | [12.02](12-evaluation-observability/02-golden-datasets-harness/) |
@@ -194,6 +198,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Grant | A method for a client to obtain an access token | [16.04](16-auth-oauth-jwt/04-oauth2-framework/) |
 | GraphQL | Query language letting clients select the fields they need | [18.04](18-app-architecture/04-integration-styles/) |
 | GraphRAG | RAG over an extracted knowledge graph and community summaries | [10.16](10-rag/16-advanced-rag/) |
+| Groundedness | Degree to which claims are supported by provided sources | [22.06](22-security-responsible-ai/06-bias-hallucination/) |
 | Grounding | Constraining answers to provided evidence | [10.12](10-rag/12-prompt-assembly-citations/) |
 | Grouped split | Splitting by a group key so related examples stay together | [13.02](13-fine-tuning/02-sft-dataset-design/) |
 | gRPC | RPC framework using Protocol Buffers over HTTP/2 | [18.04](18-app-architecture/04-integration-styles/) |
@@ -282,6 +287,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Mode collapse | A generator producing only a few kinds of output | [15.01](15-image-generation/01-generative-models-map/) |
 | Model card | Documentation of a model's purpose, data, evaluation and limits | [14.09](14-lora-peft/09-adapter-eval-deploy/) |
 | Model registry | A catalogue of model artefacts with versions and metadata | [14.09](14-lora-peft/09-adapter-eval-deploy/) |
+| Moderation | Classification of content into harm categories | [22.05](22-security-responsible-ai/05-output-safety-guardrails/) |
 | Modular monolith | Single deployable with enforced internal module boundaries | [17.01](17-microservices/01-monolith-vs-microservices/) |
 | Module | A group of lessons that share one pinned `requirements.txt` | [00.01](00-orientation/01-course-map/) |
 | Monte Carlo | Estimating outcomes by random sampling many simulated runs | [01.05](01-sdlc-planning/05-estimation/) |
@@ -320,6 +326,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Optimiser state | Extra per-parameter values an optimiser keeps (Adam keeps two) | [14.01](14-lora-peft/01-why-peft/) |
 | Orchestrator-workers | A coordinator delegating dynamically created sub-tasks | [11.08](11-agents/08-workflow-patterns/) |
 | ORM | Object-relational mapper: maps classes to database tables | [08.08](08-fastapi/08-sqlalchemy-persistence/) |
+| Over-blocking | Refusing acceptable content | [22.05](22-security-responsible-ai/05-output-safety-guardrails/) |
 | Overfitting | Fitting training data so closely that performance on new data gets worse | [05.10](05-llm-fundamentals/10-tiny-gpt-training/) |
 | Overlap | Text shared between neighbouring chunks | [10.04](10-rag/04-chunking-fixed/) |
 | Overlay | Environment-specific changes applied on top of a shared base | [21.08](21-mlops-llmops/08-iac-environments/) |
@@ -341,11 +348,14 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Permission-aware retrieval | Retrieval that only returns documents the user may read | [19.12](19-system-design/12-design-enterprise-assistant/) |
 | Perplexity | exp(average negative log-likelihood per token); lower is better | [05.01](05-llm-fundamentals/01-language-models-ngram/) |
 | pgvector | A PostgreSQL extension that adds vector columns and indexes | [09.05](09-embeddings-vectordb/05-qdrant-pgvector/) |
+| PII | Personally identifiable information | [22.03](22-security-responsible-ai/03-pii-privacy/) |
 | Pin | An exact dependency version (`name==1.2.3`) so results are reproducible | [00.02](00-orientation/02-dev-environment/) |
 | Pinned case | A must-pass test case, often a former production bug | [12.05](12-evaluation-observability/05-eval-ci-gating/) |
+| pip-audit | Tool checking Python dependencies for known vulnerabilities | [22.04](22-security-responsible-ai/04-secrets-supply-chain/) |
 | Pipeline | A diffusers object bundling all components for generation | [15.07](15-image-generation/07-diffusers-pipelines/) |
 | PKCE | Proof Key for Code Exchange, RFC 7636 | [16.05](16-auth-oauth-jwt/05-auth-code-pkce/) |
 | Plan-and-execute | Generating a full plan first, then executing it step by step | [11.05](11-agents/05-planning-decomposition/) |
+| Policy test set | Labelled outputs used to test guardrails | [22.05](22-security-responsible-ai/05-output-safety-guardrails/) |
 | Polyglot persistence | Using different data stores for different needs | [18.05](18-app-architecture/05-data-architecture/) |
 | Port | An interface the application core defines for something it needs | [04.06](04-architecture-mvc/06-ports-adapters-clean/) |
 | Position bias | A judge favouring an answer because of its order | [12.04](12-evaluation-observability/04-llm-as-judge/) |
@@ -370,6 +380,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Protocol | A structural interface: any class with matching methods satisfies it | [02.02](02-python-for-ai/02-typing-protocols/) |
 | Provider abstraction | One internal interface hiding differences between model vendors | [07.08](07-llm-apis/08-provider-abstraction/) |
 | Provider state | Setup that puts the provider in the state an interaction needs | [17.14](17-microservices/14-testing-contracts/) |
+| Pseudonymisation | Replacing identifiers with placeholders that can be reversed with a separate key | [22.03](22-security-responsible-ai/03-pii-privacy/) |
 | PSI | Population stability index, a drift measure over categories | [12.08](12-evaluation-observability/08-online-feedback-drift/) |
 | Public client | A client that cannot keep a secret | [16.04](16-auth-oauth-jwt/04-oauth2-framework/) |
 | Pydantic | A library that validates data using Python type hints | [02.03](02-python-for-ai/03-pydantic-validation/) |
@@ -407,6 +418,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Resource server | The API that accepts and verifies access tokens | [16.08](16-auth-oauth-jwt/08-protect-fastapi/) |
 | Response cache | Stored model answers reused for identical requests | [07.09](07-llm-apis/09-llm-caching/) |
 | response_model | The schema FastAPI uses to validate and filter what an endpoint returns | [08.03](08-fastapi/03-request-response-models/) |
+| Retention policy | Rule for how long each class of data is kept | [22.03](22-security-responsible-ai/03-pii-privacy/) |
 | Retry-After | An HTTP header telling clients how long to wait before retrying | [07.06](07-llm-apis/06-retries-timeouts/) |
 | RICE | Reach × Impact × Confidence / Effort prioritisation score | [20.02](20-delivery-management/02-roadmaps-okrs/) |
 | Risk register | A scored list of what might go wrong with owners and mitigations | [01.06](01-sdlc-planning/06-risks-scope-milestones/) |
@@ -424,6 +436,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Safety filter | A check that rejects disallowed prompts or outputs | [15.09](15-image-generation/09-image-gen-service/) |
 | Saga | Sequence of local transactions with compensating actions | [17.10](17-microservices/10-data-ownership-sagas/) |
 | Salt | Random per-password value mixed into the hash | [16.02](16-auth-oauth-jwt/02-password-hashing/) |
+| SBOM | Software bill of materials listing an artifact's components | [22.04](22-security-responsible-ai/04-secrets-supply-chain/) |
 | Scaling law | An empirical power-law relation between model size, data, compute and loss | [05.14](05-llm-fundamentals/14-scaling-laws-memory/) |
 | Scenario test | A scripted end-to-end task with expected outcome for an agent | [11.12](11-agents/12-helpdesk-agent/) |
 | Scheduler | The component implementing the sampling algorithm | [15.06](15-image-generation/06-latent-diffusion-sd/) |
@@ -433,6 +446,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Scripted fake | Deterministic stand-in for an external dependency | [17.15](17-microservices/15-testing-integration-e2e/) |
 | SDK | Software development kit: a library wrapping an API with typed helpers | [07.02](07-llm-apis/02-openai-sdk/) |
 | SDLC | The stages software passes through from idea to retirement | [01.01](01-sdlc-planning/01-what-is-sdlc/) |
+| Secret scanning | Detecting credentials in code, config or history | [22.04](22-security-responsible-ai/04-secrets-supply-chain/) |
 | SecretStr | A Pydantic type that hides its value in repr and logs | [03.08](03-code-quality/08-configuration-management/) |
 | Self-consistency | Sampling several answers and taking a majority vote | [06.03](06-prompt-engineering/03-reasoning-prompts/) |
 | Semantic cache | Cache keyed by meaning (embedding similarity) instead of exact text | [19.05](19-system-design/05-semantic-cache/) |

@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **215 of 243 lessons**.
+Progress: **219 of 243 lessons**.
 
 ## Modules
 
@@ -30,7 +30,7 @@ Progress: **215 of 243 lessons**.
 | 19 | [System Design for AI Services](19-system-design/) | 12 / 12 |
 | 20 | [Delivery & Project Management](20-delivery-management/) | 5 / 5 |
 | 21 | [Deployment, MLOps & LLMOps](21-mlops-llmops/) | 10 / 10 |
-| 22 | [Security & Responsible AI](22-security-responsible-ai/) | 2 / 8 |
+| 22 | [Security & Responsible AI](22-security-responsible-ai/) | 6 / 8 |
 | 23 | Capstone: AI Support Platform | 0 / 22 |
 
 ## 00 · Orientation & Dev Environment
@@ -408,3 +408,7 @@ Threat modelling, abuse defences and responsible AI practice.
 |---|---|---|
 | 01 | [Threat modelling AI applications](22-security-responsible-ai/01-threat-modeling/) | STRIDE (1999), OWASP LLM Top 10 v1.0 (Aug 2023), 2025 edition (Nov 18 2024) |
 | 02 | [Prompt injection: defence in depth](22-security-responsible-ai/02-injection-defence-in-depth/) | Indirect prompt injection (Feb 2023) |
+| 03 | [PII, privacy and retention](22-security-responsible-ai/03-pii-privacy/) | GDPR in force (May 2018), Presidio (2019-20) |
+| 04 | [Secrets and supply chain](22-security-responsible-ai/04-secrets-supply-chain/) | pip-audit (Sep 2021), CycloneDX (2017) |
+| 05 | [Output safety and guardrails](22-security-responsible-ai/05-output-safety-guardrails/) | Moderation APIs (2022-23) |
+| 06 | [Bias and hallucination evaluation](22-security-responsible-ai/06-bias-hallucination/) | Gender Shades (Feb 2018), TruthfulQA (Sep 2021) |

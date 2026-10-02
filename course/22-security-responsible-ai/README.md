@@ -19,3 +19,7 @@ pytest -q
 |---|---|---|
 | 01 | [Threat modelling AI applications](01-threat-modeling/) | STRIDE (1999), OWASP LLM Top 10 v1.0 (Aug 2023), 2025 edition (Nov 18 2024) |
 | 02 | [Prompt injection: defence in depth](02-injection-defence-in-depth/) | Indirect prompt injection (Feb 2023) |
+| 03 | [PII, privacy and retention](03-pii-privacy/) | GDPR in force (May 2018), Presidio (2019-20) |
+| 04 | [Secrets and supply chain](04-secrets-supply-chain/) | pip-audit (Sep 2021), CycloneDX (2017) |
+| 05 | [Output safety and guardrails](05-output-safety-guardrails/) | Moderation APIs (2022-23) |
+| 06 | [Bias and hallucination evaluation](06-bias-hallucination/) | Gender Shades (Feb 2018), TruthfulQA (Sep 2021) |
