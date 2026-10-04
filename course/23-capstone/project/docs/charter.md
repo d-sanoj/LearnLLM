@@ -22,3 +22,12 @@ repetitive questions. Tickets that do need a human arrive without the context ne
 | Support agents | Fewer repetitive tickets; better context |
 | Support lead (sponsor) | Cost and quality metrics |
 | Security and privacy | Data protection, auditability |
+
+## Success metrics (first 8 weeks after launch)
+| Metric | Baseline | Target |
+|---|---|---|
+| Questions answered without a ticket | 0 % | 40 % |
+| Answer groundedness on the golden set | n/a | >= 0.9 |
+| Wrong-answer reports per 1,000 answers | n/a | < 5 |
+| p95 time to first token | n/a | < 2 s |
+| Cost per answered question | n/a | < $0.01 |
