@@ -14,3 +14,11 @@ repetitive questions. Tickets that do need a human arrive without the context ne
 - Taking payments, issuing refunds or changing accounts automatically.
 - Voice, phone or social-media channels.
 - Training a large model; we use hosted or small local models behind a gateway.
+
+## Stakeholders
+| Role | Interest |
+|---|---|
+| Customers | Fast, correct answers; easy escalation |
+| Support agents | Fewer repetitive tickets; better context |
+| Support lead (sponsor) | Cost and quality metrics |
+| Security and privacy | Data protection, auditability |
