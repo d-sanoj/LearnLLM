@@ -31,3 +31,8 @@ repetitive questions. Tickets that do need a human arrive without the context ne
 | Wrong-answer reports per 1,000 answers | n/a | < 5 |
 | p95 time to first token | n/a | < 2 s |
 | Cost per answered question | n/a | < $0.01 |
+
+## Constraints
+- Python 3.12, FastAPI, SQL database, container deployment.
+- Personal data is redacted before reaching any third-party model.
+- Every change goes through review and CI (lint, types, tests, evaluation gate).
