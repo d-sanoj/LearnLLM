@@ -9,3 +9,8 @@ repetitive questions. Tickets that do need a human arrive without the context ne
 2. Refuse, rather than guess, when the help centre does not cover a question, and offer to open a ticket.
 3. Let an assistant agent search knowledge and file well-formed tickets, with human approval for risky actions.
 4. Give support staff a simple view of tickets and conversations.
+
+## Non-goals
+- Taking payments, issuing refunds or changing accounts automatically.
+- Voice, phone or social-media channels.
+- Training a large model; we use hosted or small local models behind a gateway.
