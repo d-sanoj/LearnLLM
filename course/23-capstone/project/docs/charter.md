@@ -36,3 +36,11 @@ repetitive questions. Tickets that do need a human arrive without the context ne
 - Python 3.12, FastAPI, SQL database, container deployment.
 - Personal data is redacted before reaching any third-party model.
 - Every change goes through review and CI (lint, types, tests, evaluation gate).
+
+## Risks
+| Risk | Mitigation |
+|---|---|
+| Hallucinated answers | Retrieval with citations, refusal threshold, evaluation gate |
+| Prompt injection via documents or tickets | Defence in depth (module 22), least-privilege tools |
+| Cost overrun | Gateway budgets, caching, small models for routing |
+| Low adoption by agents | Involve agents in UI review from week 2 |
