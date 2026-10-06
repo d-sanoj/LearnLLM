@@ -44,3 +44,10 @@ repetitive questions. Tickets that do need a human arrive without the context ne
 | Prompt injection via documents or tickets | Defence in depth (module 22), least-privilege tools |
 | Cost overrun | Gateway budgets, caching, small models for routing |
 | Low adoption by agents | Involve agents in UI review from week 2 |
+
+## Milestones
+1. Foundations: charter, architecture, scaffold, data, auth.
+2. Knowledge: ingestion, retrieval, gateway, Q&A API.
+3. Assistant: agent tools, evaluation gate, observability, limits.
+4. Hardening: security, intent router, UI, containers, CI/CD.
+5. Release: load test, Kubernetes, v1.0.0, retrospective.
