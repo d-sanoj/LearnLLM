@@ -18,3 +18,13 @@
 | FR-4 | The agent can search knowledge, create tickets and read ticket status; creating tickets needs confirmation |
 | FR-5 | Users authenticate with OIDC; access is controlled by role scopes |
 | FR-6 | Staff can list tickets in a web page; customers can chat in a web page |
+
+## Non-functional requirements
+| Id | Requirement | Target |
+|---|---|---|
+| NFR-1 | Latency | p95 time to first token < 2 s at 20 requests/s |
+| NFR-2 | Quality | Golden-set retrieval recall@5 >= 0.9, refusal accuracy >= 0.9 |
+| NFR-3 | Availability | 99.9 % monthly for `/ask` |
+| NFR-4 | Privacy | No raw emails, phone numbers or card numbers in prompts or logs |
+| NFR-5 | Cost | Per-tenant daily budget enforced by the gateway |
+| NFR-6 | Maintainability | Lint, types and tests pass on every commit; coverage of core modules by tests |
