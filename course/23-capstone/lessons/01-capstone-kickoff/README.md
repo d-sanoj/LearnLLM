@@ -7,3 +7,8 @@ Module 23 · Capstone: AI Support Platform · lesson 1 of 22
 ## One product, every practice
 
 The capstone builds the **AI Support Platform** that the course has used as its running example: customers ask questions and get answers **grounded in the help centre with citations**; an **agent** can look things up and file tickets (with approval for anything risky); support staff see tickets in a small **web UI**. It is built over 22 lessons in one project, `course/23-capstone/project/`, and every lesson leaves the project green: lint, types and tests pass.
+
+The kickoff produces two documents from the planning module (module 01):
+
+- `docs/charter.md`: problem, goals and non-goals, stakeholders, success metrics, constraints, risks, milestones.
+- `docs/requirements.md`: user stories with acceptance criteria, functional requirements (FR-x) and non-functional requirements (NFR-x) with measurable targets. Later lessons reference these ids in tests and ADRs, giving **traceability** from requirement to code.
