@@ -12,3 +12,5 @@ The kickoff produces two documents from the planning module (module 01):
 
 - `docs/charter.md`: problem, goals and non-goals, stakeholders, success metrics, constraints, risks, milestones.
 - `docs/requirements.md`: user stories with acceptance criteria, functional requirements (FR-x) and non-functional requirements (NFR-x) with measurable targets. Later lessons reference these ids in tests and ADRs, giving **traceability** from requirement to code.
+
+Scope discipline matters more than ambition in a capstone: the non-goals section is as important as the goals.
