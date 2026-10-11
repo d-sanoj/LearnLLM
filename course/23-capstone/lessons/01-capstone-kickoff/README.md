@@ -14,3 +14,8 @@ The kickoff produces two documents from the planning module (module 01):
 - `docs/requirements.md`: user stories with acceptance criteria, functional requirements (FR-x) and non-functional requirements (NFR-x) with measurable targets. Later lessons reference these ids in tests and ADRs, giving **traceability** from requirement to code.
 
 Scope discipline matters more than ambition in a capstone: the non-goals section is as important as the goals.
+
+## Exercises
+
+1. Add one requirement of your own (for example, a Spanish-language help centre) and trace it through the lessons that would change.
+2. Rewrite one success metric so it could be measured automatically from the platform's own telemetry.
