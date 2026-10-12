@@ -19,3 +19,12 @@ Scope discipline matters more than ambition in a capstone: the non-goals section
 
 1. Add one requirement of your own (for example, a Spanish-language help centre) and trace it through the lessons that would change.
 2. Rewrite one success metric so it could be measured automatically from the platform's own telemetry.
+
+## Run it
+
+```bash
+cd course/23-capstone/project
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -e '.[dev]'
+make check     # ruff + mypy + pytest
+```
