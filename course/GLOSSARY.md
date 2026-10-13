@@ -75,6 +75,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Causal mask | A mask preventing each position from attending to later positions | [05.08](05-llm-fundamentals/08-multihead-masking-positions/) |
 | Certificate-bound token | A token usable only with a specific client certificate (RFC 8705) | [16.10](16-auth-oauth-jwt/10-service-auth/) |
 | Chain-of-thought | Prompting a model to write intermediate reasoning before its answer | [06.03](06-prompt-engineering/03-reasoning-prompts/) |
+| Charter | Short document fixing a project's purpose, scope, metrics and constraints | [23.01](23-capstone/lessons/01-capstone-kickoff/) |
 | Chat Completions API | The HTTP API shape of role-tagged messages in, one assistant message out | [07.01](07-llm-apis/01-api-anatomy/) |
 | Chat template | The rule for flattening role-tagged messages into one token sequence | [05.15](05-llm-fundamentals/15-base-to-assistant/) |
 | Checkpoint | Saved model weights plus the config needed to reload them | [05.10](05-llm-fundamentals/10-tiny-gpt-training/) |
@@ -311,6 +312,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | NFKC | A Unicode normalisation form that folds compatibility characters | [10.03](10-rag/03-cleaning-metadata/) |
 | NIST AI RMF | US framework for managing AI risks: Govern, Map, Measure, Manage | [22.07](22-security-responsible-ai/07-responsible-ai-docs/) |
 | Noise schedule | The sequence of noise levels β_t over diffusion steps | [15.02](15-image-generation/02-diffusion-intuition/) |
+| Non-goal | Something explicitly out of scope | [23.01](23-capstone/lessons/01-capstone-kickoff/) |
 | Nonce | Client-chosen value echoed in the ID token to prevent replay | [16.07](16-auth-oauth-jwt/07-oidc-id-tokens/) |
 | Normalisation | Canonicalising text before comparison | [12.03](12-evaluation-observability/03-metrics-scorers/) |
 | Notebook | A JSON document of code and markdown cells (`.ipynb`) for interactive work | [00.04](00-orientation/04-notebooks-vs-scripts/) |
@@ -515,6 +517,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Tool registry | The lookup and execution layer for tools | [11.02](11-agents/02-tool-schemas-registry/) |
 | Tool spec | Name, description and argument schema shown to the model | [11.02](11-agents/02-tool-schemas-registry/) |
 | Trace | A structured log of every step for debugging and evaluation | [11.03](11-agents/03-agent-loop/) |
+| Traceability | Ability to follow a requirement to the code and tests that satisfy it | [23.01](23-capstone/lessons/01-capstone-kickoff/) |
 | Trainer | Hugging Face's high-level training loop | [13.05](13-fine-tuning/05-finetune-encoder-classifier/) |
 | Training tokens | Tokens processed per epoch; the unit of fine-tuning cost | [13.10](13-fine-tuning/10-managed-finetuning-formats/) |
 | Transactional outbox | Writing events in the same transaction as the data change | [17.10](17-microservices/10-data-ownership-sagas/) |

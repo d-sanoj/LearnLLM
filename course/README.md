@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **221 of 243 lessons**.
+Progress: **222 of 243 lessons**.
 
 ## Modules
 
@@ -31,7 +31,7 @@ Progress: **221 of 243 lessons**.
 | 20 | [Delivery & Project Management](20-delivery-management/) | 5 / 5 |
 | 21 | [Deployment, MLOps & LLMOps](21-mlops-llmops/) | 10 / 10 |
 | 22 | [Security & Responsible AI](22-security-responsible-ai/) | 8 / 8 |
-| 23 | Capstone: AI Support Platform | 0 / 22 |
+| 23 | [Capstone: AI Support Platform](23-capstone/) | 1 / 22 |
 
 ## 00 · Orientation & Dev Environment
 
@@ -414,3 +414,11 @@ Threat modelling, abuse defences and responsible AI practice.
 | 06 | [Bias and hallucination evaluation](22-security-responsible-ai/06-bias-hallucination/) | Gender Shades (Feb 2018), TruthfulQA (Sep 2021) |
 | 07 | [Responsible AI documentation](22-security-responsible-ai/07-responsible-ai-docs/) | Model Cards (Oct 2018), Datasheets (Mar 2018), NIST AI RMF 1.0 (Jan 2023), EU AI Act in force (Aug 1 2024) |
 | 08 | [Red teaming and security testing](22-security-responsible-ai/08-red-teaming/) | MITRE ATLAS (2021) |
+
+## 23 · Capstone: AI Support Platform
+
+One product built over 22 days with every practice from the course: RAG answers with citations, agent tools, auth, tests, containers, CI and runbooks.
+
+| # | Lesson | Existed since |
+|---|---|---|
+| 01 | [Kickoff: charter and requirements](23-capstone/lessons/01-capstone-kickoff/) | Agile Manifesto (2001), ADRs (2011) |

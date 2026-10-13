@@ -32,3 +32,5 @@ make check     # ruff + mypy + pytest
 ## Existed since
 
 Everything used in this lesson was publicly available before the commit date:
+
+- Agile Manifesto (2001), ADRs (2011)
