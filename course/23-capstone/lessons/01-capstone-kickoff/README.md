@@ -28,3 +28,7 @@ uv venv --python 3.12 && source .venv/bin/activate
 uv pip install -e '.[dev]'
 make check     # ruff + mypy + pytest
 ```
+
+## Existed since
+
+Everything used in this lesson was publicly available before the commit date:
