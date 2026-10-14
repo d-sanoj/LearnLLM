@@ -371,6 +371,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Precision@k | Fraction of the top k results that are relevant | [10.14](10-rag/14-rag-eval-retrieval/) |
 | Preference data | Prompts with a chosen and a rejected response | [13.09](13-fine-tuning/09-preference-dpo/) |
 | Prefix tuning | Learning per-layer key/value prefixes | [14.08](14-lora-peft/08-other-peft-methods/) |
+| Principal | The authenticated identity and its permissions for a request | [23.05](23-capstone/lessons/05-capstone-auth/) |
 | Probe set | A fixed evaluation set for capabilities you want to keep | [13.07](13-fine-tuning/07-overfitting-forgetting/) |
 | Problem Details | RFC 9457's standard JSON format for HTTP API errors | [08.10](08-fastapi/10-errors-middleware/) |
 | Product quantisation | Compressing vectors into short codes of sub-vector centroids | [09.03](09-embeddings-vectordb/03-ann-hnsw-faiss/) |
@@ -391,6 +392,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | PSI | Population stability index, a drift measure over categories | [12.08](12-evaluation-observability/08-online-feedback-drift/) |
 | Public client | A client that cannot keep a secret | [16.04](16-auth-oauth-jwt/04-oauth2-framework/) |
 | Pydantic | A library that validates data using Python type hints | [02.03](02-python-for-ai/03-pydantic-validation/) |
+| pydantic-settings | Library loading typed settings from environment variables and files | [23.03](23-capstone/lessons/03-capstone-scaffold/) |
 | pyproject.toml | The standard file for project metadata and tool configuration | [03.01](03-code-quality/01-src-layout-packaging/) |
 | QA scenario | Six-part, measurable statement of a quality requirement | [18.01](18-app-architecture/01-quality-attributes/) |
 | QLoRA | LoRA training on a 4-bit quantised, frozen base model | [14.07](14-lora-peft/07-qlora/) |
@@ -502,6 +504,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Task success rate | Share of scenarios an agent completes correctly | [11.12](11-agents/12-helpdesk-agent/) |
 | Technical debt | Future cost created by expedient design or code choices | [18.06](18-app-architecture/06-architecture-evolution/) |
 | Temperature | A divisor applied to logits that controls randomness when sampling | [05.11](05-llm-fundamentals/11-sampling-decoding/) |
+| Tenant isolation | Guarantee that one customer organisation never sees another's data | [23.04](23-capstone/lessons/04-capstone-domain-persistence/) |
 | Tensor | An n-dimensional array, the core data type of PyTorch | [05.06](05-llm-fundamentals/06-pytorch-essentials/) |
 | Term saturation | Diminishing returns from repeated occurrences of a term | [10.08](10-rag/08-bm25-sparse/) |
 | Test double | A stand-in for a real dependency in a test (stub, spy, mock, fake) | [03.06](03-code-quality/06-test-design-coverage/) |
