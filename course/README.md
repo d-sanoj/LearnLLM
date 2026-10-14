@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **226 of 243 lessons**.
+Progress: **229 of 243 lessons**.
 
 ## Modules
 
@@ -31,7 +31,7 @@ Progress: **226 of 243 lessons**.
 | 20 | [Delivery & Project Management](20-delivery-management/) | 5 / 5 |
 | 21 | [Deployment, MLOps & LLMOps](21-mlops-llmops/) | 10 / 10 |
 | 22 | [Security & Responsible AI](22-security-responsible-ai/) | 8 / 8 |
-| 23 | [Capstone: AI Support Platform](23-capstone/) | 5 / 22 |
+| 23 | [Capstone: AI Support Platform](23-capstone/) | 8 / 22 |
 
 ## 00 · Orientation & Dev Environment
 
@@ -426,3 +426,6 @@ One product built over 22 days with every practice from the course: RAG answers 
 | 03 | [Scaffold and quality gates](23-capstone/lessons/03-capstone-scaffold/) | Layout and tooling (this course) |
 | 04 | [Domain model and persistence](23-capstone/lessons/04-capstone-domain-persistence/) | SQLAlchemy 2.0 (2023) |
 | 05 | [Authentication and authorization](23-capstone/lessons/05-capstone-auth/) | OIDC, JWT (2014-15) |
+| 06 | [Document ingestion service](23-capstone/lessons/06-capstone-ingestion/) | RAG ingestion (this course) |
+| 07 | [Hybrid retrieval and reranking](23-capstone/lessons/07-capstone-retrieval/) | Hybrid search, RRF (2009) |
+| 08 | [LLM gateway module](23-capstone/lessons/08-capstone-llm-gateway/) | LLM client (this course) |

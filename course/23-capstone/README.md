@@ -25,3 +25,6 @@ make check
 | 03 | [Scaffold and quality gates](lessons/03-capstone-scaffold/) | Layout and tooling (this course) |
 | 04 | [Domain model and persistence](lessons/04-capstone-domain-persistence/) | SQLAlchemy 2.0 (2023) |
 | 05 | [Authentication and authorization](lessons/05-capstone-auth/) | OIDC, JWT (2014-15) |
+| 06 | [Document ingestion service](lessons/06-capstone-ingestion/) | RAG ingestion (this course) |
+| 07 | [Hybrid retrieval and reranking](lessons/07-capstone-retrieval/) | Hybrid search, RRF (2009) |
+| 08 | [LLM gateway module](lessons/08-capstone-llm-gateway/) | LLM client (this course) |

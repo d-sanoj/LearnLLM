@@ -82,6 +82,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Chinchilla rule | Compute-optimal training uses about 20 tokens per parameter | [05.14](05-llm-fundamentals/14-scaling-laws-memory/) |
 | Choreography | Coordination through events, without a central controller | [17.10](17-microservices/10-data-ownership-sagas/) |
 | Chunk | A piece of a document indexed and retrieved as a unit | [10.01](10-rag/01-rag-overview/) |
+| Chunk overlap | Text repeated between neighbouring chunks to keep context | [23.06](23-capstone/lessons/06-capstone-ingestion/) |
 | Circuit breaker | Component that fails fast after repeated downstream failures | [17.08](17-microservices/08-sync-communication/) |
 | Claim | A statement inside a token, such as `sub` or `exp` | [16.03](16-auth-oauth-jwt/03-jwt-anatomy/) |
 | Classification head | A small layer on top of an encoder that outputs label scores | [13.05](13-fine-tuning/05-finetune-encoder-classifier/) |
@@ -100,6 +101,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Consumer group | Set of consumers sharing a stream's messages | [17.09](17-microservices/09-async-messaging/) |
 | Consumer-driven contract | Expectations written by a consumer and verified by the provider | [17.14](17-microservices/14-testing-contracts/) |
 | Contamination | Test data leaking into a model's training data | [12.01](12-evaluation-observability/01-why-eval-hard/) |
+| Content hash | Fingerprint of content used to detect changes | [23.06](23-capstone/lessons/06-capstone-ingestion/) |
 | Context budget | The tokens available for retrieved text in a prompt | [10.12](10-rag/12-prompt-assembly-citations/) |
 | Context manager | An object used with `with` that guarantees setup and cleanup | [02.07](02-python-for-ai/07-errors-context-managers/) |
 | Context map | Diagram of bounded contexts and their relationships | [17.02](17-microservices/02-bounded-contexts/) |
@@ -179,6 +181,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Faithfulness | Share of answer claims supported by the retrieved context | [10.15](10-rag/15-rag-eval-generation/) |
 | Fallback | Safe default used when the model cannot produce a valid answer | [17.07](17-microservices/07-triage-service/) |
 | Fallback chain | Ordered alternatives tried when the primary fails | [19.10](19-system-design/10-reliability-patterns/) |
+| Fallback provider | Alternative model used when the primary fails | [23.08](23-capstone/lessons/08-capstone-llm-gateway/) |
 | False-positive rate | Share of benign inputs wrongly blocked | [22.02](22-security-responsible-ai/02-injection-defence-in-depth/) |
 | FastMCP | The Python MCP SDK's decorator-based server API | [11.10](11-agents/10-mcp-server/) |
 | Feature flag | Runtime switch that hides incomplete features | [20.03](20-delivery-management/03-branching-code-review/) |
@@ -224,6 +227,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | ID token | JWT describing the user's authentication, addressed to the client | [16.07](16-auth-oauth-jwt/07-oidc-id-tokens/) |
 | Idempotency key | A client-supplied key that makes retried POST requests safe | [08.12](08-fastapi/12-api-design-standards/) |
 | Idempotent | Repeating the request has the same effect as sending it once | [08.01](08-fastapi/01-rest-http-basics/) |
+| Idempotent operation | Operation that has the same effect whether run once or many times | [23.06](23-capstone/lessons/06-capstone-ingestion/) |
 | IDF | Inverse document frequency: rarer terms count more | [10.08](10-rag/08-bm25-sparse/) |
 | Idle timeout | Closing a stream when no data arrives for a set time | [19.09](19-system-design/09-streaming-at-scale/) |
 | img2img | Generating from a partially noised input image | [15.08](15-image-generation/08-adapting-image-models/) |
@@ -365,6 +369,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Policy test set | Labelled outputs used to test guardrails | [22.05](22-security-responsible-ai/05-output-safety-guardrails/) |
 | Polyglot persistence | Using different data stores for different needs | [18.05](18-app-architecture/05-data-architecture/) |
 | Port | An interface the application core defines for something it needs | [04.06](04-architecture-mvc/06-ports-adapters-clean/) |
+| Port and adapter | Interface owned by the application, implemented by technology-specific adapters | [23.08](23-capstone/lessons/08-capstone-llm-gateway/) |
 | Position bias | A judge favouring an answer because of its order | [12.04](12-evaluation-observability/04-llm-as-judge/) |
 | pre-commit | A framework that runs checks on staged files before each Git commit | [03.10](03-code-quality/10-quality-gate-precommit/) |
 | Pre-release | Version with a hyphen suffix that sorts before the release | [20.04](20-delivery-management/04-release-management/) |
@@ -410,12 +415,14 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | ReBAC | Relationship-based access control | [16.09](16-auth-oauth-jwt/09-authorization-models/) |
 | Recall@k | Fraction of the true top-k neighbours an approximate search returns | [09.02](09-embeddings-vectordb/02-similarity-nearest-neighbors/) |
 | Recency decay | Down-weighting older memories over time | [11.06](11-agents/06-agent-memory/) |
+| Reciprocal rank fusion | Combining rankings by summing 1 / (k + rank) across methods | [23.07](23-capstone/lessons/07-capstone-retrieval/) |
 | Recursive splitter | Splits with progressively finer separators until pieces fit | [10.05](10-rag/05-chunking-structure/) |
 | Red teaming | Adversarial testing that simulates real attackers | [22.08](22-security-responsible-ai/08-red-teaming/) |
 | Reference model | A frozen copy the policy is regularised against | [13.09](13-fine-tuning/09-preference-dpo/) |
 | Reflection | A critique-and-revise step on the model's own output | [11.07](11-agents/07-reflection-guardrails/) |
 | Refresh token rotation | Issuing a new refresh token on each use and invalidating the old one | [16.06](16-auth-oauth-jwt/06-mini-auth-server/) |
 | Refusal | A model declining to answer, reported separately from content | [07.05](07-llm-apis/05-structured-outputs-api/) |
+| Refusal threshold | Minimum relevance required before answering | [23.07](23-capstone/lessons/07-capstone-retrieval/) |
 | Regression gate | A check that blocks a change if quality gets worse | [06.08](06-prompt-engineering/08-prompt-regression-tests/) |
 | Regression test | Test that keeps a fixed problem from returning | [22.08](22-security-responsible-ai/08-red-teaming/) |
 | Rehash on login | Upgrading a stored hash after a successful verification | [16.02](16-auth-oauth-jwt/02-password-hashing/) |
