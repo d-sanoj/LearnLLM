@@ -152,3 +152,21 @@ AskPrincipal = Annotated[Principal, Depends(require_scopes("ask"))]
 def get_qa(request: Request) -> QAService:
     qa: QAService = request.app.state.qa
     return qa
+
+
+@router.post("/ask", response_model=AskResponse)
+def ask(
+    body: AskRequest, principal: AskPrincipal, qa: Annotated[QAService, Depends(get_qa)]
+) -> AskResponse:
+    return qa.answer(principal, body.question)
+
+
+@router.post("/ask/stream")
+def ask_stream(
+    body: AskRequest, principal: AskPrincipal, qa: Annotated[QAService, Depends(get_qa)]
+) -> StreamingResponse:
+    return StreamingResponse(
+        qa.stream(principal, body.question),
+        media_type="text/event-stream",
+        headers={"Cache-Control": "no-cache"},
+    )
