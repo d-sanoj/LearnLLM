@@ -7,6 +7,7 @@ from dataclasses import dataclass
 from fastapi import FastAPI
 
 from support_platform import __version__
+from support_platform.api.agent import router as agent_router
 from support_platform.api.qa import QAService
 from support_platform.api.qa import router as qa_router
 from support_platform.auth import MiniProvider, TokenVerifier
@@ -56,6 +57,7 @@ def create_app(container: Container | None = None) -> FastAPI:
     app = FastAPI(title="AI Support Platform", version=__version__)
     app.state.container, app.state.verifier, app.state.qa = c, c.verifier, c.qa
     app.include_router(qa_router)
+    app.include_router(agent_router)
 
     @app.get("/healthz")
     def healthz() -> dict[str, str]:
