@@ -84,6 +84,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Chunk | A piece of a document indexed and retrieved as a unit | [10.01](10-rag/01-rag-overview/) |
 | Chunk overlap | Text repeated between neighbouring chunks to keep context | [23.06](23-capstone/lessons/06-capstone-ingestion/) |
 | Circuit breaker | Component that fails fast after repeated downstream failures | [17.08](17-microservices/08-sync-communication/) |
+| Citation validation | Checking that cited source numbers exist in the prompt's sources | [23.09](23-capstone/lessons/09-capstone-qa-api/) |
 | Claim | A statement inside a token, such as `sub` or `exp` | [16.03](16-auth-oauth-jwt/03-jwt-anatomy/) |
 | Classification head | A small layer on top of an encoder that outputs label scores | [13.05](13-fine-tuning/05-finetune-encoder-classifier/) |
 | Classifier-free guidance | Extrapolating from unconditional towards conditional predictions | [15.05](15-image-generation/05-classifier-free-guidance/) |
@@ -471,6 +472,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Semantic conventions | Standard attribute names for telemetry | [12.06](12-evaluation-observability/06-tracing-otel/) |
 | Semantic Versioning | MAJOR.MINOR.PATCH scheme signalling compatibility | [20.04](20-delivery-management/04-release-management/) |
 | Sentence embedding | A fixed-size vector representing the meaning of a whole text | [09.01](09-embeddings-vectordb/01-sentence-embeddings/) |
+| Server-Sent Events | One-way HTTP streaming of text events from server to client | [23.09](23-capstone/lessons/09-capstone-qa-api/) |
 | Service | Stable network endpoint selecting pods by label | [21.07](21-mlops-llmops/07-kubernetes-essentials/) |
 | Service catalog | Inventory of services with owners, dependencies and objectives | [17.03](17-microservices/03-platform-planning/) |
 | Service discovery | Mechanism for locating service instances | [17.12](17-microservices/12-config-discovery-12factor/) |

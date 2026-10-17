@@ -28,3 +28,4 @@ make check
 | 06 | [Document ingestion service](lessons/06-capstone-ingestion/) | RAG ingestion (this course) |
 | 07 | [Hybrid retrieval and reranking](lessons/07-capstone-retrieval/) | Hybrid search, RRF (2009) |
 | 08 | [LLM gateway module](lessons/08-capstone-llm-gateway/) | LLM client (this course) |
+| 09 | [Q&A API with citations and streaming](lessons/09-capstone-qa-api/) | SSE (2015) |
