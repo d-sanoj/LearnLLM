@@ -17,6 +17,7 @@ from support_platform.ingest import IngestionService
 from support_platform.llm import Budget, FakeLLM, LLMClient, LLMProvider
 from support_platform.retrieval import Embedder, HashingEmbedder, HybridRetriever
 from support_platform.sample_data import HELP_CENTRE
+from support_platform.telemetry import Telemetry, install
 
 
 @dataclass
@@ -52,12 +53,15 @@ def build_container(
     return Container(settings, repo, retriever, ingestion, llm, qa, provider, verifier)
 
 
-def create_app(container: Container | None = None) -> FastAPI:
+def create_app(container: Container | None = None, telemetry: Telemetry | None = None) -> FastAPI:
     c = container or build_container()
+    telemetry = telemetry or Telemetry()
     app = FastAPI(title="AI Support Platform", version=__version__)
     app.state.container, app.state.verifier, app.state.qa = c, c.verifier, c.qa
     app.include_router(qa_router)
     app.include_router(agent_router)
+    install(app, telemetry)
+    c.llm.on_usage = telemetry.record_llm
 
     @app.get("/healthz")
     def healthz() -> dict[str, str]:
