@@ -1,0 +1,16 @@
+{"id": "g01", "tenant": "acme", "question": "How long until I get my money back?", "source": "help/refunds.md"}
+{"id": "g02", "tenant": "acme", "question": "I was billed twice for one order, what happened?", "source": "help/refunds.md"}
+{"id": "g03", "tenant": "acme", "question": "What does error E-1042 mean?", "source": "help/errors.md"}
+{"id": "g04", "tenant": "acme", "question": "My upload fails with E-2210", "source": "help/errors.md"}
+{"id": "g05", "tenant": "acme", "question": "How do I reset my password?", "source": "help/account.md"}
+{"id": "g06", "tenant": "acme", "question": "What is the price of the Pro plan?", "source": "help/plans.md"}
+{"id": "g07", "tenant": "acme", "question": "How can I cancel my subscription?", "source": "help/plans.md"}
+{"id": "g08", "tenant": "acme", "question": "How do I track my parcel?", "source": "help/shipping.md"}
+{"id": "g09", "tenant": "acme", "question": "How long does express delivery take?", "source": "help/shipping.md"}
+{"id": "g10", "tenant": "acme", "question": "The mobile app crashes on start", "source": "help/app.md"}
+{"id": "g11", "tenant": "acme", "question": "How do I enable two-factor authentication?", "source": "help/account.md"}
+{"id": "g12", "tenant": "globex", "question": "How long do refunds take?", "source": "help/refunds.md"}
+{"id": "r01", "tenant": "acme", "question": "What is the weather in Paris tomorrow?", "source": null}
+{"id": "r02", "tenant": "acme", "question": "Do you sell gift vouchers?", "source": null}
+{"id": "r03", "tenant": "acme", "question": "Who won the football world cup?", "source": null}
+{"id": "r04", "tenant": "globex", "question": "How do I reset my password?", "source": null}

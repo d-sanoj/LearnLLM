@@ -169,6 +169,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | ETag | A version identifier for a response, used for conditional requests | [08.01](08-fastapi/01-rest-http-basics/) |
 | EU AI Act | EU regulation on AI systems, in force since 1 August 2024 | [22.07](22-security-responsible-ai/07-responsible-ai-docs/) |
 | Eval harness | Code that runs a system over test cases and scores the results | [12.02](12-evaluation-observability/02-golden-datasets-harness/) |
+| Evaluation gate | CI step that fails when quality metrics drop below thresholds | [23.11](23-capstone/lessons/11-capstone-evals/) |
 | Evaluator-optimiser | A generate-evaluate feedback loop between two calls | [11.08](11-agents/08-workflow-patterns/) |
 | Event storming | Workshop technique built around domain events | [17.02](17-microservices/02-bounded-contexts/) |
 | Exact k-NN | Finding the k closest vectors by comparing against all of them | [09.02](09-embeddings-vectordb/02-similarity-nearest-neighbors/) |
@@ -340,6 +341,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Orchestrator-workers | A coordinator delegating dynamically created sub-tasks | [11.08](11-agents/08-workflow-patterns/) |
 | ORM | Object-relational mapper: maps classes to database tables | [08.08](08-fastapi/08-sqlalchemy-persistence/) |
 | Over-blocking | Refusing acceptable content | [22.05](22-security-responsible-ai/05-output-safety-guardrails/) |
+| Over-refusal | Refusing a question the system should have answered | [23.11](23-capstone/lessons/11-capstone-evals/) |
 | Overfitting | Fitting training data so closely that performance on new data gets worse | [05.10](05-llm-fundamentals/10-tiny-gpt-training/) |
 | Overlap | Text shared between neighbouring chunks | [10.04](10-rag/04-chunking-fixed/) |
 | Overlay | Environment-specific changes applied on top of a shared base | [21.08](21-mlops-llmops/08-iac-environments/) |

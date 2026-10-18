@@ -30,3 +30,4 @@ make check
 | 08 | [LLM gateway module](lessons/08-capstone-llm-gateway/) | LLM client (this course) |
 | 09 | [Q&A API with citations and streaming](lessons/09-capstone-qa-api/) | SSE (2015) |
 | 10 | [Agent tools for ticketing](lessons/10-capstone-agent-tools/) | Tool calling, MCP (2024) |
+| 11 | [Evaluation suite and CI gate](lessons/11-capstone-evals/) | Evals (this course) |
