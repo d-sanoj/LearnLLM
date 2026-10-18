@@ -40,6 +40,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | ATAM | SEI's Architecture Tradeoff Analysis Method | [18.01](18-app-architecture/01-quality-attributes/) |
 | Atomic commit | A commit containing one logical change | [00.03](00-orientation/03-git-workflow/) |
 | Attention | Weighting values by how well queries match keys | [05.07](05-llm-fundamentals/07-attention-from-scratch/) |
+| Audit log | Record of who did what and when | [23.10](23-capstone/lessons/10-capstone-agent-tools/) |
 | Authentication | Establishing who the caller is | [16.01](16-auth-oauth-jwt/01-authn-vs-authz/) |
 | Authorization | Deciding what an authenticated caller may do | [16.01](16-auth-oauth-jwt/01-authn-vs-authz/) |
 | Authorization server | Issues tokens after authenticating users or clients | [16.06](16-auth-oauth-jwt/06-mini-auth-server/) |
@@ -367,6 +368,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Pipeline | A diffusers object bundling all components for generation | [15.07](15-image-generation/07-diffusers-pipelines/) |
 | PKCE | Proof Key for Code Exchange, RFC 7636 | [16.05](16-auth-oauth-jwt/05-auth-code-pkce/) |
 | Plan-and-execute | Generating a full plan first, then executing it step by step | [11.05](11-agents/05-planning-decomposition/) |
+| Planner | Component choosing the agent's next step | [23.10](23-capstone/lessons/10-capstone-agent-tools/) |
 | Policy test set | Labelled outputs used to test guardrails | [22.05](22-security-responsible-ai/05-output-safety-guardrails/) |
 | Polyglot persistence | Using different data stores for different needs | [18.05](18-app-architecture/05-data-architecture/) |
 | Port | An interface the application core defines for something it needs | [04.06](04-architecture-mvc/06-ports-adapters-clean/) |
@@ -525,6 +527,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Token exchange | RFC 8693: trading one token for another with different audience or scopes | [16.10](16-auth-oauth-jwt/10-service-auth/) |
 | Token F1 | Harmonic mean of token precision and recall against a reference | [12.03](12-evaluation-observability/03-metrics-scorers/) |
 | Token usage | Counts of input and output tokens reported for a model call | [07.07](07-llm-apis/07-token-cost-accounting/) |
+| Tool | Function the agent may call, with a schema and permissions | [23.10](23-capstone/lessons/10-capstone-agent-tools/) |
 | Tool calling | A model requesting that application code run a described function | [07.04](07-llm-apis/04-tool-calling-api/) |
 | Tool registry | The lookup and execution layer for tools | [11.02](11-agents/02-tool-schemas-registry/) |
 | Tool spec | Name, description and argument schema shown to the model | [11.02](11-agents/02-tool-schemas-registry/) |

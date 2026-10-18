@@ -44,3 +44,48 @@ def test_ticket_creation_needs_matching_approval(container: Container) -> None:
         "not found" in agent.run(other, f"status of ticket {tickets[0].id}").answer
     )  # not bob's ticket
     assert agent.audit[-1]["ok"] is False
+
+
+def test_scopes_and_validation(container: Container) -> None:
+    ctx = ctx_for(container)
+    no_tickets = ToolContext(
+        Principal("u2", "acme", "customer", frozenset({"ask"})),
+        container.repo,
+        container.retriever,
+        ctx.user_id,
+    )
+    result = Agent(RuleBasedPlanner()).run(no_tickets, "open a ticket: app crash")
+    assert "not allowed" in result.answer
+    spec = TOOLS["create_ticket"]
+    assert validate_args(spec, {"subject": "x", "body": "y", "category": "sales"}) == [
+        "category must be one of ['billing', 'technical', 'shipping', 'account', 'other']"
+    ]
+    assert validate_args(TOOLS["ticket_status"], {"ticket_id": "7"}) == [
+        "ticket_id must be integer"
+    ]
+    assert approval_id("a", {"x": 1}) != approval_id("a", {"x": 2})
+
+
+def test_agent_api(container: Container) -> None:
+    client = TestClient(create_app(container))
+    customer = {
+        "Authorization": f"Bearer {container.provider.issue('c1', 'acme', 'customer', 'cara@example.com')}"
+    }
+    agent = {
+        "Authorization": f"Bearer {container.provider.issue('a1', 'acme', 'agent', 'max@example.com')}"
+    }
+    first = client.post(
+        "/agent/chat", json={"message": "open a ticket: app crashes on upload"}, headers=customer
+    ).json()
+    approval = first["pending_approval"]["approval_id"]
+    client.post(
+        "/agent/chat",
+        json={"message": "open a ticket: app crashes on upload", "approve": approval},
+        headers=customer,
+    )
+    assert [t["category"] for t in client.get("/tickets", headers=customer).json()] == ["technical"]
+    assert len(client.get("/tickets", headers=agent).json()) == 1
+    other = {
+        "Authorization": f"Bearer {container.provider.issue('c2', 'acme', 'customer', 'dan@example.com')}"
+    }
+    assert client.get("/tickets", headers=other).json() == []
