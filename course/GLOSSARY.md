@@ -72,6 +72,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Cache-aside | Application loads the cache on a miss and invalidates it on write | [19.04](19-system-design/04-caching-strategies/) |
 | Canary release | Gradually shifting a share of traffic to a new version | [21.06](21-mlops-llmops/06-deployment-strategies/) |
 | CAP | Consistency vs availability during a network partition | [19.11](19-system-design/11-partitioning-consistency/) |
+| Cardinality | Number of distinct label combinations of a metric | [23.12](23-capstone/lessons/12-capstone-observability/) |
 | Catastrophic forgetting | Losing earlier abilities after training on a new task | [13.07](13-fine-tuning/07-overfitting-forgetting/) |
 | Causal mask | A mask preventing each position from attending to later positions | [05.08](05-llm-fundamentals/08-multihead-masking-positions/) |
 | Certificate-bound token | A token usable only with a specific client certificate (RFC 8705) | [16.10](16-auth-oauth-jwt/10-service-auth/) |
@@ -509,6 +510,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | StreamingResponse | A response whose body is produced incrementally by a generator | [08.06](08-fastapi/06-streaming-endpoints/) |
 | Strict schema | A JSON Schema the provider enforces during decoding | [07.05](07-llm-apis/05-structured-outputs-api/) |
 | Stride | The step between window starts: size minus overlap | [10.04](10-rag/04-chunking-fixed/) |
+| structlog | Python library for structured (key-value, JSON) logging | [23.12](23-capstone/lessons/12-capstone-observability/) |
 | Structured log | A log event recorded as key/value data, usually JSON | [03.09](03-code-quality/09-structured-logging/) |
 | Structured output | Model output constrained or validated against a schema | [06.04](06-prompt-engineering/04-structured-prompting/) |
 | System prompt | Instructions that frame a whole conversation with a chat model | [06.01](06-prompt-engineering/01-prompt-anatomy/) |
