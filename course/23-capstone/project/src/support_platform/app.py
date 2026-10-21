@@ -19,6 +19,7 @@ from support_platform.limits import install as install_limits
 from support_platform.llm import Budget, FakeLLM, LLMClient, LLMProvider
 from support_platform.retrieval import Embedder, HashingEmbedder, HybridRetriever
 from support_platform.sample_data import HELP_CENTRE
+from support_platform.security import preprocess
 from support_platform.telemetry import Telemetry, install
 
 
@@ -54,6 +55,7 @@ def build_container(
         llm,
         threshold=settings.refusal_threshold,
         cache=SemanticCache(retriever.embedder),
+        preprocess=preprocess,
     )
     provider = MiniProvider(issuer=settings.oidc_issuer, audience=settings.oidc_audience)
     verifier = TokenVerifier(provider.jwks(), settings.oidc_issuer, settings.oidc_audience)
