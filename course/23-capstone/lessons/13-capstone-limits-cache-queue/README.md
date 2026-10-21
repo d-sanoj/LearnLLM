@@ -29,3 +29,5 @@ make check     # ruff + mypy + pytest
 ## Existed since
 
 Everything used in this lesson was publicly available before the commit date:
+
+- System design patterns (this course)
