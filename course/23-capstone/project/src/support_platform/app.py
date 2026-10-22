@@ -21,6 +21,7 @@ from support_platform.retrieval import Embedder, HashingEmbedder, HybridRetrieve
 from support_platform.sample_data import HELP_CENTRE
 from support_platform.security import preprocess
 from support_platform.telemetry import Telemetry, install
+from support_platform.web.views import router as web_router
 
 
 @dataclass
@@ -73,6 +74,7 @@ def create_app(
     app.state.container, app.state.verifier, app.state.qa = c, c.verifier, c.qa
     app.include_router(qa_router)
     app.include_router(agent_router)
+    app.include_router(web_router)
     install_limits(app, limiter or TokenBucket(rate_per_minute=c.settings.rate_limit_per_minute))
     install(app, telemetry)
     c.llm.on_usage = telemetry.record_llm
