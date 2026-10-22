@@ -33,3 +33,4 @@ make check
 | 11 | [Evaluation suite and CI gate](lessons/11-capstone-evals/) | Evals (this course) |
 | 12 | [Observability](lessons/12-capstone-observability/) | OpenTelemetry, Prometheus (2019, 2015) |
 | 13 | [Rate limits, caching and queues](lessons/13-capstone-limits-cache-queue/) | System design patterns (this course) |
+| 14 | [Security hardening](lessons/14-capstone-security/) | OWASP LLM Top 10 (2023-2025) |

@@ -18,3 +18,18 @@ The OWASP Top 10 for LLM Applications (2025 edition) entries addressed here: LLM
 
 1. Add the lesson 22 red-team suite as a test that runs against `/ask` and `/agent/chat`.
 2. Restore redacted values in the answer for the requesting user only, as in module 22 lesson 03.
+
+## Run it
+
+```bash
+cd course/23-capstone/project
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -e '.[dev]'
+make check     # ruff + mypy + pytest
+```
+
+## Existed since
+
+Everything used in this lesson was publicly available before the commit date:
+
+- OWASP LLM Top 10 (2023-2025)

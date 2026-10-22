@@ -42,6 +42,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Attention | Weighting values by how well queries match keys | [05.07](05-llm-fundamentals/07-attention-from-scratch/) |
 | Audit log | Record of who did what and when | [23.10](23-capstone/lessons/10-capstone-agent-tools/) |
 | Authentication | Establishing who the caller is | [16.01](16-auth-oauth-jwt/01-authn-vs-authz/) |
+| Authorisation matrix | Table of roles, resources and expected access decisions used for tests | [23.14](23-capstone/lessons/14-capstone-security/) |
 | Authorization | Deciding what an authenticated caller may do | [16.01](16-auth-oauth-jwt/01-authn-vs-authz/) |
 | Authorization server | Issues tokens after authenticating users or clients | [16.06](16-auth-oauth-jwt/06-mini-auth-server/) |
 | Autograd | Automatic computation of gradients by recording operations | [05.06](05-llm-fundamentals/06-pytorch-essentials/) |
@@ -280,6 +281,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Loss masking | Excluding some tokens (labels = -100) from the training loss | [13.03](13-fine-tuning/03-chat-templates-masking/) |
 | Lost in the middle | Models' weaker use of information placed mid-context | [10.12](10-rag/12-prompt-assembly-citations/) |
 | LRU | Evict the least recently used entry | [19.04](19-system-design/04-caching-strategies/) |
+| Luhn check | Checksum used to validate card numbers | [23.14](23-capstone/lessons/14-capstone-security/) |
 | Managed fine-tuning | Training a private model variant through a provider's API | [13.10](13-fine-tuning/10-managed-finetuning-formats/) |
 | Manifest | A record of what was indexed, with hashes, for incremental updates | [10.06](10-rag/06-ingestion-pipeline/) |
 | Matrix | Running a job once per combination of values | [17.18](17-microservices/18-ci-cd-github-actions/) |
@@ -370,6 +372,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | pip-audit | Tool checking Python dependencies for known vulnerabilities | [22.04](22-security-responsible-ai/04-secrets-supply-chain/) |
 | Pipeline | A diffusers object bundling all components for generation | [15.07](15-image-generation/07-diffusers-pipelines/) |
 | PKCE | Proof Key for Code Exchange, RFC 7636 | [16.05](16-auth-oauth-jwt/05-auth-code-pkce/) |
+| Placeholder redaction | Replacing sensitive values with typed tokens such as `<EMAIL>` | [23.14](23-capstone/lessons/14-capstone-security/) |
 | Plan-and-execute | Generating a full plan first, then executing it step by step | [11.05](11-agents/05-planning-decomposition/) |
 | Planner | Component choosing the agent's next step | [23.10](23-capstone/lessons/10-capstone-agent-tools/) |
 | Policy test set | Labelled outputs used to test guardrails | [22.05](22-security-responsible-ai/05-output-safety-guardrails/) |
