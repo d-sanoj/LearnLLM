@@ -34,3 +34,4 @@ make check
 | 12 | [Observability](lessons/12-capstone-observability/) | OpenTelemetry, Prometheus (2019, 2015) |
 | 13 | [Rate limits, caching and queues](lessons/13-capstone-limits-cache-queue/) | System design patterns (this course) |
 | 14 | [Security hardening](lessons/14-capstone-security/) | OWASP LLM Top 10 (2023-2025) |
+| 15 | [LoRA intent router](lessons/15-capstone-lora-router/) | LoRA, PEFT (2021, 2023) |

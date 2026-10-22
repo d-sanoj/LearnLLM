@@ -158,6 +158,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | DPO | Direct Preference Optimization: tuning on preference pairs without RL | [05.15](05-llm-fundamentals/15-base-to-assistant/) |
 | Drift | Unintended differences between environments or between code and reality | [21.08](21-mlops-llmops/08-iac-environments/) |
 | Driver | A requirement or constraint that shapes an architecture decision | [17.01](17-microservices/01-monolith-vs-microservices/) |
+| Dry run | Executing a pipeline end to end at tiny scale to check it works | [23.15](23-capstone/lessons/15-capstone-lora-router/) |
 | Dynamic axis | Input dimension allowed to vary, such as batch size | [21.04](21-mlops-llmops/04-onnx-export-serve/) |
 | Early stopping | Stopping training when validation loss stops improving | [13.07](13-fine-tuning/07-overfitting-forgetting/) |
 | Embedding | A dense vector representing a token, sentence or item so that similar things are close | [05.03](05-llm-fundamentals/03-embeddings-intro/) |
@@ -242,6 +243,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Infrastructure as code | Defining infrastructure in versioned, reviewable files | [21.08](21-mlops-llmops/08-iac-environments/) |
 | Inpainting | Regenerating a masked region of an image | [15.08](15-image-generation/08-adapting-image-models/) |
 | insufficient_scope | RFC 6750 error for a valid token lacking a scope | [16.08](16-auth-oauth-jwt/08-protect-fastapi/) |
+| Intent classification | Assigning a message to one of a fixed set of purposes | [23.15](23-capstone/lessons/15-capstone-lora-router/) |
 | Interrupt | Pausing a graph run, often for human approval | [11.11](11-agents/11-graph-orchestration/) |
 | Inversion | Running a deterministic sampler backwards to find an image's noise | [15.04](15-image-generation/04-ddim-sampling/) |
 | Jinja2 | A Python template engine with variables, loops and conditionals | [06.05](06-prompt-engineering/05-prompt-templates/) |
@@ -278,6 +280,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Logit | A raw, unnormalised score output by a model before softmax | [05.05](05-llm-fundamentals/05-softmax-crossentropy/) |
 | Long-term memory | Facts stored outside the prompt and retrieved when relevant | [11.06](11-agents/06-agent-memory/) |
 | LoRA | Low-rank adaptation: learning a weight update as a product of thin matrices | [14.02](14-lora-peft/02-lora-from-scratch/) |
+| LoRA adapter | Small trainable low-rank matrices added to a frozen model | [23.15](23-capstone/lessons/15-capstone-lora-router/) |
 | Loss masking | Excluding some tokens (labels = -100) from the training loss | [13.03](13-fine-tuning/03-chat-templates-masking/) |
 | Lost in the middle | Models' weaker use of information placed mid-context | [10.12](10-rag/12-prompt-assembly-citations/) |
 | LRU | Evict the least recently used entry | [19.04](19-system-design/04-caching-strategies/) |
