@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Tickets</title>
+  <style>body { font-family: system-ui, sans-serif; margin: 2rem; } td, th { padding: .3rem .8rem; text-align: left; }</style>
+</head>
+<body>
+  <h1>Tickets for {{ principal.tenant }}</h1>
+  <p>{% for status, n in counts.items() %}{{ status }}: {{ n }}{% if not loop.last %} · {% endif %}{% endfor %}</p>
+  <table>
+    <thead><tr><th>#</th><th>Subject</th><th>Category</th><th>Priority</th><th>Status</th></tr></thead>
+    <tbody>
+      {% for t in tickets %}
+        <tr><td>{{ t.id }}</td><td>{{ t.subject }}</td><td>{{ t.category }}</td><td>{{ t.priority }}</td><td>{{ t.status }}</td></tr>
+      {% else %}
+        <tr><td colspan="5">No tickets yet.</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  <p><a href="/logout">Sign out</a></p>
+</body>
+</html>

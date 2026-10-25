@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support assistant</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 42rem; margin: 2rem auto; padding: 0 1rem; }
+    .msg { padding: .6rem .8rem; border-radius: .5rem; margin: .5rem 0; white-space: pre-wrap; }
+    .user { background: #e8f0fe; } .assistant { background: #f1f3f4; }
+    label { display: block; margin-top: 1rem; } textarea { width: 100%; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Support assistant</h1>
+    {% if principal %}
+      <p>Signed in to <strong>{{ principal.tenant }}</strong> as {{ principal.role }}. <a href="/logout">Sign out</a></p>
+    {% else %}
+      <p>Please sign in. Development: <a href="/login?role=customer">customer</a> · <a href="/login?role=agent">agent</a></p>
+    {% endif %}
+  </header>
+  <main>
+    <section aria-live="polite">
+      {% for role, content in history %}
+        <div class="msg {{ role }}"><strong>{{ "You" if role == "user" else "Assistant" }}:</strong> {{ content }}</div>
+      {% endfor %}
+    </section>
+    {% if principal %}
+    <form method="post" action="/chat">
+      <label for="question">Your question</label>
+      <textarea id="question" name="question" rows="3" minlength="3" maxlength="2000" required></textarea>
+      <button type="submit">Ask</button>
+    </form>
+    {% endif %}
+  </main>
+</body>
+</html>
