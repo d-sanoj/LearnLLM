@@ -1,0 +1,63 @@
+name: capstone-ci
+
+on:
+  push:
+    branches: [main]
+    paths: ["course/23-capstone/**", ".github/workflows/capstone-ci.yml"]
+  pull_request:
+    paths: ["course/23-capstone/**", ".github/workflows/capstone-ci.yml"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: capstone-${{ github.ref }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    working-directory: course/23-capstone/project
+
+env:
+  UV_EXTRA_INDEX_URL: https://download.pytorch.org/whl/cpu
+  UV_INDEX_STRATEGY: unsafe-best-match
+  HF_HUB_OFFLINE: "1"
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: uv venv && uv pip install -e ".[dev]"
+      - name: Lint, types, tests
+        run: . .venv/bin/activate && make check
+
+  evals:
+    runs-on: ubuntu-latest
+    needs: check
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: uv venv && uv pip install -e .
+      - name: Golden-set gate
+        run: . .venv/bin/activate && python evals/run_evals.py
+
+  image:
+    runs-on: ubuntu-latest
+    needs: [check, evals]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: docker/setup-buildx-action@v3
+      - name: Build image (not pushed)
+        run: docker build -f docker/Dockerfile -t support-platform:${{ github.sha }} .
