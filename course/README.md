@@ -2,7 +2,7 @@
 
 Twenty-four modules, one concept per lesson. A lesson is listed here once it is committed; the module list is the plan.
 
-Progress: **236 of 243 lessons**.
+Progress: **237 of 243 lessons**.
 
 ## Modules
 
@@ -31,7 +31,7 @@ Progress: **236 of 243 lessons**.
 | 20 | [Delivery & Project Management](20-delivery-management/) | 5 / 5 |
 | 21 | [Deployment, MLOps & LLMOps](21-mlops-llmops/) | 10 / 10 |
 | 22 | [Security & Responsible AI](22-security-responsible-ai/) | 8 / 8 |
-| 23 | [Capstone: AI Support Platform](23-capstone/) | 15 / 22 |
+| 23 | [Capstone: AI Support Platform](23-capstone/) | 16 / 22 |
 
 ## 00 · Orientation & Dev Environment
 
@@ -436,3 +436,4 @@ One product built over 22 days with every practice from the course: RAG answers 
 | 13 | [Rate limits, caching and queues](23-capstone/lessons/13-capstone-limits-cache-queue/) | System design patterns (this course) |
 | 14 | [Security hardening](23-capstone/lessons/14-capstone-security/) | OWASP LLM Top 10 (2023-2025) |
 | 15 | [LoRA intent router](23-capstone/lessons/15-capstone-lora-router/) | LoRA, PEFT (2021, 2023) |
+| 16 | [Web UI: the MVC view](23-capstone/lessons/16-capstone-web-ui/) | Jinja2 (2008) |

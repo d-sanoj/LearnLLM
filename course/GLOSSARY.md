@@ -45,6 +45,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Authorisation matrix | Table of roles, resources and expected access decisions used for tests | [23.14](23-capstone/lessons/14-capstone-security/) |
 | Authorization | Deciding what an authenticated caller may do | [16.01](16-auth-oauth-jwt/01-authn-vs-authz/) |
 | Authorization server | Issues tokens after authenticating users or clients | [16.06](16-auth-oauth-jwt/06-mini-auth-server/) |
+| Autoescaping | Template engine escaping HTML special characters by default | [23.16](23-capstone/lessons/16-capstone-web-ui/) |
 | Autograd | Automatic computation of gradients by recording operations | [05.06](05-llm-fundamentals/06-pytorch-essentials/) |
 | Back-of-the-envelope estimate | Quick order-of-magnitude calculation | [19.01](19-system-design/01-design-method-estimation/) |
 | Background task | Work scheduled to run after the response is sent | [08.07](08-fastapi/07-lifespan-background/) |
@@ -226,6 +227,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Hit rate | Fraction of questions with at least one relevant result in the top k | [10.14](10-rag/14-rag-eval-retrieval/) |
 | HNSW | A layered proximity graph used for fast approximate search | [09.03](09-embeddings-vectordb/03-ann-hnsw-faiss/) |
 | HPA | HorizontalPodAutoscaler: scales replicas on metrics | [21.07](21-mlops-llmops/07-kubernetes-essentials/) |
+| HttpOnly cookie | Cookie that JavaScript cannot read | [23.16](23-capstone/lessons/16-capstone-web-ui/) |
 | Hugging Face Hub | A public registry of models, datasets and demos | [05.13](05-llm-fundamentals/13-hf-transformers-intro/) |
 | Human in the loop | Requiring a person to approve certain actions | [11.04](11-agents/04-safe-tool-execution/) |
 | Hybrid search | Combining lexical and semantic retrieval | [10.09](10-rag/09-hybrid-rrf/) |
@@ -466,6 +468,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Safety filter | A check that rejects disallowed prompts or outputs | [15.09](15-image-generation/09-image-gen-service/) |
 | Saga | Sequence of local transactions with compensating actions | [17.10](17-microservices/10-data-ownership-sagas/) |
 | Salt | Random per-password value mixed into the hash | [16.02](16-auth-oauth-jwt/02-password-hashing/) |
+| SameSite | Cookie attribute limiting when browsers send it on cross-site requests | [23.16](23-capstone/lessons/16-capstone-web-ui/) |
 | SBOM | Software bill of materials listing an artifact's components | [22.04](22-security-responsible-ai/04-secrets-supply-chain/) |
 | Scaling law | An empirical power-law relation between model size, data, compute and loss | [05.14](05-llm-fundamentals/14-scaling-laws-memory/) |
 | Scenario test | A scripted end-to-end task with expected outcome for an agent | [11.12](11-agents/12-helpdesk-agent/) |
@@ -484,6 +487,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Semantic Versioning | MAJOR.MINOR.PATCH scheme signalling compatibility | [20.04](20-delivery-management/04-release-management/) |
 | Sentence embedding | A fixed-size vector representing the meaning of a whole text | [09.01](09-embeddings-vectordb/01-sentence-embeddings/) |
 | Server-Sent Events | One-way HTTP streaming of text events from server to client | [23.09](23-capstone/lessons/09-capstone-qa-api/) |
+| Server-side rendering | Producing HTML on the server for each request | [23.16](23-capstone/lessons/16-capstone-web-ui/) |
 | Service | Stable network endpoint selecting pods by label | [21.07](21-mlops-llmops/07-kubernetes-essentials/) |
 | Service catalog | Inventory of services with owners, dependencies and objectives | [17.03](17-microservices/03-platform-planning/) |
 | Service discovery | Mechanism for locating service instances | [17.12](17-microservices/12-config-discovery-12factor/) |

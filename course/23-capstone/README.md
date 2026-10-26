@@ -35,3 +35,4 @@ make check
 | 13 | [Rate limits, caching and queues](lessons/13-capstone-limits-cache-queue/) | System design patterns (this course) |
 | 14 | [Security hardening](lessons/14-capstone-security/) | OWASP LLM Top 10 (2023-2025) |
 | 15 | [LoRA intent router](lessons/15-capstone-lora-router/) | LoRA, PEFT (2021, 2023) |
+| 16 | [Web UI: the MVC view](lessons/16-capstone-web-ui/) | Jinja2 (2008) |

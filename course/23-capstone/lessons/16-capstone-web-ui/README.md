@@ -15,3 +15,27 @@ Module 04 introduced Model-View-Controller. In the capstone, the **models** are 
 Security details that matter in server-rendered pages: Jinja2 **autoescaping** is on for `.html` templates, so a question containing `<script>` is shown as text, not executed; the cookie is not readable from JavaScript; and `SameSite=Lax` plus an `Origin` check on `POST /chat` defend against cross-site form posts.
 
 Compare with the Gradio chat UI from your Day 4 notebook: Gradio is faster for demos, while templates give full control over markup, auth and accessibility in a product.
+
+## Exercises
+
+1. Stream answers into the page with a few lines of JavaScript reading `/ask/stream`.
+2. Add a "Was this helpful?" button that records feedback for the evaluation set.
+
+## Run it
+
+```bash
+cd course/23-capstone/project
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -e '.[dev]'
+make check     # ruff + mypy + pytest
+```
+
+## Existed since
+
+Everything used in this lesson was publicly available before the commit date:
+
+- Jinja2 (2008)
+
+## See also
+
+Compare with your Day 4 Gradio notebook (`Notebooks/day4.ipynb`).
