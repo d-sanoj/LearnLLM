@@ -223,6 +223,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Hallucination | Model output not supported by its inputs or by facts | [10.15](10-rag/15-rag-eval-generation/) |
 | Harness | A script that runs checks the same way every time | [00.05](00-orientation/05-verify-harness/) |
 | Heading path | The chain of section titles above a chunk | [10.05](10-rag/05-chunking-structure/) |
+| HEALTHCHECK | Container instruction telling the runtime how to probe service health | [23.17](23-capstone/lessons/17-capstone-docker/) |
 | Histogram | Bucketed observations used to estimate percentiles | [12.07](12-evaluation-observability/07-metrics-prometheus/) |
 | Hit rate | Fraction of questions with at least one relevant result in the top k | [10.14](10-rag/14-rag-eval-retrieval/) |
 | HNSW | A layered proximity graph used for fast approximate search | [09.03](09-embeddings-vectordb/03-ann-hnsw-faiss/) |

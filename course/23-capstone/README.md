@@ -36,3 +36,4 @@ make check
 | 14 | [Security hardening](lessons/14-capstone-security/) | OWASP LLM Top 10 (2023-2025) |
 | 15 | [LoRA intent router](lessons/15-capstone-lora-router/) | LoRA, PEFT (2021, 2023) |
 | 16 | [Web UI: the MVC view](lessons/16-capstone-web-ui/) | Jinja2 (2008) |
+| 17 | [Containers for the platform](lessons/17-capstone-docker/) | Docker (2013), Compose Spec (2020) |
