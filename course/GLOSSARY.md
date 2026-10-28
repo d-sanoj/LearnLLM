@@ -102,6 +102,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Component test | Test of one service through its real interface with dependencies faked | [17.13](17-microservices/13-testing-unit-component/) |
 | Compose file | YAML description of a multi-container application | [17.17](17-microservices/17-docker-compose-platform/) |
 | Composition root | The single place where the object graph is assembled | [04.05](04-architecture-mvc/05-dependency-injection/) |
+| Concurrency group | GitHub Actions setting that cancels or queues overlapping runs | [23.18](23-capstone/lessons/18-capstone-cicd/) |
 | Consistent hashing | Key-to-node mapping that moves few keys when nodes change | [19.03](19-system-design/03-scalability-load-balancing/) |
 | Consumer group | Set of consumers sharing a stream's messages | [17.09](17-microservices/09-async-messaging/) |
 | Consumer-driven contract | Expectations written by a consumer and verified by the provider | [17.14](17-microservices/14-testing-contracts/) |
@@ -251,6 +252,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Inversion | Running a deterministic sampler backwards to find an image's noise | [15.04](15-image-generation/04-ddim-sampling/) |
 | Jinja2 | A Python template engine with variables, loops and conditionals | [06.05](06-prompt-engineering/05-prompt-templates/) |
 | Jitter | Randomness added to retry delays so clients do not retry in lock-step | [07.06](07-llm-apis/06-retries-timeouts/) |
+| Job dependency | `needs:` relation ordering jobs in a workflow | [23.18](23-capstone/lessons/18-capstone-cicd/) |
 | JSON Lines | A text format with one JSON value per line | [02.06](02-python-for-ai/06-data-streaming/) |
 | JSON Schema | A standard format describing the shape of JSON data | [02.03](02-python-for-ai/03-pydantic-validation/) |
 | JSON-RPC 2.0 | A lightweight remote-procedure-call format in JSON | [11.09](11-agents/09-mcp-concepts/) |

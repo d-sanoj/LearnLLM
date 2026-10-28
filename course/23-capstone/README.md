@@ -37,3 +37,4 @@ make check
 | 15 | [LoRA intent router](lessons/15-capstone-lora-router/) | LoRA, PEFT (2021, 2023) |
 | 16 | [Web UI: the MVC view](lessons/16-capstone-web-ui/) | Jinja2 (2008) |
 | 17 | [Containers for the platform](lessons/17-capstone-docker/) | Docker (2013), Compose Spec (2020) |
+| 18 | [CI/CD pipeline](lessons/18-capstone-cicd/) | GitHub Actions (2019) |

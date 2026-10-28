@@ -41,3 +41,10 @@ def test_jobs(wf: dict[str, Any]) -> None:
     assert "docker/Dockerfile" in runs["image"]
     uses = [s["uses"] for j in jobs.values() for s in j["steps"] if "uses" in s]
     assert all("@v" in u for u in uses)
+
+
+def test_referenced_files_exist(wf: dict[str, Any]) -> None:
+    assert ROOT is not None
+    project = ROOT / wf["defaults"]["run"]["working-directory"]
+    for rel in ("Makefile", "evals/run_evals.py", "docker/Dockerfile", "pyproject.toml"):
+        assert (project / rel).exists(), rel
