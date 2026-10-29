@@ -279,6 +279,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | LLM-as-judge | Using a model with a rubric to grade outputs | [10.15](10-rag/15-rag-eval-generation/) |
 | LLMOps | MLOps applied to LLM applications: prompts, providers, evaluations | [21.01](21-mlops-llmops/01-mlops-lifecycle/) |
 | Load shedding | Rejecting some requests early to protect the rest | [19.10](19-system-design/10-reliability-patterns/) |
+| Load test | Measuring behaviour under realistic or peak traffic | [23.19](23-capstone/lessons/19-capstone-load-test/) |
 | Loader | Code that turns a file into text plus metadata | [10.02](10-rag/02-document-loading/) |
 | Lock file | A fully resolved list of every direct and transitive dependency | [00.02](00-orientation/02-dev-environment/) |
 | Logical model name | Application-facing alias mapped to concrete deployments | [21.09](21-mlops-llmops/09-llm-gateway/) |
@@ -472,6 +473,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Saga | Sequence of local transactions with compensating actions | [17.10](17-microservices/10-data-ownership-sagas/) |
 | Salt | Random per-password value mixed into the hash | [16.02](16-auth-oauth-jwt/02-password-hashing/) |
 | SameSite | Cookie attribute limiting when browsers send it on cross-site requests | [23.16](23-capstone/lessons/16-capstone-web-ui/) |
+| Saturation point | Load at which latency or errors start rising sharply | [23.19](23-capstone/lessons/19-capstone-load-test/) |
 | SBOM | Software bill of materials listing an artifact's components | [22.04](22-security-responsible-ai/04-secrets-supply-chain/) |
 | Scaling law | An empirical power-law relation between model size, data, compute and loss | [05.14](05-llm-fundamentals/14-scaling-laws-memory/) |
 | Scenario test | A scripted end-to-end task with expected outcome for an agent | [11.12](11-agents/12-helpdesk-agent/) |
@@ -537,6 +539,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Term saturation | Diminishing returns from repeated occurrences of a term | [10.08](10-rag/08-bm25-sparse/) |
 | Test double | A stand-in for a real dependency in a test (stub, spy, mock, fake) | [03.06](03-code-quality/06-test-design-coverage/) |
 | Test pyramid | Guideline to have many unit tests and few end-to-end tests | [17.13](17-microservices/13-testing-unit-component/) |
+| Think time | Pause between simulated user actions | [23.19](23-capstone/lessons/19-capstone-load-test/) |
 | Threat model | Structured analysis of what can go wrong in a system and the responses | [22.01](22-security-responsible-ai/01-threat-modeling/) |
 | Time embedding | A vector encoding the diffusion step for the network | [15.03](15-image-generation/03-tiny-ddpm-train/) |
 | Token | The unit a model reads: usually a word piece, mapped to an integer | [05.02](05-llm-fundamentals/02-tokenization-bpe/) |
