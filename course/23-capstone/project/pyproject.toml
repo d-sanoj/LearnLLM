@@ -1,6 +1,6 @@
 [project]
 name = "support-platform"
-version = "0.1.0"
+version = "1.0.0"
 description = "AI Support Platform: grounded answers, agent tools and ticketing (LearnLLM capstone)"
 requires-python = ">=3.12"
 dependencies = [
