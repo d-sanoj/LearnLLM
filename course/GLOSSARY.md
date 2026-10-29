@@ -201,6 +201,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Fix rate | Share of failing outputs repaired by revision | [11.07](11-agents/07-reflection-guardrails/) |
 | Fixture | A function that provides setup (and teardown) to tests by name | [03.05](03-code-quality/05-pytest-fundamentals/) |
 | Forward process | The fixed procedure that gradually adds noise to data | [15.02](15-image-generation/02-diffusion-intuition/) |
+| Game day | Planned exercise simulating an incident | [23.20](23-capstone/lessons/20-capstone-k8s-runbook/) |
 | GAN | Generative adversarial network: generator vs discriminator | [15.01](15-image-generation/01-generative-models-map/) |
 | Generator | A function that yields values lazily, one at a time | [02.06](02-python-for-ai/06-data-streaming/) |
 | GGUF | llama.cpp's file format for quantised models | [14.06](14-lora-peft/06-quantization-basics/) |
@@ -515,6 +516,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Sprint | Fixed time-box in which a usable increment is produced | [20.01](20-delivery-management/01-agile-scrum-kanban/) |
 | src layout | Keeping the package under `src/` so tests must import the installed copy | [03.01](03-code-quality/01-src-layout-packaging/) |
 | SSE | Server-Sent Events: a one-way stream of text events over HTTP | [07.03](07-llm-apis/03-streaming-sse/) |
+| Startup probe | Probe that delays liveness checks until a slow-starting app is up | [23.20](23-capstone/lessons/20-capstone-k8s-runbook/) |
 | State | Random value that ties the redirect to the request (CSRF defence) | [16.05](16-auth-oauth-jwt/05-auth-code-pkce/) |
 | State graph | A workflow of nodes and edges operating on shared state | [11.11](11-agents/11-graph-orchestration/) |
 | Static batching | Running a fixed batch until all its sequences finish | [19.08](19-system-design/08-batching-inference/) |

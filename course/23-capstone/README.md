@@ -39,3 +39,4 @@ make check
 | 17 | [Containers for the platform](lessons/17-capstone-docker/) | Docker (2013), Compose Spec (2020) |
 | 18 | [CI/CD pipeline](lessons/18-capstone-cicd/) | GitHub Actions (2019) |
 | 19 | [Load testing and tuning](lessons/19-capstone-load-test/) | Locust (2011+) |
+| 20 | [Kubernetes manifests and runbook](lessons/20-capstone-k8s-runbook/) | Kubernetes (2014) |
