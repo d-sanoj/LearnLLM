@@ -25,6 +25,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Alias | Movable name such as champion pointing to one version | [21.03](21-mlops-llmops/03-model-prompt-registry/) |
 | Ancestral sampling | Running the learned reverse chain step by step with fresh noise | [15.03](15-image-generation/03-tiny-ddpm-train/) |
 | ANN | Approximate nearest-neighbour search: faster, slightly less accurate | [09.03](09-embeddings-vectordb/03-ann-hnsw-faiss/) |
+| Annotated tag | Git tag with a message, author and date, used for releases | [23.21](23-capstone/lessons/21-capstone-release/) |
 | API gateway | Single entry point that routes and aggregates calls to services | [17.05](17-microservices/05-gateway-service/) |
 | API-first | Designing and agreeing the API contract before implementation | [17.04](17-microservices/04-api-first-openapi/) |
 | App factory | A function that builds a configured FastAPI app, easing testing | [09.08](09-embeddings-vectordb/08-semantic-search-service/) |
@@ -445,6 +446,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Regression gate | A check that blocks a change if quality gets worse | [06.08](06-prompt-engineering/08-prompt-regression-tests/) |
 | Regression test | Test that keeps a fixed problem from returning | [22.08](22-security-responsible-ai/08-red-teaming/) |
 | Rehash on login | Upgrading a stored hash after a successful verification | [16.02](16-auth-oauth-jwt/02-password-hashing/) |
+| Release notes | Human-readable summary of what changed in a version | [23.21](23-capstone/lessons/21-capstone-release/) |
 | Repair loop | Sending validation errors back to the model to fix its output | [06.04](06-prompt-engineering/04-structured-prompting/) |
 | Repair retry | Re-asking the model after an invalid structured response | [17.07](17-microservices/07-triage-service/) |
 | Replanning | Revising the remaining plan after a failure or surprise | [11.05](11-agents/05-planning-decomposition/) |
