@@ -41,3 +41,4 @@ make check
 | 19 | [Load testing and tuning](lessons/19-capstone-load-test/) | Locust (2011+) |
 | 20 | [Kubernetes manifests and runbook](lessons/20-capstone-k8s-runbook/) | Kubernetes (2014) |
 | 21 | [Release v1.0 and demo](lessons/21-capstone-release/) | SemVer 2.0.0 (2013) |
+| 22 | [Documentation, retrospective and next steps](lessons/22-capstone-docs-retro/) | Practice |

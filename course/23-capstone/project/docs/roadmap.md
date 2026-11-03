@@ -13,3 +13,7 @@ Ordered by value and risk. Each item names the requirement or retrospective acti
 4. **Multi-turn conversations** (US-1): include recent turns in retrieval and the prompt, with tests for follow-ups.
 5. **PostgreSQL and pgvector** (ADR 0004 to write): one datastore for documents, chunks and vectors.
 6. **Agent tools for staff** (US-3): summarise a ticket thread and draft a reply for agent approval.
+
+## Not planned
+- Automated refunds or account changes (charter non-goal).
+- Voice channels.

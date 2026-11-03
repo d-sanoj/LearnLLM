@@ -57,6 +57,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | Bearer token | A token whose possession alone grants access | [16.04](16-auth-oauth-jwt/04-oauth2-framework/) |
 | Bi-encoder | Embeds query and document separately; fast, indexable | [10.11](10-rag/11-cross-encoder-rerank/) |
 | Blameless postmortem | Incident review focused on systems and learning, not blame | [20.05](20-delivery-management/05-delivery-metrics-postmortems/) |
+| Blameless retrospective | Review focused on systems and decisions, not individuals | [23.22](23-capstone/lessons/22-capstone-docs-retro/) |
 | Block quantisation | Quantising small groups of weights, each with its own scale | [14.06](14-lora-peft/06-quantization-basics/) |
 | Blue/green deployment | Switching all traffic between two complete environments | [21.06](21-mlops-llmops/06-deployment-strategies/) |
 | BM25 | A lexical ranking function based on term frequency and rarity | [10.08](10-rag/08-bm25-sparse/) |
@@ -345,6 +346,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | OKR | Objective with measurable key results | [20.02](20-delivery-management/02-roadmaps-okrs/) |
 | OLAP | Online analytical processing: large scans and aggregations | [18.05](18-app-architecture/05-data-architecture/) |
 | OLTP | Online transaction processing: many small consistent reads and writes | [18.05](18-app-architecture/05-data-architecture/) |
+| Onboarding guide | Document taking a new contributor from zero to a first change | [23.22](23-capstone/lessons/22-capstone-docs-retro/) |
 | Online eval | Evaluation on live traffic and feedback | [12.01](12-evaluation-observability/01-why-eval-hard/) |
 | ONNX | Open format for machine learning model graphs | [21.04](21-mlops-llmops/04-onnx-export-serve/) |
 | ONNX Runtime | Inference engine for ONNX models | [21.04](21-mlops-llmops/04-onnx-export-serve/) |
@@ -462,6 +464,7 @@ Terms in the order of the alphabet, each linked to the lesson that introduces it
 | RICE | Reach × Impact × Confidence / Effort prioritisation score | [20.02](20-delivery-management/02-roadmaps-okrs/) |
 | Risk register | A scored list of what might go wrong with owners and mitigations | [01.06](01-sdlc-planning/06-risks-scope-milestones/) |
 | RLHF | Reinforcement learning from human feedback | [05.15](05-llm-fundamentals/15-base-to-assistant/) |
+| Roadmap | Ordered plan of future work with rationale | [23.22](23-capstone/lessons/22-capstone-docs-retro/) |
 | Rollback | Returning to the previous known-good version | [21.03](21-mlops-llmops/03-model-prompt-registry/) |
 | RoPE | Rotary Position Embedding: encoding position by rotating query and key vectors | [05.08](05-llm-fundamentals/08-multihead-masking-positions/) |
 | Router | A component that sends a question to the right source or tool | [10.16](10-rag/16-advanced-rag/) |
